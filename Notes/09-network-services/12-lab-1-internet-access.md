@@ -14,7 +14,7 @@ At the end of the lesson, you will find the Download section, where you can down
 
 The diagram below shows the customer network we will work with. It has two local subnets: **Users**-192.168.1.0/24 and **Servers**-10.1.1.0/24.
 
-![Ticket Initial Topology](../images/network-services/12-lab-1-internet-access--01.svg)
+![Ticket Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/12-lab-1-internet-access--01.svg)
 
 *Figure 1. Ticket Initial Topology.*
 
@@ -167,7 +167,7 @@ We can see that both commands are successful. Static NAT is so straightforward t
 
 Let's focus on the communication between an external user (1.2.3.4) and the Internet Web Server (10.1.1.10). Since we are using a one-to-one mapping between 10.1.1.10 and 37.3.1.10, the external users see the webserver as having IP address 37.3.1.10 (the Inside Global address).
 
-![Static NAT - ARP Resolution](../images/network-services/12-lab-1-internet-access--02.svg)
+![Static NAT - ARP Resolution](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/12-lab-1-internet-access--02.svg)
 
 *Figure 2. Static NAT - ARP Resolution.*
 

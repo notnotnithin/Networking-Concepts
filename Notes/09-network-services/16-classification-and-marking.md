@@ -12,7 +12,7 @@ This lesson begins our journey into Quality of Service (QoS). We discuss why the
 
 As always, let's start with why. Why do we need classification and marking, and why is it important? Each organization's network **transports many different types of application traffic**. Depending on the organization's business niche, some applications may be business-critical, while others may be irrelevant, as shown in the diagram below.
 
-![Types of traffic for the business](../images/network-services/16-classification-and-marking--01.svg)
+![Types of traffic for the business](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/16-classification-and-marking--01.svg)
 
 *Figure 1, Types of traffic according to the business.*
 
@@ -28,7 +28,7 @@ The purpose of the classification and marking process is to reduce the need to r
 
 Every organization's QoS strategy starts with identifying the essential business applications. By default, **every packet in the network looks the same from a QoS perspective**. Look at the left side of the diagram below. When end hosts send traffic to the network, network devices cannot quickly determine the packets' importance. All packets are unclassified and have the same priority.
 
-![Classification and Marking close the end hosts](../images/network-services/16-classification-and-marking--02.svg)
+![Classification and Marking close the end hosts](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/16-classification-and-marking--02.svg)
 
 *Figure 1. Classification and Marking close the end hosts.*
 
@@ -39,7 +39,7 @@ Typically, the access switch closest to the end hosts matches the business-criti
 Marking is the process of **assigning specific QoS values to packets to indicate their priority**along their network path. However, there are two very important aspects to understand here:
 
 - Packets are encapsulated **with multiple different headers** depending on the protocols and technologies used in the network. A packet might have many headers, as shown in the fictitious example below.Additionally, some headers change along the way. For example, switches replace the 802.1Q header depending on the port types and VLAN assignments. MPLS routers add or remove the MPLS header. WAN routers add and remove the GRE/IPsec header depending on whether the packet goes through a tunnel. More headers, such as VXLAN, WiFi, etc., might even be added.
-  ![A packet with multiple headers](../images/network-services/16-classification-and-marking--03.svg)
+  ![A packet with multiple headers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/16-classification-and-marking--03.svg)
 
 *Figure 2. A packet with multiple headers.*
 - Different devices (switches, routers, firewalls, etc.) **read different header information**. For example, layer 2 switches only read the Ethernet and 802.1Q headers of frames. They do not read the other headers such as GRE, IP, UDP, HTTP, etc. MPLS routers do not read the IP, UDP, HTTP headers, and so on.
@@ -70,7 +70,7 @@ Okay, but then some devices, such as layer 2 switches, look only at the Ethernet
 
 Suppose we have the topology shown in the diagram below. The end hosts connect to the access switches, which connect to the distribution switches, which connect to the WAN. Suppose the link between the DIST switch and the R1 router is often congested, and we want to prioritize business-critical traffic. In this case, we classify the important packets at the access switch and mark them with Class of Service (CoS) values from 1 through 7 inside the Ethernet header.
 
-![Class of Service (CoS)](../images/network-services/16-classification-and-marking--04.svg)
+![Class of Service (CoS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/16-classification-and-marking--04.svg)
 
 *Figure 4. Class of Service (CoS).*
 
@@ -80,7 +80,7 @@ When there is congestion on the trunk link toward the R1 router, the distributio
 
 Using the same example, suppose you want to prioritize traffic over the link between routers R1 and R2. In this case, we classify the important packets at the access switch and mark them with DSCP values from 1 through 63 inside the IP header. The IP header exists for the entire packet trip from the source to the destination. Therefore, the DSCP value stays with the packet end-to-end.
 
-![Type of Service (ToS)](../images/network-services/16-classification-and-marking--05.svg)
+![Type of Service (ToS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/16-classification-and-marking--05.svg)
 
 *Figure 5. Type of Service (ToS).*
 
@@ -106,7 +106,7 @@ Classification is the process of identifying and categorizing network traffic. B
 
 Typically, packets' initial classification and marking must happen as close to the end hosts as possible, as shown in the diagram below.
 
-![QoS Classification Strategy](../images/network-services/16-classification-and-marking--06.svg)
+![QoS Classification Strategy](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/16-classification-and-marking--06.svg)
 
 *Figure 6. QoS Classification Strategy.*
 

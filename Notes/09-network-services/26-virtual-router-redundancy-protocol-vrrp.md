@@ -14,7 +14,7 @@ Hosts on the LAN, such as servers, PCs, laptops, mobile phones, etc., typically 
 
 VRRP allows ****multiple routers to operate as a single virtual router****, which hosts can then use as their default gateway.
 
-![What is VRRP?](../images/network-services/26-virtual-router-redundancy-protocol-vrrp--01.svg)
+![What is VRRP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/26-virtual-router-redundancy-protocol-vrrp--01.svg)
 
 *Figure 1. What is VRRP?*
 
@@ -81,7 +81,7 @@ Now, let's zoom into VRRP a little bit more and examine the most fundamental asp
 
 Let's start with the basic configuration. Although it is not part of the CCNA blueprint, knowing how to configure the protocol helps a lot in understanding how it works. The following diagram shows the most basic configuration setup.
 
-![VRRP Basic Configuration](../images/network-services/26-virtual-router-redundancy-protocol-vrrp--02.svg)
+![VRRP Basic Configuration](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/26-virtual-router-redundancy-protocol-vrrp--02.svg)
 
 *Figure 2. VRRP Basic Configuration.*
 

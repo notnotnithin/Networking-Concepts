@@ -14,7 +14,7 @@
 
 Typical dynamic addressing design in IPv6 is to use SLAAC for generating a global unicast address (GUA) and Stateless DHCPv6 for providing DNS and Domain name. Let's look at the example shown in figure 1 and follow the steps PC1 would take to obtain all info it needs.
 
-![Stateless DCHPv6 steps](../images/ipv6/10-stateless-dhcpv6--01.gif)
+![Stateless DCHPv6 steps](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/10-stateless-dhcpv6--01.gif)
 
 *Figure 1. Stateless DHCPv6 Operations*
 
@@ -48,7 +48,7 @@ Implementing SLAAC with stateless DHCPv6 using Cisco routers requires the follow
 
 For this example, we are going to use the topology shown in figure 2. Router 1 is going to send RAs on the segment and Router 2 will act as a stateless DHCP server and provide DNS information. At the end of the example, if everything is successfully configured, PC1 should have a global IPv6 address, a default gateway, DNS server, and domain name configured.
 
-![SLAAC with Stateless DHCPv6 Example Topology](../images/ipv6/10-stateless-dhcpv6--02.svg)
+![SLAAC with Stateless DHCPv6 Example Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/10-stateless-dhcpv6--02.svg)
 
 *Figure 2. SLAAC with Stateless DHCPv6 Example Topology*
 
@@ -282,7 +282,7 @@ DHCPv6
 
 Upon receipt of the DCHPv6 REPLY, PC1 sets the DNS settings to the provided addresses. We can verify that be looking at the Network Connection Details of PC1.
 
-![PC1 IPv6 network status](../images/ipv6/10-stateless-dhcpv6--03.png)
+![PC1 IPv6 network status](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/10-stateless-dhcpv6--03.png)
 
 *Figure 3. PC1 IPv6 network status*
 

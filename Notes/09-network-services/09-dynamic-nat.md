@@ -20,7 +20,7 @@ Suppose there are many inside local and inside global addresses. In that case, t
 
 Dynamic NAT is a method of dynamically mapping inside local addresses (typically private ones) to inside global IP addresses (typically public ones) from a predefined pool of global IPs. Unlike Static NAT, where there's a fixed one-to-one mapping between local and global addresses, Dynamic NAT maps local to global addresses on a first-come, first-served basis.
 
-![Dynamic NAT pools](../images/network-services/09-dynamic-nat--01.svg)
+![Dynamic NAT pools](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/09-dynamic-nat--01.svg)
 
 *Figure 1. Dynamic NAT pools.*
 
@@ -30,7 +30,7 @@ Let's see how Dynamic NAT works in a few steps, as visualized in the diagram bel
 - **Step 2.** The router receives the packet on its NAT-Inside interface, meaning it must translate the source address according to the configured NAT rules. The source IP matches the Inside Local criteria (it is part of subnet 10.1.1.0/24).
 - **Step 3.** Since the router is configured to translate the source address from 10.1.1.0/24 to the configured NAT pool, the router maps the host's private IP address (Inside Local) to the first available public IP address from the NAT pool (Inside Global). The router creates a one-to-one mapping between PC2's private address (10.1.1.2) and **the first available public IP address from the NAT pool** (37.3.1.1), as shown in the diagram below.
 
-![Dynamic NAT process](../images/network-services/09-dynamic-nat--02.svg)
+![Dynamic NAT process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/09-dynamic-nat--02.svg)
 
 *Figure 2. Dynamic NAT process.*
 
@@ -49,7 +49,7 @@ Now let's move on to the configuration portion of the lesson.
 
 For this example, we are going to use the topology shown in the diagram below. There are three hosts inside the organization, which must be able to access the Google server and the Internet. The organization has purchased the following public IPv4 address from the ISP: 37.3.1.1 - 37.3.1.20.
 
-![Configuration topology](../images/network-services/09-dynamic-nat--03.svg)
+![Configuration topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/09-dynamic-nat--03.svg)
 
 *Figure 3. Configuration topology.*
 

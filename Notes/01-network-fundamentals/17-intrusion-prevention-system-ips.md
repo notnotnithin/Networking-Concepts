@@ -12,7 +12,7 @@ In this lesson, we are discussing a specialized network security device called a
 
 When an organization is small, it typically has only a small number of internal employees accessing its infrastructure. In that case, protecting the business-critical infrastructure and data is simpler. You can probably get away with only a firewall that does inspection on the edge of the network.
 
-![Small Organization](../images/network-fundamentals/17-intrusion-prevention-system-ips--01.svg)
+![Small Organization](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/17-intrusion-prevention-system-ips--01.svg)
 
 *Figure 1. Small Organization.*
 
@@ -20,7 +20,7 @@ However, when the organization grows bigger, **so does the number of different p
 
 The result of this larger attack surface is that the network security team pinches many holes in the edge firewall to allow connections from the outside, as shown in the diagram below.
 
-![Large Orgnaization giving access to 3rd party](../images/network-fundamentals/17-intrusion-prevention-system-ips--02.svg)
+![Large Orgnaization giving access to 3rd party](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/17-intrusion-prevention-system-ips--02.svg)
 
 *Figure 2. Large Orgnaization giving access to 3rd party.*
 
@@ -42,7 +42,7 @@ Firewalls are effective at controlling traffic based on IP addresses, ports, and
 
 An IPS fills this gap. An Intrusion Prevention System (IPS) is a network security device that sits inline with network traffic, as shown in the diagram below.
 
-![What is an IPS?](../images/network-fundamentals/17-intrusion-prevention-system-ips--03.svg)
+![What is an IPS?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/17-intrusion-prevention-system-ips--03.svg)
 
 *Figure 3. What is an IPS?*
 
@@ -63,7 +63,7 @@ A false positive is when a security system (like IDS or IPS) wrongly identifies 
 
 In IPS mode, the device becomes what we call an IPS. It sits inline with the traffic, so **all packets pass through it**, as shown in the animated diagram below.
 
-![What is an Intrusion Prevention System (IPS)?](../images/network-fundamentals/17-intrusion-prevention-system-ips--04.gif)
+![What is an Intrusion Prevention System (IPS)?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/17-intrusion-prevention-system-ips--04.gif)
 
 *Figure 4. What is an Intrusion Prevention System (IPS)?*
 
@@ -75,7 +75,7 @@ However, the other side of the coin is that an IPS will inevitably block some le
 
 On the other hand, an IDS (Intrusion Detection System) **only monitors traffic**. It sits out of the way of network traffic, reads a traffic copy, and alerts security admins when it sees suspicious activity. It does not stop the traffic itself.
 
-![Figure x. What is an Intrusion Detection System (IDS)?](../images/network-fundamentals/17-intrusion-prevention-system-ips--05.gif)
+![Figure x. What is an Intrusion Detection System (IDS)?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/17-intrusion-prevention-system-ips--05.gif)
 
 *Figure 5. What is an Intrusion Detection System (IDS)?*
 
@@ -85,7 +85,7 @@ IDS is useful in cases where you want visibility but **don’t want the risk of 
 
 Now, let's shift the focus to how IDPS works. An IPS uses several methods to identify and block threats. The goal is to recognize bad traffic and stop it before it reaches its target. It typically uses three different methods to detect malisious activities. Each method has its pros and cons, as you can see in the following diagram.
 
-![IPS Pillars of detection](../images/network-fundamentals/17-intrusion-prevention-system-ips--06.svg)
+![IPS Pillars of detection](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/17-intrusion-prevention-system-ips--06.svg)
 
 *Figure 6. IPS Pillars of detection.*
 

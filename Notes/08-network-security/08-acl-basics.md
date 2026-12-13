@@ -12,7 +12,7 @@ This lesson begins our discussions on **Access Control Lists (ACLs)**. ACLs are 
 
 Imagine a common real-world scenario—a small network with only one router and a few end devices. You must configure the router so that computer traffic **goes through NAT** to access the Internet over the corporate network. On the other hand, printer and phone traffic **must bypass NAT**and remain unchanged. How do you do it?
 
-![Why do we need Access Control Lists (ACLs)](../images/network-security/08-acl-basics--01.svg)
+![Why do we need Access Control Lists (ACLs)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--01.svg)
 
 *Figure 1. Why do we need Access Control Lists (ACLs)?*
 
@@ -24,7 +24,7 @@ That’s where access control lists, or ACLs, come in.
 
 The term "*Access-Control*" list falsely implies that an ACL is only used to block or filter traffic (access control). However, this is NOT the primary function of access lists. Actually, their main job is ****to match specific traffic**** based on things like IP addresses, protocols, or port numbers. For example, imagine you have a router doing NAT. You want only Internet-bound traffic to go through NAT, but you want internal corporate traffic to stay as it is. To do that, you need a way to distinguish between the two types of traffic. This is where ACLs are useful. You can use an ACL to match the Internet traffic using information from Layer 2, Layer 3, or Layer 4 headers. Once matched, the **router knows which traffic to send through NAT**, as shown in the diagram below.
 
-![Match traffic with ACL](../images/network-security/08-acl-basics--02.svg)
+![Match traffic with ACL](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--02.svg)
 
 *Figure 2. Match traffic with ACL.*
 
@@ -43,7 +43,7 @@ Now let's zoom in and see how access control lists (ACLs) work. Let's examine th
 - The printer and phone must be ****allowed****.
 - All other traffic must be ****allowed****.
 
-![Configuration Example](../images/network-security/08-acl-basics--03.svg)
+![Configuration Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--03.svg)
 
 *Figure 3. Configuration Example.*
 
@@ -62,7 +62,7 @@ Obviously, the first step is to configure a new access control list that matches
 
 Cisco devices support two types of ACLs: **standard**and **extended**. Each one can be configured using two different methods: either by assigning a number as an ID or by using a human-defined name as an ID. This yields the following combinations, as illustrated in the diagram below.
 
-![IPv4 Access Control Lists (ACLs)](../images/network-security/08-acl-basics--04.svg)
+![IPv4 Access Control Lists (ACLs)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--04.svg)
 
 *Figure 4. IPv4 Access Control Lists (ACLs).*
 
@@ -96,7 +96,7 @@ ip access-list standard 50
 
 Now, let's examine the structure of the access-list. An Access Control List (ACL) is made up of a series of Access Control Entries (ACEs). Each entry is a rule that instructs the device on how to handle specific traffic.
 
-![Basic structure of an ACL](../images/network-security/08-acl-basics--05.svg)
+![Basic structure of an ACL](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--05.svg)
 
 *Figure 5. Basic structure of an ACL.*
 
@@ -124,7 +124,7 @@ Cisco routers can apply ACLs to packets either when they enter an interface (**i
 
 If the ACL is applied inbound, it checks the packet before the router decides where to send it. If applied outbound, the ACL checks the packet after the router has made the forwarding decision and chosen the exit interface. The idea is visualized below.
 
-![Packet Directions](../images/network-security/08-acl-basics--06.svg)
+![Packet Directions](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--06.svg)
 
 *Figure 6. Packet Directions.*
 
@@ -139,7 +139,7 @@ In the figure, there are four interfaces through which the packets between the P
 
 It is essential to understand that direction is related to the fact that standard ACLs can only match the source IP address in a packet. This means they work best in a direction where the IP you want to match is the source. If the traffic is traveling in the opposite direction, **the same IP address will appear as the destination**, and the standard ACL will not match it. For example, we want to match PC2's source IP address 10.1.1.4. When PC2 communicates with a corporate server at 172.16.1.1, its IP address, 10.1.1.4, appears as the source IP only in the direction from PC2 towards the corporate network, as shown in the diagram below.
 
-![ACL Direction](../images/network-security/08-acl-basics--07.svg)
+![ACL Direction](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--07.svg)
 
 *Figure 7. Traffic Direction.*
 
@@ -158,7 +158,7 @@ interface Gi0/0
 
 Once the ACL is applied to an interface, the router **checks every IP packet** that comes in through that interface against the access control list and decides whether to allow or block it.
 
-![Explicit Deny Any](../images/network-security/08-acl-basics--08.svg)
+![Explicit Deny Any](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/08-acl-basics--08.svg)
 
 *Figure 8.Explicit Deny Any.*
 

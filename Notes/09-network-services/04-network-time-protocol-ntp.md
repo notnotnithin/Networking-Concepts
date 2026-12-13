@@ -14,7 +14,7 @@ At the end of the lesson, you can download the EVE-NG file to practice the NTP c
 
 The system clock is the primary timekeeping mechanism a network device uses while it's operational. On most network devices, **it is a software-based clock that relies on the device's CPU** and internal timers to keep track of time.
 
-![System Clock](../images/network-services/04-network-time-protocol-ntp--01.svg)
+![System Clock](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--01.svg)
 
 *Figure 1. System Clock.*
 
@@ -42,7 +42,7 @@ The abbreviation NTP stands for Network Time Protocol. **It is the protocol that
 
 NTP uses IP/UDP on destination port 123 to exchange NTP timestamps and accurately calculate the current time within microseconds. Generally, it is a request-response message exchange, as shown in the following high-level diagram.
 
-![NTP high-level process](../images/network-services/04-network-time-protocol-ntp--02.svg)
+![NTP high-level process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--02.svg)
 
 *Figure 2. NTP high-level process.*
 
@@ -60,7 +60,7 @@ The human-readable time for the NTP timestamp D0CDE881.9A6A9005 is January 4, 20
 
 NTP is a request-respone protocol. Every device asks its upstream NTP server what time it is and learns the time. However, somewhere in the chain of NTP servers, a device must **learn the time from a highly accurate source**, such as an atomic clock or GPS satellite. This device providing very precise time **is referred to as the reference clock**. Typically, in many networks, the reference clock is a purpose-built device with a GPS receiver or external Internet time server such as time1.google.com.
 
-![GPS Satellites](../images/network-services/04-network-time-protocol-ntp--03.svg)
+![GPS Satellites](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--03.svg)
 
 *Figure 3. GPS Satellites.*
 
@@ -70,13 +70,13 @@ For example, an atomic clock is a highly precise timepiece that uses the vibrati
 
 NTP is a stateless request-response protocol. Every router asks its upstream NTP server what the time is. This creates the following problem: How can a device understand its distance from the reference clock? This is the same as asking **how accurate the time I receive is.** For example, how can R1 understand how many hops are between him and the authoritative time source and how precise the time it gets?
 
-![What is Stratum?](../images/network-services/04-network-time-protocol-ntp--04.svg)
+![What is Stratum?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--04.svg)
 
 *Figure 4. What is Stratum?*
 
 NTP uses **the concept of a stratum** to define how far away (in hops) a client is from an authoritative source of time, such as an atomic clock or GPS satellite. The source of time is at the top of the hierarchy and has a stratum of 0, as shown in the diagram below.
 
-![NTP Stratum Levels](../images/network-services/04-network-time-protocol-ntp--05.svg)
+![NTP Stratum Levels](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--05.svg)
 
 *Figure 5. NTP Stratum Levels.*
 
@@ -113,7 +113,7 @@ As a general rule of thumb, before configuring a network device (even Windows/Li
 
 Cisco devices have two commands that we use to set up the system clock manually: the command **clock**in global configuration mode and the same command **clock**in EXEC mode, as shown in the diagram below.
 
-![Set the time on a Cisco device](../images/network-services/04-network-time-protocol-ntp--06.svg)
+![Set the time on a Cisco device](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--06.svg)
 
 *Figure 6. Set the time on a Cisco device.*
 
@@ -153,7 +153,7 @@ The most fundamental NTP configuration is fairly simple. There are two general c
 
 For example, let's look at the following diagram. We have four devices that we want to synchronize using NTP. R3 will act as the authoritative reference clock.
 
-![Basic NTP configuration](../images/network-services/04-network-time-protocol-ntp--07.svg)
+![Basic NTP configuration](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--07.svg)
 
 *Figure 7. Basic NTP configuration.*
 
@@ -242,7 +242,7 @@ In real network deployments, it is very unlikely that a router alone will serve 
 
 A more typical design is to have one or more routers synchronizing with a purpose-built hardware device with a precise clock or an external time server over the Internet, as shown in the diagram below.
 
-![Real-world NTP configuration](../images/network-services/04-network-time-protocol-ntp--08.svg)
+![Real-world NTP configuration](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/04-network-time-protocol-ntp--08.svg)
 
 *Figure 8. Real-world NTP configuration.*
 

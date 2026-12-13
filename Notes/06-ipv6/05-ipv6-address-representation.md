@@ -12,7 +12,7 @@ When engineers first encounter IPv6, the most obvious and recognizable feature o
 
 An IPv6 address is **128 bits in length** and is written as **eight groups of four hexadecimal digits**. Each group is separated from the others by colons (:) as shown in figure 1. Hexadecimal characters are not case sensitive, therefore an address can be written either in uppercase or lowercase, both are equivalent.
 
-![Example of an IPv6 address](../images/ipv6/05-ipv6-address-representation--01.png)
+![Example of an IPv6 address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/05-ipv6-address-representation--01.png)
 
 *Figure 1. Example of an IPv6 address*
 
@@ -28,7 +28,7 @@ There are two rules, described in RFCs 2373 and 5952, that help engineers to red
 
 The first rule that we are going to look at is called **Zero Compression**. It says that a double colon (::) can replace a single, contiguous string of one or more groups consisting of all 0s. Example 1 illustrates the use of this rule.
 
-![Shortening IPv6 addresses, Example 1](../images/ipv6/05-ipv6-address-representation--02.png)
+![Shortening IPv6 addresses, Example 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/05-ipv6-address-representation--02.png)
 
 *Figure 2 - Applying Zero Compression - example 1*
 
@@ -38,7 +38,7 @@ Note that Groups 4,5,6 and 7 of the IP address are all zeros. The rule says that
 
 Example 2 illustrates this. Note that there are two contiguous strings of zeros - Group 4 and 5, and Group 7. Having in mind that we can use only one double colon, we can either replace groups 4 and 5 with :: or group 7, but not both.
 
-![Applying Zero Compression - example 2](../images/ipv6/05-ipv6-address-representation--03.png)
+![Applying Zero Compression - example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/05-ipv6-address-representation--03.png)
 
 *Figure 3 - Applying Zero Compression - example 2*
 
@@ -46,7 +46,7 @@ Example 2 illustrates this. Note that there are two contiguous strings of zeros 
 
 The other way to shorten addresses is to omit leading zeros in any group of 4 hexadecimal digits. **The rule applies only to leading zeros and no trailing zeros**. Even if a group consists of 4 zeros 0000 we can only omit the leading 3 - **000**0. This is illustrated in the following example.
 
-![Applying Zero Compression - example 3](../images/ipv6/05-ipv6-address-representation--04.png)
+![Applying Zero Compression - example 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/05-ipv6-address-representation--04.png)
 
 *Figure 4 - Applying Zero Compression - example 3*
 
@@ -56,7 +56,7 @@ Note that all underscored groups have at least on leading zero. For groups 2,3 a
 
 The shortest possible representation is achieved by combining both rules we have discussed. Let's get the IP address from example 3 and apply rule 1 and rule 2 at the same time.
 
-![Applying Zero Compression - example 4](../images/ipv6/05-ipv6-address-representation--05.png)
+![Applying Zero Compression - example 4](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/05-ipv6-address-representation--05.png)
 
 *Figure 5 - Applying Zero Compression - example 4*
 
@@ -132,7 +132,7 @@ In IPv6, there is no dotted-decimal representation but only CIDR notation such a
 
 The prefix length is a decimal value showing that the number of leftmost bits of the address is the network portion. Let's take 2001:aaaa:bbbb:cccc:0:0:0:10/64 for example. The netmask length of 64 means that the IPv6 subnet is 2001:aaaa:bbbb:cccc::/64 and 2001:aaaa:bbbb:cccc::10 is a node in this subnet.
 
-![IPv6 Prefix Notation](../images/ipv6/05-ipv6-address-representation--06.png)
+![IPv6 Prefix Notation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/05-ipv6-address-representation--06.png)
 
 *Figure 6. IPv6 Prefix Notation*
 

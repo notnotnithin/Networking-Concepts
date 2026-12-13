@@ -41,7 +41,7 @@ command in global configuration mode. Because some of the parameters are optiona
 
 One of the most common methods for configuring ipv6 static routes is by specifying an outgoing interface and a link-local next-hop. This is a convenient way to use static routing on segments where there are no global unicast addresses configured.
 
-![Configuring IPv6 Static Route Method 1](../images/ipv6/14-ipv6-static-routing--01.svg)
+![Configuring IPv6 Static Route Method 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/14-ipv6-static-routing--01.svg)
 
 *Figure 1. Configuring IPv6 Static Route Method 1*
 
@@ -92,7 +92,7 @@ This entry in the routing table can be translated as "**Send packets destined to
 
 This is the same example as Method 1 with the only difference being the next-hop address. Instead of a link-local address, we can specify a global unicast address as shown in Figure 2. There is no functional difference comparing to Method 1. If all nodes on the link have GUA addresses, this is the recommended way of specifying static routes.
 
-![Configuring IPv6 Static Route Method 2](../images/ipv6/14-ipv6-static-routing--02.svg)
+![Configuring IPv6 Static Route Method 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/14-ipv6-static-routing--02.svg)
 
 *Figure 2. Configuring IPv6 Static Route Method 2*
 
@@ -135,7 +135,7 @@ This entry in the routing table can be translated as "**Send packets destined to
 
 Another valid way of specifying static routes is by only pointing to a Global Unicast Next-Hop. This type of configuring without specifying an outgoing interface tells the router to do another routing lookup and find the link on which this GUA address is attached to.
 
-#### ![Configuring IPv6 Static Route Method 3](../images/ipv6/14-ipv6-static-routing--03.svg)Figure 3. Configuring IPv6 Static Route Method 3
+#### ![Configuring IPv6 Static Route Method 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/14-ipv6-static-routing--03.svg)Figure 3. Configuring IPv6 Static Route Method 3
 
 The syntax of configuring an IPv6 static route to a GUA next hop is shown below:
 
@@ -172,7 +172,7 @@ L   FF00::/8 (0/0)
 
 Note that the static route in the routing table does not have an outgoing interface. So when packets destined to 2001:1234:A:2::/64 come in, the router knows that it has to forward them to the next-hop 2001:1234:A:B::2, but to find the outgoing interface it has to perform another routing lookup for the next-hop address.
 
-![IPv6 Static Route Recursive Lookup](../images/ipv6/14-ipv6-static-routing--04.svg)
+![IPv6 Static Route Recursive Lookup](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/14-ipv6-static-routing--04.svg)
 
 *Figure 4. IPv6 Static Route Recursive Lookup*
 
@@ -182,7 +182,7 @@ This entry in the routing table can be translated as "**Send packets destined to
 
 In this example, we are going to look at another type of IPv6 Static routing called**Floating Static Route**. This means that when we configure a route, we set a higher **Administrative Distance** than the default value of 1. This is useful in scenarios where we have two paths to a particular destination and want to use one of them as a primary path and the other one as a backup. Such an example is shown in figure 5. Let's say that we want to configure R1 to send all packets via the link between R1 and R2 and only in case of link failure to use the link R1-R3 as a backup path.
 
-![Using a Floating IPv6 Static Routes](../images/ipv6/14-ipv6-static-routing--05.svg)
+![Using a Floating IPv6 Static Routes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/14-ipv6-static-routing--05.svg)
 
 *Figure 4. Using a Floating IPv6 Static Routes*
 
@@ -207,7 +207,7 @@ R1(config)#ipv6 route 2001:1234:A:2::/64 GigabitEthernet0/1 FE80::2 250
 
 Note that at the very end of the command, we specify the value of 250. This is the Administrative Distance of the static route. Routers use the AD value as a measure of the trustworthiness of the source of the routing information. For example, if a router has two routes (static or dynamic), it chooses to use the one with a lower AD value. Therefore in our case, R1 would have two static routes to Subnet 2, the route via R2 with AD of 1 and the route via R3 with AD of 250. Thus the router will use the path via R2 as a primary path and only in case of link failure will use the link via R3.
 
-![Using a Floating IPv6 Static Route as a backup](../images/ipv6/14-ipv6-static-routing--06.svg)
+![Using a Floating IPv6 Static Route as a backup](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/14-ipv6-static-routing--06.svg)
 
 *Figure 6. Using a Floating IPv6 Static Route as a backup*
 

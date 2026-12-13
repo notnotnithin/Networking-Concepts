@@ -8,7 +8,7 @@
 
 In this lesson, we examine the network devices that operate at Layer 2 of the OSI model. We start from the very beginning - the introduction of the network hub - and go all the way to modern days when switches are the most widely adopted devices at the Data Link layer.
 
-![Hub, Bridge, and Switch icons](../images/network-fundamentals/12-hubs-bridges-switches--01.svg)
+![Hub, Bridge, and Switch icons](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--01.svg)
 
 *Hub, Bridge, and Switch icons.*
 
@@ -18,7 +18,7 @@ To really understand what a hub is and what it does in a network, let’s walk t
 
 Simple — **you’d run a cable from the PC to the printer**, as shown in the diagram below. That’s it.
 
-![Two connected devices.](../images/network-fundamentals/12-hubs-bridges-switches--02.svg)
+![Two connected devices.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--02.svg)
 
 *Figure 1. Two connected devices.*
 
@@ -26,7 +26,7 @@ Two devices, one cable, and **life is good**. Your computer can now communicate 
 
 Now, let’s expand the example a little bit. Say you’ve got **three PCs and a few other devices** — like a printer, a server, and a phone. How would you connect all of them together? If you stick to the same logic as before, you’d have to run a cable between each computer and each device, as shown in the diagram below.
 
-![Multiple connected devices](../images/network-fundamentals/12-hubs-bridges-switches--03.svg)
+![Multiple connected devices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--03.svg)
 
 *Figure 2. Multiple connected devices.*
 
@@ -36,7 +36,7 @@ And there's more. Every connection would need to be on its own IP subnet. So now
 
 As the number of devices grows, **things get out of hand very quickly**. Imagine trying to connect 5 computers to 5 servers using this method. The number of cables and IP configurations becomes logarithmically high, as shown in the diagram below.
 
-![Many connected devices.](../images/network-fundamentals/12-hubs-bridges-switches--04.svg)
+![Many connected devices.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--04.svg)
 
 *Figure 3. Many connected devices.*
 
@@ -50,19 +50,19 @@ A hub is a simple network device that connects multiple devices in a local area 
 
 Instead, all devices connect to the hub. **The hub acts like a central point**, making it much simpler to build a small network. You simply plug each device into the hub, allowing them to communicate, as shown in the diagram below.
 
-![Hub connecting multiple devices.](../images/network-fundamentals/12-hubs-bridges-switches--05.svg)
+![Hub connecting multiple devices.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--05.svg)
 
 *Figure 4. Hub connecting multiple devices.*
 
 The hub was the first step in creating the local LAN. It’s a Layer 1 device, which means it works only at the physical layer and **doesn’t really understand what data it's forwarding** — it just copies and sends out the electrical signals to every port.
 
-![Network hub and the OSI model](../images/network-fundamentals/12-hubs-bridges-switches--06.svg)
+![Network hub and the OSI model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--06.svg)
 
 *Figure 5. Network hub and the OSI model.*
 
 For small networks, hubs worked fine. But as networks grew and more devices got connected, new problems started to pop up. One of the main disadvantages of the hub is that it connects all devices into a single collision domain. A collision occurs when **two devices send data at the same time**, and their signals interfere with each other, as shown in the diagram below.
 
-![Network Collision](../images/network-fundamentals/12-hubs-bridges-switches--07.gif)
+![Network Collision](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--07.gif)
 
 *Figure 6. Network Collision (animated).*
 
@@ -70,7 +70,7 @@ For small networks, hubs worked fine. But as networks grew and more devices got 
 
 A collision domain is a part of a network where data collisions can happen. This means that if two devices in the same collision domain try to send data at the same time, their signals interfere with each other — ****a collision occurs****. When that happens, the devices stop, wait, and try again later. This slows down the network.
 
-![Hub creates one collision domain.](../images/network-fundamentals/12-hubs-bridges-switches--08.svg)
+![Hub creates one collision domain.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--08.svg)
 
 *Figure 7. Hub creates one collision domain.*
 
@@ -86,13 +86,13 @@ To solve this problem, engineers invented a more intelligent device called **a n
 
 Bridges were introduced to help solve the problem of **too many devices in one collision domain**. A bridge splits the local network into two collision domains (hence the name "bridge"). By splitting the network into two, each side had fewer devices competing to send data. This meant fewer collisions and better performance.
 
-![Network bridge](../images/network-fundamentals/12-hubs-bridges-switches--09.svg)
+![Network bridge](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--09.svg)
 
 *Figure 8. Network bridge.*
 
 A network bridge **works at Layer 2** (the Data Link) and reads the information in the frame header. It understands MAC addresses and builds a table of which devices are on which side. This allows bridges to perform selective frame forwarding and not only to repeat electrical signals as the hub does.
 
-![Network bridge and the OSI model](../images/network-fundamentals/12-hubs-bridges-switches--10.svg)
+![Network bridge and the OSI model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--10.svg)
 
 *Figure 9. Network bridge and the OSI model.*
 
@@ -104,7 +104,7 @@ In the 1990s, networks continued to grow, and the required speeds continued to i
 
 While bridges could only split a network into two collision domains, **each port of a switch is******a separate collision domain****, as shown in the diagram below.
 
-![Network switch](../images/network-fundamentals/12-hubs-bridges-switches--11.svg)
+![Network switch](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--11.svg)
 
 *Figure 10. Network LAN switch.*
 
@@ -114,7 +114,7 @@ Each device connected to a switch **gets its own collision domain**, so they don
 
 A network switch works at Layer 2 of the OSI model and uses MAC addresses to decide where to send data. When a device sends data, the switch looks at the destination MAC address and forwards the data only to the correct device, not to everyone. This saves bandwidth and reduces unnecessary traffic.
 
-![Network switch and OSI model](../images/network-fundamentals/12-hubs-bridges-switches--12.svg)
+![Network switch and OSI model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--12.svg)
 
 *Figure 11. Network switch and OSI model.*
 
@@ -122,13 +122,13 @@ Each device connected to a switch has its own collision domain, so multiple devi
 
 The primary function of a network switch is **to connect multiple devices in a local network (LAN)** and forward data only to the specific device it’s meant for. It does this by reading the Ethernet header of frames, learning the MAC addresses of connected devices, and building a MAC address table. Then, it sends frames directly to the correct port according to the MAC address table. This improves speed, reduces collisions, and allows devices to communicate efficiently. We go into great detail about how switches work in our [Ethernet course](https://www.networkacademy.io/ccna/ethernet), part of our CCNA learning path.
 
-![What is a network switch?](../images/network-fundamentals/06-data-link-layer--07.svg)
+![What is a network switch?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--07.svg)
 
 *Figure 12. What is a network switch?*
 
 It is essential to understand that from the end devices' point of view, ****switches are invisible****. You can think of a switch like a power strip—it gives you more ports, but doesn’t interfere with the traffic itself. Devices like computers, printers, or IP phones don’t interact directly with the switch or **even know it’s there**. That's why in most high-level diagrams, switches are drawn as lines that represent a subnet, as shown in the diagram below.
 
-![Figure 13. Network switch function](../images/network-fundamentals/12-hubs-bridges-switches--14.svg)
+![Figure 13. Network switch function](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--14.svg)
 
 *Figure 13. Network switch function.*
 
@@ -142,7 +142,7 @@ Switches **don’t decapsulate and re-encapsulate frames**. They’re transparen
 
 Lastly, let's touch on the different roles a switch can take in a modern network design, especially in enterprise environments. Switches are used in three main layers: access, distribution, and core. Each layer has a different role and uses different types of switches depending on speed, features, and number of ports.
 
-![Types of switches](../images/network-fundamentals/12-hubs-bridges-switches--15.svg)
+![Types of switches](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--15.svg)
 
 *Figure 14. Types of switches.*
 
@@ -158,7 +158,7 @@ Each of these switch roles supports the scalability, performance, and manageabil
 
 In this lesson, we explored how Layer 2 devices have evolved, starting from hubs, through bridges, and finally to modern switches.
 
-![Hub vs. Bridge vs. Switch](../images/network-fundamentals/12-hubs-bridges-switches--16.svg)
+![Hub vs. Bridge vs. Switch](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/12-hubs-bridges-switches--16.svg)
 
 *Figure 15. Hub vs. Bridge vs. Switch.*
 

@@ -12,7 +12,7 @@ This lesson covers the most commonly used protocol for topology discovery: Cisco
 
 Cisco Discovery Protocol (CDP) is a proprietary Layer 2 network protocol developed by Cisco Systems. It allows Cisco devices to share information with other **directly connected Cisco devices**,enabling them to discover each other and exchange information. The protocol is enabled by default and requires no additional configuration to start working. It is plug-and-play. You power up a Cisco device, and it starts sending CDP messages out of every interface, as shown in the diagram below.
 
-![What is CDP?](../images/network-services/05-cisco-discovery-protocol-cdp--01.svg)
+![What is CDP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/05-cisco-discovery-protocol-cdp--01.svg)
 
 *Figure 1. What is CDP?*
 
@@ -30,7 +30,7 @@ CDP messages include the following information, as shown in the diagram above:
 
 The CDP protocol plays a few key roles in the network operation at the data-link layer, as shown in the diagram below:
 
-![Why do we need CDP?](../images/network-services/05-cisco-discovery-protocol-cdp--02.svg)
+![Why do we need CDP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/05-cisco-discovery-protocol-cdp--02.svg)
 
 *Figure 2. Why do we need CDP?*
 
@@ -43,7 +43,7 @@ The CDP protocol plays a few key roles in the network operation at the data-link
 
 Let's now see how we can use CDP to discover the network topology. For this example, we are going to use the network shown in the diagram below.
 
-![CDP verification](../images/network-services/05-cisco-discovery-protocol-cdp--03.svg)
+![CDP verification](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/05-cisco-discovery-protocol-cdp--03.svg)
 
 *Figue 3. CDP verification.*
 
@@ -70,7 +70,7 @@ Notice that each line lists a directly connected device (a CDP neighbor).
 
 Notice something essential: **SW1 only sees the directly connected devices**, which are R1 and SW2. It cannot see a device one or more hops away, such as R2.
 
-![CDP only discovers connected devices](../images/network-services/05-cisco-discovery-protocol-cdp--04.svg)
+![CDP only discovers connected devices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/05-cisco-discovery-protocol-cdp--04.svg)
 
 *Figure 4. CDP only discovers connected devices.*
 

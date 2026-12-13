@@ -24,7 +24,7 @@ Eventually, people realized something important. In the 1990s, we already had a 
 
 DSL is a technology that provides Internet access using the existing telephone line in a house, as shown in the diagram below.
 
-![DSL Home Internet](../images/network-fundamentals/21-soho--01.svg)
+![DSL Home Internet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--01.svg)
 
 *Figure 1. DSL Home Internet.*
 
@@ -41,7 +41,7 @@ DSL is still widely used today in some parts of the world. However, as Internet 
 
 Another legacy Internet technology that was very popular in some parts of the world is the Cable Internet. It uses the same idea - instead of the Internet Service Provider digging up streets to your home to lay a new cable, **why not use the existing cable infrastructure** for cable TV - **the coaxial cable to your home**. Unlike DSL, which uses telephone lines, cable Internet relies on the TV cable infrastructure to provide high-speed Internet.
 
-![CATV Home Internet](../images/network-fundamentals/21-soho--02.svg)
+![CATV Home Internet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--02.svg)
 
 *Figure 2. CATV Home Internet.*
 
@@ -57,7 +57,7 @@ Both DSL and Cable Internet rely on copper cables to bring the service to the ho
 
 The distance issue is even more serious - it is not only technical but also financial. The shorter distance limit means the provider must build more points of presence (PoP) to keep customers within range. Each PoP costs money to install, maintain, and power. That means distance **directly affects how much it costs** the provider to deliver Internet service.
 
-![Copper vs. Fiber cables](../images/network-fundamentals/21-soho--03.jpg)
+![Copper vs. Fiber cables](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--03.jpg)
 
 *Figure 3. Copper vs. Fiber cables.*
 
@@ -69,7 +69,7 @@ Fiber Internet is the most advanced form of home Internet today because **it use
 
 With Fiber to the Home (FTTH), the fiber-optic line runs all the way from the provider directly into your home, as shown in the diagram below. This gives you the full benefit of fiber speeds, often in the range of gigabits per second. It is the fastest and most reliable type of home Internet connection.
 
-![Fiber-to-the-home (FTTH) Internet](../images/network-fundamentals/21-soho--04.svg)
+![Fiber-to-the-home (FTTH) Internet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--04.svg)
 
 *Figure 4. Fiber-to-the-home (FTTH) Internet.*
 
@@ -81,7 +81,7 @@ Some of the latest home Internet technologies go beyond cables and fiber. Two po
 
 Starlink is a satellite Internet service created by SpaceX. Unlike older satellite Internet that used satellites far away in space, Starlink uses thousands of small satellites in low Earth orbit (LEO). Hence, the connection has much lower delay and faster speeds, often similar to cable internet in some areas.
 
-![Wireless Modern Home Internet](../images/network-fundamentals/21-soho--05.svg)
+![Wireless Modern Home Internet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--05.svg)
 
 *Figure 5. Wireless Modern Home Internet.*
 
@@ -93,7 +93,7 @@ Both technologies are a great alternative to the stationary cable Internet and f
 
 Lastly, let's bring our focus to the number of network devices that a typical home office network has - usually just one main device: **the home Wi-Fi router**. This single box works as a switch, router, firewall, and wireless access point all in one, as shown in the diagram below.
 
-![Home Wi-Fi routers](../images/network-fundamentals/21-soho--06.svg)
+![Home Wi-Fi routers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--06.svg)
 
 *Figure 6. Home Wi-Fi routers.*
 
@@ -105,7 +105,7 @@ Office networks are similar to home ones, but they work on a bigger scale. For e
 
 The following diagram shows a simple example of a small office in a three-story building. Each floor has its own LAN switch. To connect all floors together, each floor’s switch links **to one central distribution switch**. So, if a computer on the third floor wants to send data to a printer on the first floor, the data goes through the 3rd floor's local switch, down to the distribution switch, and then through the 1st floor's local switch to reach the printer.
 
-![Small Office](../images/network-fundamentals/21-soho--07.svg)
+![Small Office](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--07.svg)
 
 *Figure 7. Small Office.*
 
@@ -120,7 +120,7 @@ One important thing that we must cover when talking about Small Office Home Offi
 
 The demarcation point (or demarc) is the physical point where **the service provider’s network ends and the customer’s network begins**. In homes, it’s usually where the provider’s cable, fiber, or telephone line enters the building, and from there, the homeowner’s equipment (like a router) takes over.
 
-![What is a demarcation point?](../images/network-fundamentals/21-soho--08.svg)
+![What is a demarcation point?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/21-soho--08.svg)
 
 *Figure 8. What is a demarcation point?*
 

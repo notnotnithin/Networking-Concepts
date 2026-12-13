@@ -18,7 +18,7 @@ The original IEEE 802.1d spanning-tree protocol (commonly referred to as common 
 
 We are going to use the following diagram to start discussing each of the common STP inefficiencies.
 
-![Inefficiencies of Common Spanning-Tree (CST)](../images/spanning-tree/14-introduction-to-pvst--01.svg)
+![Inefficiencies of Common Spanning-Tree (CST)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/14-introduction-to-pvst--01.svg)
 
 *Figure 1. Inefficiencies of Common Spanning-Tree (CST).*
 
@@ -32,7 +32,7 @@ In a simple triangular network topology connecting three buildings, Common Spann
 
 Imagine that this blocked link is a high-quality fiber optic line. It took years to plan and install, with high costs for digging, permits, and hardware. But due to CST’s limitation, the link is not used for any traffic—it just sits idle, waiting for a failure on the active path.
 
-![CST Wasted Bandwidth](../images/spanning-tree/14-introduction-to-pvst--02.svg)
+![CST Wasted Bandwidth](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/14-introduction-to-pvst--02.svg)
 
 *Figure 2. CST Wasted Bandwidth.*
 
@@ -46,7 +46,7 @@ Because CST blocks one of the links between the buildings, traffic cannot always
 
 VoIP traffic doesn't need much bandwidth, but it does need low latency and minimal delay. When CST blocks the direct fiber link—often the fastest path—voice packets are rerouted through longer paths. This adds delay, increases jitter, and can affect call quality.
 
-![CST Suboptimal paths](../images/spanning-tree/14-introduction-to-pvst--03.svg)
+![CST Suboptimal paths](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/14-introduction-to-pvst--03.svg)
 
 *Figure 3. CST Suboptimal paths.*
 
@@ -54,7 +54,7 @@ In this case, CST creates a suboptimal traffic path. The network physically has 
 
 In every network, there are multiple different types of traffic, usually separated in different VLANS. Engineers realized that it much more efficient to be able to define different loop-free topologies per VLAN so that different traffic takes different paths over the switched networks, as shown in the diagram below.
 
-![Per-VLAN Spanning Tree](../images/spanning-tree/14-introduction-to-pvst--04.svg)
+![Per-VLAN Spanning Tree](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/14-introduction-to-pvst--04.svg)
 
 *Figure 4. Per-VLAN Spanning Tree.*
 

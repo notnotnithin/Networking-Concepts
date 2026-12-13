@@ -10,13 +10,13 @@ This lesson summarizes the OSPF theory we have learned in our course. It is stru
 
 The following image is the OSPF Cheat Sheets Part 1.
 
-![OSPF Cheat Sheets Part 1](../images/ospf/32-course-summary-cheat-sheet--01.svg)
+![OSPF Cheat Sheets Part 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/32-course-summary-cheat-sheet--01.svg)
 
 *OSPF Cheat Sheets Part 1*
 
 The following image is the OSPF Cheat Sheets Part 2.
 
-![OSPF Cheat Sheets Part 2](../images/ospf/32-course-summary-cheat-sheet--02.svg)
+![OSPF Cheat Sheets Part 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/32-course-summary-cheat-sheet--02.svg)
 
 *OSPF Cheat Sheets Part 2*
 

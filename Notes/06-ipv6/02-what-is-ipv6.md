@@ -14,7 +14,7 @@ IPv4 was introduced in the late 1970s and was first officially described in [RFC
 
 Later on, in the early 1990s and 2000s, the world wide web (www) was introduced and Internet users increased drastically. But even then, connected devices were in the number of tens of millions and the IPv4 address space seemed enough for many years to come. Then in the early 2010s, mobile devices took over our lives and the number of Internet users skyrocketed very quickly. You can see in figure 1 that in 2012, there were 8.8 billion connected devices. This brings up the question - **how could 8 billion devices being connected to the global network if there are only 4.29 billion possible IPv4 addresses?**
 
-![Expected number of connected devices on the Internet by 2030](../images/ipv6/02-what-is-ipv6--01.png)
+![Expected number of connected devices on the Internet by 2030](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/02-what-is-ipv6--01.png)
 
 *Figure 1. Expected number of connected devices on the Internet by 2030*
 
@@ -26,7 +26,7 @@ At this point, you may be wondering, who assign public IP addresses and who cont
 
 Therefore, IANA is the authority that assigns IP addresses in large /8 blocks to the five Regional Internet Registries (RIPs). Using these large /8 address blocks, the RIPs then provide public addresses to Service Providers, Cloud Providers, and other end customers.
 
-![The five Regional Internet Providers (RIPs) and the areas they manage.](../images/ipv6/02-what-is-ipv6--02.png)
+![The five Regional Internet Providers (RIPs) and the areas they manage.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/02-what-is-ipv6--02.png)
 
 *Figure 2. The five Regional Internet Providers (RIPs) and the areas they manage ​​​​​​Source: iana.org*
 
@@ -71,7 +71,7 @@ At first glance, many engineers think that IPv6 is just a larger address space a
 - **Multiple IPv6 addresses per device** - Hosts can have multiple IPv6 addresses on the same subnet. This allows for improved security, greater privacy, and creates the possibility for additional network features.
 - **New address types** - New network layer address types were included in the IPv6 suite such as non-routable IPv6 link-local addresses.
 
-![Differences between IPv4 and IPv6](../images/ipv6/02-what-is-ipv6--03.png)
+![Differences between IPv4 and IPv6](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/02-what-is-ipv6--03.png)
 
 *Figure 3. Differences between IPv4 and IPv6*
 
@@ -81,7 +81,7 @@ It is important to note that because of the IPv6 different address length, many 
 
 After IPv6 was first defined in RFC 1883, its adoption process was slower than initially expected. At some point in the 2000s, engineers expected that all networks in the world will transition to IPv6 only in the next couple of years. This never really happened though, because there was no strong incentive from a revenue standpoint to replace network equipment and applications. In figure 4, some important landmarks are shown.
 
-![IPv6 Timeline](../images/ipv6/02-what-is-ipv6--04.png)
+![IPv6 Timeline](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/02-what-is-ipv6--04.png)
 
 *Figure 4. IPv6 Timeline*
 
@@ -89,7 +89,7 @@ After IPv6 was first defined in RFC 1883, its adoption process was slower than i
 
 In some countries such as India, Japan, and the USA, mobile networks have very high levels of IPv6 deployment. Additionally, some of the largest IT companies in the world such as Amazon, Microsoft, Linkedin, and Facebook already started the process of turning IPv4 off within their datacentres and use only IPv6. For example, Facebook transitioned to using 100% IPv6 addresses in all of its data centers in 2017 and is working on rolling out IPv6 to the rest of the infrastructure.
 
-![Countries where IPv6 deployment is greater than 15%](../images/ipv6/02-what-is-ipv6--05.png)
+![Countries where IPv6 deployment is greater than 15%](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/02-what-is-ipv6--05.png)
 
 *Figure 5. Countries where IPv6 deployment is greater than 15% as of 2018. Source: internetsociety.org*
 

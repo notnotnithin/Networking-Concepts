@@ -21,7 +21,7 @@ Routers can be connected via various types of WAN services. Many old and new WAN
 
 In that context, when an OSPF router connects to a WAN link, how can it determine the WAN service's properties?
 
-![Why does OSPF need different network types?](../images/ospf/13-ospf-network-types--01.svg)
+![Why does OSPF need different network types?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/13-ospf-network-types--01.svg)
 
 *Figure 1. Why does OSPF need different network types?*
 
@@ -42,7 +42,7 @@ Router(config-if)# ip ospf network ?
 
 Let's start with the three main types, which are used 99% of the time and are within the scope of the CCNA exam.
 
-![Main OSPF Network Types](../images/ospf/13-ospf-network-types--02.svg)
+![Main OSPF Network Types](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/13-ospf-network-types--02.svg)
 
 *Figure 2. Main OSPF Network Types*
 
@@ -59,7 +59,7 @@ When an OSPF interface is configured as Point-to-Point (explicitly or by default
 
 The point-to-point type is the most simple and straightforward one. It is used on WAN links that support only one-to-one communication. Routers automatically set the network type to point-to-point on Serial links, E1/T1 leased lines, GRE, and IPsec tunnels.
 
-![Point-to-Point](../images/ospf/13-ospf-network-types--03.svg)
+![Point-to-Point](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/13-ospf-network-types--03.svg)
 
 *Figure 3. Point-to-Point*
 
@@ -165,7 +165,7 @@ Broadcast is the most used network type because it is the default one on Etherne
 
 The Broadcast type assumes that **the interface is connected to a multi-access segment** (meaning every node can communicate with any other) **and that broadcasting/multicasting is allowed**. In the LAN, both those capabilities are always true. However, one of these requirements may not be true for certain WAN services.
 
-![Broadcast](../images/ospf/13-ospf-network-types--04.svg)
+![Broadcast](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/13-ospf-network-types--04.svg)
 
 *Figure 4. Broadcast.*
 
@@ -269,7 +269,7 @@ When an OSPF interface is configured as P2MP (explicitly), it assumes the follow
 
 The P2MP network type is used only on hub-and-spoke WAN services such as Frame Relay and DMVPN. It is not configured by default on any interface. A network administrator must explicitly configure it, as shown in the diagram below.
 
-![Point-to-Multipoint](../images/ospf/13-ospf-network-types--05.svg)
+![Point-to-Multipoint](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/13-ospf-network-types--05.svg)
 
 *Figure 5. Point-to-Multipoint.*
 
@@ -290,7 +290,7 @@ When an OSPF interface is configured as NBMA (explicitly), it assumes the follow
 
 The NBMA type is basically **the same as the Broadcast one.**The only difference is that the multiaccess network does not support multicast/broadcast (hence the name NBMA). NBMA is not configured by default on any interface. A network administrator must explicitly configure it, as shown in the diagram below.
 
-![Non-Broadcast (NBMA)](../images/ospf/13-ospf-network-types--06.svg)
+![Non-Broadcast (NBMA)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/13-ospf-network-types--06.svg)
 
 *Figure 6. Non-Broadcast (NBMA).*
 

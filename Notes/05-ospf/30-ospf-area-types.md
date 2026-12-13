@@ -14,7 +14,7 @@ In short, a larger LSDB means more SPF calculation, which requires more RAM and 
 
 An OSPF area is a collection of router interfaces configured with the same area ID. Its main benefit is that ****it isolates the routers inside from external changes****. It contains the topological LSAs Type 1 and 2, which are not advertised by ABRs. Hence, any topological changes within one OSPF area do not trigger the execution of the SPF algorithm in another one, as shown in the diagram below. This makes the network more efficient, stable, and scalable.
 
-![Advantages of using OSPF Areas](../images/ospf/30-ospf-area-types--01.svg)
+![Advantages of using OSPF Areas](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/30-ospf-area-types--01.svg)
 
 *Figure 1. Advantages of using Areas.*
 
@@ -39,7 +39,7 @@ Let's start with the first special type. A stub area **does not receive external
 
 Consider the following example. We have an OSPFv2 network divided into several areas. We have an ASBR that redistributes 50,000 external EIGRP routes into the OSPF domain. This means **the ASBR generates 50,000 LSAs Type 5** and floods them into the area it connects to. Since LSAs Type 5 are forwarded unchanged by the ABRs, every router inside every area receives those external LSAs. Therefore, every OSPF router inside every area stores the 50,000 LSAs in its LSDB database and runs them through the SPF algorithm (which roughly makes n log n number of calculations where n is the number of LSAs).
 
-![Why do we need a stub area?](../images/ospf/30-ospf-area-types--02.svg)
+![Why do we need a stub area?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/30-ospf-area-types--02.svg)
 
 *Figure 2. Why do we need stub areas?*
 
@@ -51,7 +51,7 @@ To account for such scenarios, the protocol introduces the concept of Stub Areas
 
 A Stub Area reduces the amount of routing information (LSAs) that must be propagated within the area**by not allowing external routes (LSAs Type 5)**, as shown in the diagram below.
 
-![What is the OSPF Stub area?](../images/ospf/30-ospf-area-types--03.svg)
+![What is the OSPF Stub area?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/30-ospf-area-types--03.svg)
 
 *Figure 3. What are Stub areas?*
 
@@ -68,7 +68,7 @@ This restriction helps reduce the size of the LSDB database and improves efficie
 
 TSA is an extension of the stub area. It blocks both external routes (LSA Type 5) and inter-area routes (LSA Type 3), further reducing the LSDB size. It only uses a default route to reach all destinations outside.
 
-![What is a Totally Stubby Area?](../images/ospf/30-ospf-area-types--04.svg)
+![What is a Totally Stubby Area?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/30-ospf-area-types--04.svg)
 
 *Figure 4. What is a TSA?*
 
@@ -80,13 +80,13 @@ When an area is configured as totally stubby, the ABR that connects it to the ba
 
 Recall that a Stub area does not allow external routes by filtering out Type 5 LSAs. This means it could not normally have an ASBR router that redistributes external routes. However, what if an organization suddenly has to redistribute some external routes inside the OSPF domain, **but the ASBR can only be connected to the stub area**, as shown in the diagram below? For example, the organization must interconnect with another corporation, and the only physical way to connect is by using routers inside the stub area.
 
-![Why do we need NSSA?](../images/ospf/30-ospf-area-types--05.svg)
+![Why do we need NSSA?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/30-ospf-area-types--05.svg)
 
 *Figure 5. Why do we need NSSA?*
 
 To account for such scenarios, the protocol introduced the Not-So-Stubby-Area (NSSA) and a new RFC that defined a newer LSA type (Type 7). An NSSA is similar to a stub area but allows the import of external routes into OSPF from an Autonomous System Boundary Router (ASBR) connected inside. These external routes **are advertised as Type 7 LSAs within the NSSA** and are converted to Type 5 LSAs when they reach the ABR that connects to the backbone, as shown in the diagram below.
 
-![What is NSSA?](../images/ospf/30-ospf-area-types--06.svg)
+![What is NSSA?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/30-ospf-area-types--06.svg)
 
 *Figure 6. What is NSSA?*
 

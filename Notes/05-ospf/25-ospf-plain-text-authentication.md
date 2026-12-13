@@ -16,7 +16,7 @@ You can download the EVE-NG file used in this lab at the end of the lesson to pr
 
 By default, **all OSPF-enabled interfaces are set to authentication type 0 (None)**, meaning no authentication at all. From a security standpoint, this implies that, with the default settings, nothing stops a rogue device from potentially joining your OSPF routing domain and injecting false routing information, as shown in the diagram below.
 
-![Why do we need OSPF Authentication?](../images/ospf/25-ospf-plain-text-authentication--01.svg)
+![Why do we need OSPF Authentication?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/25-ospf-plain-text-authentication--01.svg)
 
 *Figure 1. Why do we need OSPF Authentication?*
 
@@ -26,7 +26,7 @@ An unauthenticated OSPF network is vulnerable to various routing attacks, such a
 - **Man-in-the-Midlle (MiM)** - In the data plane, this leads to intercepting and snooping on corporate traffic, as shown in the diagram below.
 - **Denial of Service (DoS)** - The rouge device can also flood the network with an excessive number of LSAs, overwhelming all other devices in the area.
 
-![Man in the middle Attack](../images/ospf/25-ospf-plain-text-authentication--02.svg)
+![Man in the middle Attack](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/25-ospf-plain-text-authentication--02.svg)
 
 *Figure 2. Man in the middle Attack.*
 
@@ -40,7 +40,7 @@ Let's start with the most basic form of authentication that the protocol support
 
 It is the most basic OSPF security mechanism, protecting routers from accepting OSPF messages from malicious devices, as shown in the diagram below.
 
-![OSPF Plain Text Password](../images/ospf/25-ospf-plain-text-authentication--03.svg)
+![OSPF Plain Text Password](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/25-ospf-plain-text-authentication--03.svg)
 
 *Figure 3. OSPF Plain Text Password.*
 
@@ -52,7 +52,7 @@ Plain Text Authentication means the password goes in clear text over the OSPF me
 
 OSPF authentication is enabled **per interface**. When enabled, the router verifies the authentication key of each routing update packet it receives on that interface. Each neighbor on the link must share the same authenticating key. The key is often called the "password" and is set at each interface during configuration. You can configure different authentication types and keys on a router, as shown in the diagram below.
 
-![Per-interface Auth Type and Key](../images/ospf/25-ospf-plain-text-authentication--04.svg)
+![Per-interface Auth Type and Key](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/25-ospf-plain-text-authentication--04.svg)
 
 *Figure 4. Per-interface Auth Type and Key.*
 
@@ -106,7 +106,7 @@ Using the area-level method provides some scaling from a configuration point of 
 
 Let's now walk through the following configuration example, which will show the differences between the interface-level and the area-level configuration methods. We use the following lab topology.
 
-![Configuration Topology](../images/ospf/25-ospf-plain-text-authentication--05.svg)
+![Configuration Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/25-ospf-plain-text-authentication--05.svg)
 
 *Figure 5. Configuration Topology.*
 

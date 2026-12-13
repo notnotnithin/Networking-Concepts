@@ -8,7 +8,7 @@
 
 In this lesson, we examine the top three layers of the OSI model, layers 5, 6, and 7, called the Application, Presentation, and Session. Although there are three different layers, in the CCNA we refer to them as the Application layer because they are typically out of the scope of the network team.
 
-![OSI model: Application layers](../images/network-fundamentals/03-application-layer--01.svg)
+![OSI model: Application layers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/03-application-layer--01.svg)
 
 *Figure 1. OSI model: Application layers.*
 
@@ -18,7 +18,7 @@ In the diagram above, you can see the most common protocols that operate at thes
 
 First, let's start with the fact that there are three layers on top of the OSI model: Application, Presentation, and Session. However, we will discuss them **as one layer**, called the Application. That's because they are typically outside of the scope of the organization's network team. Additionally, some simplified models, such as the TCP/IP model, directly combine them into one layer called Application, as shown below.
 
-![TCP-IP Application layer](../images/network-fundamentals/03-application-layer--02.svg)
+![TCP-IP Application layer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/03-application-layer--02.svg)
 
 *Figure 2. TCP-IP Application layer.*
 
@@ -34,7 +34,7 @@ To understand what we mean by "define the rules", let's walk through the followi
 
 Imagine Joe and Bob communicating as shown in the diagram below. Joe is English and speaks only English, and Bob is French and speaks only French. Will they be able to communicate? **Of course not**.
 
-![Application Layer as a language example](../images/network-fundamentals/03-application-layer--03.svg)
+![Application Layer as a language example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/03-application-layer--03.svg)
 
 *Figure 3. Application Layer as a language example.*
 
@@ -42,7 +42,7 @@ To successfully understand each other, they **need to speak a common language**.
 
 For example, when two people speak English, they both know how words are formed, how sentences are structured, and what certain expressions mean. They follow the rules of grammar, spelling, punctuation, and sentence order. Because both sides use these shared rules, they can communicate, as shown in the diagram below.
 
-![English language as a set of rules](../images/network-fundamentals/03-application-layer--04.svg)
+![English language as a set of rules](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/03-application-layer--04.svg)
 
 *Figure 4. English language as a set of rules.*
 
@@ -50,7 +50,7 @@ If one person started using a completely different structure or ignored the gram
 
 The same idea applies in networking. When two computers communicate, they must follow the same protocols. **A protocol is a set of rules** (like a language rulebook) that defines how to format, send, and receive data. If both computers follow the same protocol, like HTTP, the communication is successful, just like two people speaking the same language.
 
-![HTTP example](../images/network-fundamentals/03-application-layer--05.svg)
+![HTTP example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/03-application-layer--05.svg)
 
 *Figure 5. HTTP example.*
 
@@ -64,7 +64,7 @@ If you are reading this page, it means you sit at your computer or mobile phone,
 
 When you open your web browser and type a website's URL address, the browser automatically requests the website's default web page (often called the home page), as shown in the diagram below.
 
-![How does HTTP work?](../images/network-fundamentals/03-application-layer--06.svg)
+![How does HTTP work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/03-application-layer--06.svg)
 
 *Figure 6. How does HTTP work?*
 

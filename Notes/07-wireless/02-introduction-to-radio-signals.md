@@ -12,7 +12,7 @@ We begin our journey into wireless technologies by walking through the basics of
 
 The most obvious property of wired networks is that **a wire must physically connect any two devices** that want to communicate. The wire must run continuously to both ends and must not be interrupted anywhere in between. Additionally, devices do not connect with ANY kind of wires. Physical cables used in networking follow strict standards (IEEE802.3) for length, quality, foil, connectors, fire resistance, and so on. Therefore, any two devices are connected via a standardized physical cable. This makes communication fast, reliable, and secure because each pair of connected devices uses one cable, which they don’t have to share with anyone else.
 
-![Devices connected by wires](../images/wireless/02-introduction-to-radio-signals--01.svg)
+![Devices connected by wires](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--01.svg)
 
 *Figure 1. Devices connected by wires.*
 
@@ -20,7 +20,7 @@ But everything in life is a trade-off. **A wired connection is fixed,**meaning u
 
 A wireless network eliminates the need for wires. **It uses radio frequency signals to connect devices,** allowing users to move freely while staying connected. Additionally, it allows users to easily connect multiple wireless devices to the network as there’s no limitation due to the number of cables or ports.
 
-![Devices connected wirelessly](../images/wireless/02-introduction-to-radio-signals--02.svg)
+![Devices connected wirelessly](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--02.svg)
 
 *Figure 2. Devices connected wirelessly.*
 
@@ -48,13 +48,13 @@ Okay, now let's examine the basics of wireless communications. In a wired networ
 
 I read the best analogy for explaining radio waves in one of David Hucaby's CCNA Wireless books. Imagine two people standing far apart, holding a long, loose rope. **The rope represents free space**. If one person (the sender) lifts the rope's end and waves it up and down regularly, the other person receives a wave (the receiver). Each wave represents one cycle of movement, and the receiver can see the signal clearly, as shown in the diagram below.
 
-![A rope as a communication medium](../images/wireless/02-introduction-to-radio-signals--03.svg)
+![A rope as a communication medium](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--03.svg)
 
 *Figure 3. A rope as a communication medium.*
 
 In free space, something similar happens with radio waves. Look at the following diagram and imagine that the laptop's antenna is not hidden inside but is actually outside and visible. The laptop's wifi transmitter sends an alternating current through the antenna. **The current is changing directions** (continuously changing between a positive and negative voltage), similar to the person with the rope waving up and down. This creates an electric field similar to the waves on the loose rope, as shown in the diagram below.
 
-![Understanding what is an antenna](../images/wireless/02-introduction-to-radio-signals--04.gif)
+![Understanding what is an antenna](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--04.gif)
 
 *Figure 4. Understanding RF signal transmission.*
 
@@ -62,7 +62,7 @@ In our imaginary example, the antenna is outside the device. In reality, antenna
 
 The antenna **also creates a magnetic field** that is perpendicular to the electric field. These fields move together, always at right angles to each other, and spread outward in all directions, as shown in the diagram below.
 
-![Electric and Magnetic fields propagation](../images/wireless/02-introduction-to-radio-signals--05.svg)
+![Electric and Magnetic fields propagation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--05.svg)
 
 *Figure 5. Electric and Magnetic fields propagation.*
 
@@ -76,7 +76,7 @@ This is the foundation of electromagnetism and how wireless communication works�
 
 Radio waves have multiple properties, the most important of which is frequency. The frequency is **the number of times the wave completes a full up-and-down cycle in one second**. We measure frequency in Hertz (Hz). The following diagram shows how we measure and calculate the frequency of an electromagnetic wave.
 
-![What is Frequency?](../images/wireless/02-introduction-to-radio-signals--06.svg)
+![What is Frequency?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--06.svg)
 
 *Figure 6. What is Frequency?*
 
@@ -98,13 +98,13 @@ Over the years, humans have measured and studied frequencies ranging from 1 Hz t
 
 RF signals are often described by their frequency, but it can be hard to imagine their size as they move through space. Wavelength measures the physical distance a wave travels during one complete cycle. The Greek symbol for wavelength is lambda (λ).
 
-![Wavelenght](../images/wireless/02-introduction-to-radio-signals--07.svg)
+![Wavelenght](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--07.svg)
 
 *Figure 7. Wavelength.*
 
 RF waves always travel at a constant speed. In a vacuum, they move at the speed of light, but in air, they are slightly slower. Notice that as the frequency increases, the wavelength gets shorter. Higher frequencies mean smaller waves that cover less distance.
 
-![Wavelenght ranges](../images/wireless/02-introduction-to-radio-signals--08.svg)
+![Wavelenght ranges](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--08.svg)
 
 *Figure 8. Wavelength ranges.*
 
@@ -125,7 +125,7 @@ Wavelength is essential when designing antennas. Higher frequencies have shorter
 
 We have seen what frequency is. However, we have not discussed its most essential aspect yet. In nature, there is a very wide range of frequencies—from 1 Hz to 1023 Hz. We call this the frequency spectrum. The diagram below visualizes it in a very simplified way.
 
-![The frequency spectrum (simplified)](../images/wireless/02-introduction-to-radio-signals--09.svg)
+![The frequency spectrum (simplified)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--09.svg)
 
 *Figure 9. The frequency spectrum (simplified).*
 
@@ -147,7 +147,7 @@ Bands are divided into smaller parts called ****channels****. Each channel has a
 
 For example, the following diagram shows the channel of the 2.4-GHz band used for wireless LANs. It has 14 channels, each with its own specific frequency. It’s much easier to refer to channels by their numbers instead of their exact frequencies. The channels are spaced evenly, 0.005 GHz apart. This spacing is called channel separation.
 
-![2.4 GHz Wi-Fi channels](../images/wireless/02-introduction-to-radio-signals--10.svg)
+![2.4 GHz Wi-Fi channels](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--10.svg)
 
 *Figure 10. 2.4 GHz Wi-Fi channels.*
 
@@ -159,7 +159,7 @@ Well, the problem is that **RF signals aren’t perfectly narrow**. They spill o
 
 An RF signal isn’t perfectly narrow; instead, it spreads slightly above and below its center frequency, taking up nearby frequencies. The center frequency determines where the channel is located within the frequency band. The range of frequencies a signal uses is called its **bandwidth**and is shown in the diagram below.
 
-![Channel Bandwidth](../images/wireless/02-introduction-to-radio-signals--11.svg)
+![Channel Bandwidth](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--11.svg)
 
 *Figure 11. Channel Bandwidth.*
 
@@ -169,7 +169,7 @@ The short answer is yes, we can, but **every real-world signal needs some bandwi
 
 For example, if you are transmitting on 2.4GHz Wi-Fi channel 6, the center frequency is 2.437 GHz, but the signal's bandwidth (22 MHz) spreads across nearby frequencies. This is true for all channels. When two wireless devices use adjacent overlapping channels (for example, 5 and 6), their signals interfere with each other, as shown in the diagram below.
 
-![Overlapping channels](../images/wireless/02-introduction-to-radio-signals--12.svg)
+![Overlapping channels](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--12.svg)
 
 *Figure 12. Overlapping channels.*
 
@@ -181,13 +181,13 @@ Okay, but what does it mean that "two signals interfere"? Well, to understand, y
 
 Phase is another important property of RF signals. However, it isn’t a property of a single RF signal; it describes **how two or more RF signals with the same frequency relate to each other**. Phase describes how the two waveforms' peaks (high points) and troughs (low points) line up. It is typically measured in degrees, where one wave cycle represents 360 degrees. The start of the cycle equals 0 degrees, while the end of the cycle equals 360 degrees, as shown in the diagram below.
 
-![Phase measure](../images/wireless/02-introduction-to-radio-signals--13.svg)
+![Phase measure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--13.svg)
 
 *Figure 13. Phase measure.*
 
 The following diagram will help you understand the concept. All four waves are RF signals on the same frequency. The wave (0) in red is the main signal. We will measure the phase of the other three waves (1-3) relative to the main signal (0).
 
-![Understanding Phase](../images/wireless/02-introduction-to-radio-signals--14.svg)
+![Understanding Phase](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--14.svg)
 
 *Figure 14. Understanding Phase.*
 
@@ -199,7 +199,7 @@ The following diagram will help you understand the concept. All four waves are R
 
 At this point, you might be wondering why this is important. When two signals are produced at precisely the same time, they will always be in phase. But are they?
 
-![Phase in the real world](../images/wireless/02-introduction-to-radio-signals--15.svg)
+![Phase in the real world](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/02-introduction-to-radio-signals--15.svg)
 
 *Figure 15. Phase in the real world.*
 

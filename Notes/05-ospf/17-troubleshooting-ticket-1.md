@@ -14,7 +14,7 @@ At the end of the lesson, you can download the EVE-NG file and try to troublesho
 
 For this ticket, we are going to use the following initial topology.
 
-![Ticket Initial Topology](../images/ospf/17-troubleshooting-ticket-1--01.svg)
+![Ticket Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/17-troubleshooting-ticket-1--01.svg)
 
 *Figure 1. Ticket Initial Topology.*
 
@@ -35,7 +35,7 @@ Okay, let's start with the troubleshooting process. What is the workflow for tro
 
 Some educators unnecessarily overcomplicate the troubleshooting process, and students have the impression that it is something complex that you need to have "*talent*" to do. In reality, it is pretty simple and straghtforward. ****You****just execute a few show commands on both sides and compare them****, as shown in the diagram below.That's it.
 
-![Neighbor Adjacency Troubleshooting Workflow](../images/ospf/17-troubleshooting-ticket-1--02.svg)
+![Neighbor Adjacency Troubleshooting Workflow](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/17-troubleshooting-ticket-1--02.svg)
 
 *Figure 2. Neighbor Adjacency Troubleshooting Workflow*
 

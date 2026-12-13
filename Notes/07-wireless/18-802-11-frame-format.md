@@ -10,13 +10,13 @@ Network engineers are typically pretty familiar with the Ethernet (802.3) frame 
 
 The following diagram shows a high-level overview of the structure of an Ethernet frame used in switched networks. Notice that it has two layer 2 addresses: Source MAC and Destination MAC. This is important because wireless frames have more than two MAC addresses!
 
-![IEEE 802.3 frame format](../images/wireless/18-802-11-frame-format--01.svg)
+![IEEE 802.3 frame format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--01.svg)
 
 *Figure 1. IEEE 802.3 frame format.*
 
 In traditional Ethernet networks (IEEE 802.3), devices send and receive data in a structured frame format, as shown in the diagram below. Each frame contains two MAC addresses: a source MAC address and a destination MAC address. **The source address is not used for frame delivery** but tells the recipient where to send a reply.
 
-![IEEE 802.3 frames in action](../images/wireless/18-802-11-frame-format--02.svg)
+![IEEE 802.3 frames in action](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--02.svg)
 
 *Figure 2. IEEE 802.3 frames in action.*
 
@@ -36,13 +36,13 @@ The AP acts as a central hub. All data passes through it. Clients are not allowe
 
 To understand the structure of the 802.11 frame, we must recall a few more terms and concepts for context. In wireless networks, the Basic Service Set (BSS) **is the smallest unit of a Wi-Fi network**. It consists of an access point and the wireless clients connected to it. Each BSS has a unique identifier called the BSSID, which is the MAC address of the AP.
 
-![BSS and DS in wireless networks](../images/wireless/18-802-11-frame-format--03.svg)
+![BSS and DS in wireless networks](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--03.svg)
 
 *Figure 3. BSS and DS in wireless networks.*
 
 If we connect multiple BSS together to create a larger area with wifi coverage, we create the so-called Extended Service Set (ESS). ESS is a larger Wi-Fi network made up of multiple BSSs connected through a wired network. This allows clients to move between APs while staying on the same network, enabling roaming. **The entire ESS is identified by a single SSID** (the human-friendly network name).
 
-![Extended Service Set (ESS)](../images/wireless/18-802-11-frame-format--04.svg)
+![Extended Service Set (ESS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--04.svg)
 
 *Figure 4. Extended Service Set (ESS).*
 
@@ -54,7 +54,7 @@ Now, let's look at the 802.11 frame and see how the concepts of Basis Service Se
 
 The following diagram shows the structure of an 802.11 frame. Notice that it starts with a Frame Control field (in yellow). It is essential and doesn't have an analog in Ethernet frames. It defines the frame type **and its direction within the network**.
 
-![802.11 Frame Format](../images/wireless/18-802-11-frame-format--05.svg)
+![802.11 Frame Format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--05.svg)
 
 *Figure 5. 802.11 Frame Format.*
 
@@ -69,7 +69,7 @@ To understand the concept, let's look at a few examples. The following diagram s
 
 **Step 1.**When Client-1 sends wireless frames, it sets the "To DS" bit to 1 and the "From DS" bit to 0, as shown in step 1 in the diagram below (in yellow). This means that the frame is destined for the Distribution System for switching/routing to the correct destination. (Client-1 doesn't know where Client-2 is.)
 
-![802.11 frames between wireless clients](../images/wireless/18-802-11-frame-format--06.svg)
+![802.11 frames between wireless clients](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--06.svg)
 
 *Figure 6. 802.11 frames between wireless clients.*
 
@@ -77,13 +77,13 @@ To understand the concept, let's look at a few examples. The following diagram s
 
 Let's look at another example. Client-2 sends data to Client-3, which is connected somewhere on the wired side of the network. Client-2 sets the directions as shown in step 1 in the diagram below (in yellow).
 
-![802.11 frames between a wireless and a wired clients - reversed.](../images/wireless/18-802-11-frame-format--07.svg)
+![802.11 frames between a wireless and a wired clients - reversed.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--07.svg)
 
 *Figure 7. 802.11 frames between a wireless and a wired clients - reversed.*
 
 When Client-3 responds, the AP changes direction in the 802.11 frame, as shown in step 2 in the diagram below (in yellow). It sets the "**To DS**" bit to 0 and the "**From DS**" bit to 1 to indicate that the traffic is coming from the Distribution System.
 
-![802.11 frames between a wireless and a wired clients](../images/wireless/18-802-11-frame-format--08.svg)
+![802.11 frames between a wireless and a wired clients](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--08.svg)
 
 *Figure 8. 802.11 frames between a wireless and a wired clients.*
 
@@ -93,13 +93,13 @@ The answer is that **there are special cases** where data is not just going betw
 
 One special case occurs when **an AP sends a broadcast frame to all connected clients**, meaning the frame does not originate from the DS. Another example is when a client sends a management frame directly to the AP, making the AP itself the destination.
 
-![From the AP to all clients](../images/wireless/18-802-11-frame-format--09.svg)
+![From the AP to all clients](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--09.svg)
 
 *Figure 9. From the AP to all clients.*
 
 A different scenario arises in mesh networks, where APs communicate wirelessly with each other over backhaul links. Since these links are not part of a basic service set (BSS) or the DS, both direction bits in the frame header are set to 1, indicating that the frame is traveling between APs rather than between clients or the wired network, as shown in the diagram below.
 
-![From AP-2 to AP-1](../images/wireless/18-802-11-frame-format--10.svg)
+![From AP-2 to AP-1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/18-802-11-frame-format--10.svg)
 
 *Figure 10. From AP-2 to AP-1.*
 

@@ -16,7 +16,7 @@ When measured in dBm, the received signal strength typically ranges from 0 dBm t
 
 Each receiver has a sensitivity threshold. If the signal strength is above this threshold, the receiver can properly process the signal and extract useful information. However, if the signal strength falls below this level, the device cannot interpret the signal correctly.
 
-![Received signal drops](../images/wireless/06-interference-rssi-and-snr--01.svg)
+![Received signal drops](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--01.svg)
 
 *Figure 1. Received signal drops.*
 
@@ -44,7 +44,7 @@ SNR = -57dBm -80dBm = 23 dB
 
 This is a good SNR value and the received signal. The receiver can detect the signal and demodulate the useful data.
 
-![Noise Floor Raises](../images/wireless/06-interference-rssi-and-snr--02.svg)
+![Noise Floor Raises](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--02.svg)
 
 *Figure 2. Noise Floor raises.*
 
@@ -58,19 +58,19 @@ Interference in wireless communications occurs when unwanted signals disrupt the
 
 Co-channel interference (CCI) occurs **when multiple wireless devices use the same Wi-Fi channel** in the same place. For example, devices A and B transmit on the same channel 4 in the 2.4 GHz band. What happens is that their signals completely overlap throughout the entire 22-Mhz width of the channel, as shown in the diagram below.
 
-![Co-channel interference](../images/wireless/06-interference-rssi-and-snr--03.svg)
+![Co-channel interference](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--03.svg)
 
 *Figure 3. Same channel interference.*
 
 Although co-channel interference is obviously harmful, it is unavoidable in most wireless deployments. Both the 2.4GHz and 5GHz bands have only a limited number of channels. Depending on the scale of the wireless LAN and the number of access points (AP), it may be impossible to use non-overlapping channels everywhere. Reducing the effects of co-channel interference always starts with **the proper network design**, as shown in the diagram below.
 
-![Channel Planning](../images/wireless/06-interference-rssi-and-snr--04.svg)
+![Channel Planning](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--04.svg)
 
 *Figure 4. Channel Planning.*
 
 A good design takes advantage of wall attenuation. You configure an AP to use the same channel as another AP only if they are at least two walls away from each other. This provides enough separation so that the co-channel interference (CCI) is insignificant and both access points can maintain a healthy signal-to-noise ratio (SNR) in relation to each other, as shown in the diagram below.
 
-![Minimizing CCI interference](../images/wireless/06-interference-rssi-and-snr--05.svg)
+![Minimizing CCI interference](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--05.svg)
 
 *Figure 5. Minimizing CCI interference.*
 
@@ -80,7 +80,7 @@ However, wireless devices can interfere even if they are not transmitting on the
 
 Neighboring Channel Interference (NCI) happens when two wireless signals **on nearby frequencies** interfere with each other. This usually occurs when Wi-Fi devices operate on channels that are too close together. Recall that a WiFi channel has a bandwidth of 22 MHz. This means that if a device transmits on channel 4, for example, it uses frequencies between 2.416 and 2.438 GHz and not only the central channel frequency of 2.427 GHz. Therefore, channels can interfere with each other, as shown in the diagram below.
 
-![Neighboring channel interference](../images/wireless/06-interference-rssi-and-snr--06.svg)
+![Neighboring channel interference](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--06.svg)
 
 *Figure 6. Neighboring channel interference.*
 
@@ -90,7 +90,7 @@ To avoid NCI, it's best to use non-overlapping channels. The best channels to us
 
 In the real world, even non-WiFi devices can cause interference on a particular channel or even the entire Wi-Fi band. For example, a microwave oven near an access point can cause signal disruption, slower speeds, and connection drops on all 2.4GHz channels, as shown in the diagram below.
 
-![Non Wi-Fi interference](../images/wireless/06-interference-rssi-and-snr--07.svg)
+![Non Wi-Fi interference](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--07.svg)
 
 *Figure 7. Non Wi-Fi interference.*
 
@@ -123,7 +123,7 @@ and 92.45 is a constant adjusted for GHz and km units.
 
 Of course, you don't need to remember the formula. You simply need to understand the phenomenon. The diagram below graphically illustrates how much energy a Wi-Fi signal loses moving farther from the access point (AP).
 
-![Free Space Path loss](../images/wireless/06-interference-rssi-and-snr--08.svg)
+![Free Space Path loss](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--08.svg)
 
 *Figure 8. Free Space Path loss.*
 
@@ -131,7 +131,7 @@ The key takeaway is that **signal loss increases with distance and frequency**. 
 
 However, see what happens if we go through some obstacles in the signal path, as shown in the diagram below.
 
-![FSPL plus a wall](../images/wireless/06-interference-rssi-and-snr--09.svg)
+![FSPL plus a wall](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--09.svg)
 
 *Figure 9 FSPL plus a wall.*
 
@@ -141,7 +141,7 @@ As expected, the wall will attenuate the signal. The FSPL will be applied to the
 
 One way to compensate for the FSPL loss is to increase the transmitter’s power or use a higher-gain antenna. However, this can cause interference if multiple transmitters are nearby. A better approach is **to adjust how data is transmitted based on signal conditions**, as shown in the diagram below.
 
-![Dynamic rate shifting](../images/wireless/06-interference-rssi-and-snr--10.svg)
+![Dynamic rate shifting](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/06-interference-rssi-and-snr--10.svg)
 
 *Figure 10. Dynamic rate shifting.*
 

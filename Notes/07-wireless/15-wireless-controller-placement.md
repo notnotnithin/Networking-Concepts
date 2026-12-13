@@ -14,7 +14,7 @@ This lesson discusses how the placement of the wireless controller affects the p
 
 The most common design is to connect the wireless controller to the Core layer of the organization's data center or regional hub, as shown in the diagram below. This design makes a lot of sense in large-scale deployments with hundreds or thousands of access points. In such cases, scalability and available bandwidth at the controller's connection point become important.
 
-![WLC connected to the Core layer](../images/wireless/15-wireless-controller-placement--01.svg)
+![WLC connected to the Core layer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/15-wireless-controller-placement--01.svg)
 
 *Figure 1. WLC connected to the Core layer.*
 
@@ -28,7 +28,7 @@ The main disadvantage is that the client's traffic gets further away from the cl
 
 If most of the organization's wireless traffic is between clients connected via different access points, it makes sense **to locate the wireless controller further down the network topology** and closer to the clients themselves. Cisco offers a network design where the WLC is built into an access switch, as shown in the diagram below.
 
-![WLC embedded at the access layer](../images/wireless/15-wireless-controller-placement--02.svg)
+![WLC embedded at the access layer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/15-wireless-controller-placement--02.svg)
 
 *Figure 2. WLC embedded at the access layer.*
 
@@ -44,7 +44,7 @@ The main disadvantage is scalability, so it is not ideal for large enterprise ne
 
 The third design option we will discuss is Cisco Mobility Express. It is a lightweight wireless solution designed for small—to medium-sized organizations that don't have the staff and resources to manage the complexity of a dedicated controller. Instead of requiring a separate controller (WLC), one of the access points **takes on the role of the controller** while also functioning as a regular AP. This eliminates the need for additional hardware and simplifies network deployment, as shown in the diagram below.
 
-![Mobility Express WLC](../images/wireless/15-wireless-controller-placement--03.svg)
+![Mobility Express WLC](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/15-wireless-controller-placement--03.svg)
 
 *Figure 3. Mobility Express WLC.*
 

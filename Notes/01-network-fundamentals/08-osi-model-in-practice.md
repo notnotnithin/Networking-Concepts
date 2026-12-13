@@ -14,7 +14,7 @@ At the end of the lesson, you can download the traffic capture file (pcap) and o
 
 We are going to use the setup shown in the diagram below to demonstrate **how HTTP traffic is encapsulated** through the layers of the OSI model. Notice that the website that we use is nonexistent; it is only used as a fictitious example for demonstration. However, at home, you can do the same test with any other website.
 
-![OSI Model - Lab Setup](../images/network-fundamentals/08-osi-model-in-practice--01.svg)
+![OSI Model - Lab Setup](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--01.svg)
 
 *Figure 1. OSI Model - Lab Setup.*
 
@@ -30,7 +30,7 @@ You can download Wireshark at this [link](https://www.wireshark.org/download.htm
 
 After installing Wireshark on our computer, go to **Capture > Options**, as shown in the screenshot below.
 
-![Wireshark Menus](../images/network-fundamentals/08-osi-model-in-practice--02.jpg)
+![Wireshark Menus](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--02.jpg)
 
 *Figure 2. Wireshark Menus.*
 
@@ -38,7 +38,7 @@ Next, choose the network interface you want to capture traffic on. This is usual
 
 For example, my computer has two interfaces, as shown in the diagram below. You can see that the first one connects to the network and passes traffic, while the other is sitting idle (the traffic is a straight line).
 
-![Wireshark Start Capture](../images/network-fundamentals/08-osi-model-in-practice--03.jpg)
+![Wireshark Start Capture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--03.jpg)
 
 *Figure 3. Wireshark Start Capture.*
 
@@ -52,7 +52,7 @@ First, let's take a random packet and see how the Wireshark tool **visualizes al
 
 The screenshot below shows the outer header of the frame - the layer 2 Ethernet header. It is one of the simplest headers of all, with only a few fields.
 
-![The Layer 2 header](../images/network-fundamentals/08-osi-model-in-practice--04.jpg)
+![The Layer 2 header](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--04.jpg)
 
 *Figure 4. The Layer 2 header.*
 
@@ -65,7 +65,7 @@ Note that the only significant information in this header is **the source and de
 
 The screenshot below shows the content of the layer 3 header of an IP packet.
 
-![The Layer 3 header](../images/network-fundamentals/08-osi-model-in-practice--05.jpg)
+![The Layer 3 header](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--05.jpg)
 
 *Figure 5. The Layer 3 header.*
 
@@ -87,13 +87,13 @@ Ninety-nine percent of the time, people look at the source and destination IP ad
 
 Now, let's shift our focus to the higher layers of the OSI model. Recall that every client-server HTTP/HTTPS connection starts with the TCP three-way handshake, as shown in the diagram below.
 
-![Expected Three-way Handshake](../images/network-fundamentals/08-osi-model-in-practice--06.svg)
+![Expected Three-way Handshake](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--06.svg)
 
 *Figure 6. Expected Three-way Handshake.*
 
 Let's see how this TCP handshake looks inside the Wireshark tool. Note that the client and the server exchange three TCP packets (more correctly referred to as TCP segments) that **do not carry any data payload**. They are only used to confirm that there is network connectivity between the client and the server at the Network layer.
 
-![Three-way Handshake Capture](../images/network-fundamentals/08-osi-model-in-practice--07.jpg)
+![Three-way Handshake Capture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--07.jpg)
 
 *Figure 7. Three-way Handshake Capture.*
 
@@ -101,7 +101,7 @@ Now let's open the TCP header and look at its content. This packet is the start 
 
 Note the SYN flag in the Flags field. It is used to initiate the TCP connection. Also note the other available flags, such as ACK and FIN.
 
-![The Layer 4 header](../images/network-fundamentals/08-osi-model-in-practice--08.jpg)
+![The Layer 4 header](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--08.jpg)
 
 *Figure 8. The Layer 4 header.*
 
@@ -121,19 +121,19 @@ In short, this packet is the client saying: “*I want to start a TCP connection
 
 Once the client establishes a TCP connection with the server, it requests the web page that the user wants via HTTP, as shown in the diagram below.
 
-![Request page over HTTP](../images/network-fundamentals/08-osi-model-in-practice--09.svg)
+![Request page over HTTP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--09.svg)
 
 *Figure 9. Request page over HTTP.*
 
 Let's look at what this HTTP GET request looks like in Wireshark.
 
-![HTTP](../images/network-fundamentals/08-osi-model-in-practice--10.jpg)
+![HTTP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--10.jpg)
 
 *Figure 10. HTTP.*
 
 Let's examine the HTTP request content from the client (such as a browser) to the web server, as shown in the screenshot below.
 
-![The Layer 7 header](../images/network-fundamentals/08-osi-model-in-practice--11.jpg)
+![The Layer 7 header](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/08-osi-model-in-practice--11.jpg)
 
 *Figure 11. The Layer 7 header.*
 

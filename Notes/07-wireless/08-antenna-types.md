@@ -18,7 +18,7 @@ Each antenna type has a different gain and direction. Higher-gain antennas usual
 
 For students who are just entering the field of wireless communications, it is easier to understand radiowaves and antenna types using analog with light and light sources. Let's make a few analogs that people are familiar with.
 
-![Antenna Types compared to light](../images/wireless/08-antenna-types--01.svg)
+![Antenna Types compared to light](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--01.svg)
 
 *Figure 1. Antenna Types compared to light.*
 
@@ -30,7 +30,7 @@ For students who are just entering the field of wireless communications, it is e
 
 An omnidirectional antenna is designed to provide **360-degree coverage similar to a bare lightbulb**. It is typically shaped like a thin cylinder. It spreads the signal evenly in all directions around it but not along its length, creating a donut-shaped coverage pattern. This makes it ideal for broad coverage in a large room or across a floor when placed in the center. Since it distributes RF energy over a wide area, its gain is relatively low.
 
-![Omnidirectional Antenna](../images/wireless/08-antenna-types--02.svg)
+![Omnidirectional Antenna](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--02.svg)
 
 *Figure 2. Omnidirectional Antenna.*
 
@@ -42,7 +42,7 @@ Omnidirectional antennas typically have a very low gain because their coverage a
 
 Semi-directional antennas focus their RF signal in some general direction, as the name implies. They provide **a balance between coverage distance and width**. These antennas are great for connecting different areas of a building, covering long hallways, or linking nearby buildings. Common types include patch, panel and Yagi antennas, which send the signal forward while reducing coverage behind them.
 
-![Directional Antennas](../images/wireless/08-antenna-types--03.svg)
+![Directional Antennas](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--03.svg)
 
 *Figure 3. Directional Antennas.*
 
@@ -56,7 +56,7 @@ The most common semi-directional antennas used in the enterprise wireless space 
 
 Patch antennas are flat, low-profile antennas. They are directional and radiate signals in a semi-directional pattern, **typically covering a 120-degree beamwidth**. The metal patch receives or transmits radio signals. When an electrical signal is applied, it creates an electromagnetic wave that radiates from the patch. The size and shape of the patch determine the frequency at which the antenna operates.
 
-![Patch Antenna](../images/wireless/08-antenna-types--04.svg)
+![Patch Antenna](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--04.svg)
 
 *Figure 4. Patch Antenna.*
 
@@ -66,7 +66,7 @@ These antennas are often mounted on walls or ceilings to focus RF energy in a sp
 
 A Yagi antenna is a type of directional antenna. Most people know the Yagi antenna from old television communication. It has a long metal rod called a boom, with several smaller rods attached to it. These rods help capture and focus signals in one direction, making the antenna more efficient.
 
-![Yagi Antenna](../images/wireless/08-antenna-types--05.svg)
+![Yagi Antenna](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--05.svg)
 
 *Figure 5. Yagi Antenna.*
 
@@ -76,13 +76,13 @@ Because it is directional, the Yagi antenna works best when pointed directly at 
 
 Highly directional antennas focus RF energy into **a narrow, concentrated beam**, allowing for long-distance wireless communication with minimal interference. These antennas, such as parabolic dish and horn antennas, are commonly used in **point-to-point links and backhaul connections**.
 
-![Highly directional antenna](../images/wireless/08-antenna-types--06.svg)
+![Highly directional antenna](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--06.svg)
 
 *Figure 6. Highly directional antenna.*
 
 Their narrow beamwidth (typically under 10 degrees) provides high gain, improving signal strength and reducing signal loss over long distances. However, they require precise alignment to ensure effective communication between endpoints. For example, the point-to-point links between buildings inside the city used high directional antennas, as shown in the diagram below.
 
-![A backhaul wireless link](../images/wireless/08-antenna-types--07.svg)
+![A backhaul wireless link](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--07.svg)
 
 *Figure 7. A backhaul wireless link.*
 
@@ -92,7 +92,7 @@ They typically have a very high gain, ranging from 9dBi to 30dBi. Parabolic dish
 
 When you say to a random person: "*Imagine an antenna."* **He imagines a dish antenna**. It is the most famous antenna type. It has a round, bowl-shaped structure that focuses signals on a single point. This shape is called a "parabolic reflector," making the antenna very powerful in capturing weak signals from far distances.
 
-![Dish Antenna](../images/wireless/08-antenna-types--08.svg)
+![Dish Antenna](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--08.svg)
 
 *Figure 8. Dish Antenna.*
 
@@ -104,7 +104,7 @@ Dish antennas are commonly used in satellite television, radio telescopes, and r
 
 If you connect a transmitter or receiver to an outdoor antenna, **lightning can hit the antenna**, sending a large surge of energy. This surge can damage wireless LAN equipment, or worse, it can start a fire inside the building. To prevent this, always install **a lightning arrestor** between the outdoor antenna and the wireless LAN device, as shown in the diagram below.
 
-![Antenna Lightning Arrestor](../images/wireless/08-antenna-types--09.gif)
+![Antenna Lightning Arrestor](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/08-antenna-types--09.gif)
 
 *Figure 9. Antenna Lightning Arrestor (animated).*
 

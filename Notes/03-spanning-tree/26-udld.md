@@ -8,7 +8,7 @@
 
 Fiber patch cables usually come in pairs—one strand sends data (Tx), and the other receives it (Rx), as shown in the diagram below. This setup lets data flow **both ways at the same time**, which is called full-duplex communication.
 
-![Fiber Optic cable](../images/ethernet/06-fiber-optic-cabling--05.gif)
+![Fiber Optic cable](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--05.gif)
 
 *Figure 1. Fiber Optic cable.*
 
@@ -27,13 +27,13 @@ A unidirectional link occurs when one direction of a duplex fiber cable fails. T
 
 **STP relies on receiving BPDUs** to maintain the network topology. The designated switch for the segment sends BPDUs every two seconds while the remote end receives them. A unidirectional link can cause both switches on the link to think they are the designated switch for the segment, as shown in the diagram below.
 
-![Spanning-tree loop due to a unidirectional link](../images/spanning-tree/26-udld--02.svg)
+![Spanning-tree loop due to a unidirectional link](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/26-udld--02.svg)
 
 *Figure 2. Spanning-tree loop due to a unidirectional link.*
 
 In the example, the fiber link between the distribution switch (DS2) and the access switch (ACC1) is a duplex patch cable with two strands. If one of the fiber strands fails, DS2’s transmit path fails, and ACC1 stops receiving BPDUs (hello messages), as shown in the diagram below.
 
-![Figure 2. STP unidirectional issue.](../images/spanning-tree/25-loop-guard--04.gif)
+![Figure 2. STP unidirectional issue.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--04.gif)
 
 *Figure 3. STP unidirectional issue.*
 
@@ -45,7 +45,7 @@ A few protocols have been introduced to prevent such unidirectional failures, an
 
 UDLD (Unidirectional Link Detection) is a Cisco-proprietary Layer 2 protocol that detects **physical and logical one-way link problems**. This helps avoid unidirectional issues that could break other network protocols, as shown in the diagram below.
 
-![UDLD err-disables a unidirectional link](../images/spanning-tree/26-udld--04.svg)
+![UDLD err-disables a unidirectional link](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/26-udld--04.svg)
 
 *Figure 4. UDLD err-disables a unidirectional link.*
 
@@ -55,7 +55,7 @@ The most important advantage of UDLD compared to other techniques for detecting 
 
 UDLD works by **sending its own layer 2 frames** between two connected devices. For UDLD to function properly, both devices must support it and have it enabled on their ports.
 
-![UDLD probing](../images/spanning-tree/26-udld--05.gif)
+![UDLD probing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/26-udld--05.gif)
 
 *Figure 5. UDLD probing (animated).*
 
@@ -76,7 +76,7 @@ The port will stay down until **someone manually re-enables it** or until the er
 
 UDLD frames are Layer 2 protocol data units that use **a specific multicast MAC** address: **01:00:0C:CC:CC:CC**. This is a well-known destination MAC address used by several other Cisco-proprietary protocols such as CDP, VTP, DTP and PAgP.
 
-![UDLD frame format](../images/spanning-tree/26-udld--06.png)
+![UDLD frame format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/26-udld--06.png)
 
 *Figure 6. Frame format.*
 
@@ -152,7 +152,7 @@ Aggressive mode helps catch more tricky issues, like:
 
 Now, let's see how we verify the protocol's operational status and how we can test it in a home lab environment. Let's use the basic topology shown below.
 
-![Initial Topology](../images/spanning-tree/26-udld--07.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/26-udld--07.svg)
 
 *Figure 7. Initial Topology.*
 
@@ -194,7 +194,7 @@ Notice that the output shows the operational mode, the status, the timers and th
 
 Now, to test whether the protocol works and to observe what would happen if the link becomes unidirectional, we can use a MAC address access list, as shown in the diagram below.
 
-![Testing setup](../images/spanning-tree/26-udld--08.svg)
+![Testing setup](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/26-udld--08.svg)
 
 *Figure 8. Testing setup.*
 

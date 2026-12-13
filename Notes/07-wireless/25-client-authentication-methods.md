@@ -12,7 +12,7 @@ Wireless security can be tricky because it introduces **a lot of short acronyms 
 
 Authentication is the process of **verifying the identity of a device**before allowing it to connect to the network. It ensures that only authorized users and devices can access the network and its resources.
 
-![Wireless authentication](../images/wireless/24-wireless-security-fundamentals--03.svg)
+![Wireless authentication](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--03.svg)
 
 *Figure 1. Wireless authentication.*
 
@@ -31,7 +31,7 @@ Let's examine each one and see where it fits in today's wireless authentication 
 
 Open authentication allows unrestricted access to a wireless network. It basically means **no authentication is required**. Any device can connect. This is usually found in public Wi-Fi networks. The only step required is for the client to send an 802.11 authentication request before associating with an access point (step 1 in the diagram below). No password or credentials are needed.
 
-![Open System Authentication (OSA)](../images/wireless/25-client-authentication-methods--02.svg)
+![Open System Authentication (OSA)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/25-client-authentication-methods--02.svg)
 
 *Figure 2. Open System Authentication (OSA).*
 
@@ -47,7 +47,7 @@ To improve security, the 802.11 standard introduced the **Wireless Equivalent Pr
 
 WEP uses a static, shared key that must be manually configured on both the AP and the wireless client. Basically, the key (the password) **must be shared with the user ahead of time** (hence the name shared key).
 
-![Shared Key Authentication (SKA)](../images/wireless/25-client-authentication-methods--03.svg)
+![Shared Key Authentication (SKA)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/25-client-authentication-methods--03.svg)
 
 *Figure 3. Shared Key Authentication (SKA).*
 
@@ -78,7 +78,7 @@ The original 802.11 standard only offered open system authentication and WEP (sh
 
 The industry realized that the standard authentication methods have one major inefficiency - once a user authenticates successfully with the AP, it can directly access the wired network, as shown below.
 
-![802.1X-EAP Security Imrpovement](../images/wireless/25-client-authentication-methods--04.svg)
+![802.1X-EAP Security Imrpovement](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/25-client-authentication-methods--04.svg)
 
 *Figure 4. 802.1X-EAP Security Imrpovement.*
 
@@ -90,7 +90,7 @@ The following diagram shows a very simplified example of 802.1x-EAP authenticati
 - **Authenticator**– A network device, like a wireless LAN controller (WLC), that manages access.
 - **Authentication Server (AS)** – A server (usually a RADIUS server) that checks the client’s login details and allows or blocks access based on stored user data and policies.
 
-![802.1x EAP (simplified workflow)](../images/wireless/25-client-authentication-methods--05.svg)
+![802.1x EAP (simplified workflow)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/25-client-authentication-methods--05.svg)
 
 *Figure 5. 802.1x EAP (simplified workflow).*
 
@@ -106,7 +106,7 @@ In 2004, the Wi-Fi Alliance introduced WPA2 as the next generation of wireless s
 
 The following diagram shows the timeline of the major Wireless security protocols.
 
-![WEP-WPA-WPA2-WPA3](../images/wireless/25-client-authentication-methods--06.svg)
+![WEP-WPA-WPA2-WPA3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/25-client-authentication-methods--06.svg)
 
 *Figure 6. WEP-WPA-WPA2-WPA3.*
 
@@ -121,7 +121,7 @@ The enterprise mode relies on an organizational RADIUS server for authentication
 
 We won't get into great detail about the WPA security protocols. They use complex encryption and session key algorithms that are outside of the scope of the CCNA exam. However, the following table compares each of the major WiFi security protocols and introduces the primary facts that you should remember.
 
-![WPA vs. WPA2 vs. WPA3](../images/wireless/25-client-authentication-methods--07.svg)
+![WPA vs. WPA2 vs. WPA3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/25-client-authentication-methods--07.svg)
 
 *Figure 7. WPA vs. WPA2 vs. WPA3.*
 

@@ -12,7 +12,7 @@ This lesson begins our journey to learning the different device management proto
 
 For context, let's start really simple. Every modern computer hardware has an underlying software operating system that controls it and allows humans to interact with it. For example, Microsoft computers have Windows, Apple products have MacOS, and web servers have Red Hat Linux. In the same way, Cisco network devices have an operating system called the Internetwork Operating System (IOS). However, it has evolved via a few different versions, as shown in the diagram below.
 
-![Cisco Catalyst Switches Operating Systems](../images/network-services/02-local-console-access--01.svg)
+![Cisco Catalyst Switches Operating Systems](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--01.svg)
 
 *Figure 1. Cisco Catalyst Switches Operating Systems.*
 
@@ -22,7 +22,7 @@ For context, let's start really simple. Every modern computer hardware has an un
 
 The IOS operating system controls the network device's behavior and performance and provides a command-line interface (CLI) for human interaction. The CLI is a text-based communication with the device in which the network admin instructs the device what to do, as shown in the diagram below.
 
-![Cisco Command Line Interface (CLI)](../images/network-services/02-local-console-access--02.svg)
+![Cisco Command Line Interface (CLI)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--02.svg)
 
 *Figure 2. Cisco Command Line Interface (CLI).*
 
@@ -35,7 +35,7 @@ All Cisco networking products support the command-line interface. There are seve
 
 The local console connection **requires physical access to the device**. Look at the following diagram, for example. Network admin 1 is located in the same technical room as the router. It has physical access to the device's console ports and can physically connect its PC to the device via a console cable.
 
-![Accessing Cisco IOS devices](../images/network-services/02-local-console-access--03.svg)
+![Accessing Cisco IOS devices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--03.svg)
 
 *Figure 3. Accessing Cisco IOS devices.*
 
@@ -55,7 +55,7 @@ Let's zoom into each one.
 
 Most Cisco devices have two console ports—one USB and one legacy RJ45 port, as shown in the diagram below. Every device has a different form factor, so the console ports can be found in different places. On some devices, the console ports can be on the front, while on others, they can be on the rear.
 
-![Cisco Switch Console ports](../images/network-services/02-local-console-access--04.svg)
+![Cisco Switch Console ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--04.svg)
 
 *Figure 4. Cisco Switch Console ports.*
 
@@ -69,7 +69,7 @@ Older console cables used a Serial port on the PC and an RJ-45 port on the netwo
 
 Additionally, in case you don't have the right combination of console port, cable, and PC port - a USB converter can convert a legacy console cable to a USB connecter and vice-versa.
 
-![Types of console cables](../images/network-services/02-local-console-access--05.svg)
+![Types of console cables](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--05.svg)
 
 *Figure 5. Types of console cables.*
 
@@ -89,7 +89,7 @@ The emulator needs some settings before establishing a console connection to a d
 
 You absolutely do not need to remember these settings. They are typically configured by default on all terminal emulator tools out there. The following screenshot shows an example of a console connection on Putty.
 
-![Terminal Emulator - Putty](../images/network-services/02-local-console-access--06.png)
+![Terminal Emulator - Putty](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--06.png)
 
 *Figure 6. Terminal Emulator - Putty.*
 
@@ -134,7 +134,7 @@ Notice that you enter privilege exec mode with the command **enable**(hence, the
 
 From enable mode, you can enter the CLI configuration mode, which allows you to alter the device's running-config. You enter the **configuration mode** using the configure terminal command or **conf t**for short. The following diagram summarizes the three different privilege modes.
 
-![User, Privileged and Configuration Modes](../images/network-services/02-local-console-access--07.svg)
+![User, Privileged and Configuration Modes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--07.svg)
 
 *Figure 7. User, Privileged and Configuration Modes.*
 
@@ -147,7 +147,7 @@ However, someone may not want to break the device but may want to steal the runn
 - When the user initially connects to the console.
 - When the user wants to enter the privileged mode.
 
-![Protecting the console port with a password](../images/network-services/02-local-console-access--08.svg)
+![Protecting the console port with a password](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/02-local-console-access--08.svg)
 
 *Figure 8. Protecting the console port with a password.*
 

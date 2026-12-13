@@ -18,7 +18,7 @@ On the other hand, routers, switches, and computers use **a base-2 numbering sys
 
 But why do electronics use binary instead of decimal digits? The simple answer is that binary digits — 0 and 1 — **match the physical world extremely well**. Electronics are built from components that are easiest to design **with only two states (on and off)**. For instance, a circuit can be on or off, a signal can be high voltage or low voltage, there can be current or no current, and there can be light or no light. Each of these pairs of states fits naturally with the binary system of 1s and 0s.
 
-![Transmitting bits with a flashlight](../images/network-fundamentals/07-bandwidth-latency-throughput--01.gif)
+![Transmitting bits with a flashlight](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--01.gif)
 
 *Figure 1. Transmitting bits with a flashlight.*
 
@@ -42,7 +42,7 @@ Computers and networks ultimately use bits to send data. A bit is the smallest u
 - Mbps (megabits per second): 1,000,000 bits per second.
 - Gbps (gigabits per second): 1,000,000,000 bits per second.
 
-![Bits Sizing Scale.](../images/network-fundamentals/07-bandwidth-latency-throughput--02.svg)
+![Bits Sizing Scale.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--02.svg)
 
 *Figure 2. Bits Sizing Scale.*
 
@@ -55,7 +55,7 @@ So there are two important things to remember:
 
 Non-technical people often **confuse Bits with Bytes**. A byte is the basic unit to store information. Historically, a byte was **the number of bits needed to store one character**, like a letter or number, in a computer. Because of this, in most computer architectures, the byte became the smallest chunk of memory you can directly work with.
 
-![What is a Byte?](../images/network-fundamentals/07-bandwidth-latency-throughput--03.svg)
+![What is a Byte?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--03.svg)
 
 *Figure 3. What is a Byte?*
 
@@ -70,7 +70,7 @@ We measure bytes at scale by using multiples of bytes, each 1,024 times bigger t
 - 1 GB (Gigabyte) = 1,024 MB = 1,073,741,824 bytes
 - 1 TB (Terabyte) = 1,024 GB = 1,099,511,627,776 bytes
 
-![Bytes Sizing Scale](../images/network-fundamentals/07-bandwidth-latency-throughput--04.svg)
+![Bytes Sizing Scale](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--04.svg)
 
 *Figure 4. Bytes Sizing Scale.*
 
@@ -89,7 +89,7 @@ Now, let's shift our focus to the network-related measurement units. What is Ban
 
 **Bandwidth is the capacity of a link**. It is the theoretical maximum amount of data that can be transmitted through a link in a second, as shown in the diagram below. Bandwidth is measured in bits per second (bps). Common units are Kbps, Mbps, and Gbps.
 
-![Bandwidth vs. Throughput](../images/network-fundamentals/07-bandwidth-latency-throughput--05.svg)
+![Bandwidth vs. Throughput](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--05.svg)
 
 *Figure 5. Bandwidth vs. Throughput.*
 
@@ -105,7 +105,7 @@ We need to throw this term in the mix as well. People often use the terms "*spee
 
 **Latency**is the time it takes for a packet to travel from source to destination. Delay is another word for the time taken. They are often used together.
 
-![Latency and RTT](../images/network-fundamentals/07-bandwidth-latency-throughput--06.svg)
+![Latency and RTT](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--06.svg)
 
 *Figure 6. Latency and RTT.*
 
@@ -120,7 +120,7 @@ Let's use one of the most common examples that circulate on the Internet. Think 
 - **Latency**is how long it takes one drop of water to travel from one end to the other.
 - **Packet loss** is when some water leaks out of the pipe before reaching the end.
 
-![Bandwidth, Throughput and Latency](../images/network-fundamentals/07-bandwidth-latency-throughput--07.svg)
+![Bandwidth, Throughput and Latency](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/07-bandwidth-latency-throughput--07.svg)
 
 *Figure 7. Bandwidth, Throughput and Latency.*
 

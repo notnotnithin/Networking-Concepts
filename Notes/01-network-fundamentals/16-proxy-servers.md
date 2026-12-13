@@ -21,7 +21,7 @@ Let’s use a simple example to see why a proxy server is needed. Imagine you ma
 
 To prevent that, you need a way to inspect user traffic and detect suspicious activity. The problem is that users connect to external servers **over encrypted TLS connections**. Even if you capture their traffic anywhere along the path,**you won’t be able to see what they’re doing.** The data is encrypted, so you can’t see the actual content, as shown in the diagram below.
 
-![Why do we need a Proxy Server?](../images/network-fundamentals/16-proxy-servers--01.svg)
+![Why do we need a Proxy Server?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/16-proxy-servers--01.svg)
 
 *Figure 1. Why do we need a Proxy Server?*
 
@@ -29,7 +29,7 @@ Even if you capture packets, you will only see the source and destination IP add
 
 The only way to see the decrypted content is if you have a device that **terminates the TLS session in the middle**. You need a middleman. One of the primary functions of proxy servers is to decrypt the TLS traffic, inspect it, and then re-encrypt it for transmission to the outside server, as shown in the diagram below. The proxy server **acts as the middleman** between clients and servers.
 
-![Proxy Server terminating TLS connections](../images/network-fundamentals/16-proxy-servers--02.svg)
+![Proxy Server terminating TLS connections](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/16-proxy-servers--02.svg)
 
 *Figure 2. Proxy Server terminating TLS connections.*
 
@@ -41,7 +41,7 @@ Privacy and anonymity are also reasons to use proxies. A forward proxy **can hid
 
 Let's use the example shown in the diagram below. A client in the USA cannot connect to the EU-only service because it is only available in the European Union. The service provider checks the client IP addresses and **makes Geo-location restrictions** on IP addresses that are registered outside the EU.
 
-![Proxy server providing privacy and anonymity](../images/network-fundamentals/16-proxy-servers--03.svg)
+![Proxy server providing privacy and anonymity](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/16-proxy-servers--03.svg)
 
 *Figure 3. Proxy server providing privacy and anonymity.*
 
@@ -55,7 +55,7 @@ Finally, proxies help with performance as well. **A proxy can cache responses**.
 
 The most important property of a proxy is that it always sits between the client and the server, relaying requests. The basic flow consists of several steps, as illustrated in the diagram below.
 
-![How does a proxy work?](../images/network-fundamentals/16-proxy-servers--04.svg)
+![How does a proxy work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/16-proxy-servers--04.svg)
 
 *Figure 4. How does a proxy work?*
 
@@ -81,7 +81,7 @@ Also, proxies can be classified as explicit or transparent depending on whether 
 
 Let's pay special attention to the type of proxy that handles inbound requests - the reverse proxy. It is a server that **sits in front of web servers** and forwards client requests to them, as shown in the diagram below.
 
-![What is a reverse proxy?](../images/network-fundamentals/16-proxy-servers--05.svg)
+![What is a reverse proxy?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/16-proxy-servers--05.svg)
 
 *Figure 5. What is a reverse proxy?*
 
@@ -98,7 +98,7 @@ In modern networks, proxies appear in several places. The exact placement depend
 
 Most modern reverse proxy functionalities are now consumed as SaaS (Software as a Service). For example, Cloudflare is the most widely adopted global reverse proxy that lives in the cloud, as shown in the diagram below. It sits between a website and its visitors, acting as a shield and performance booster.
 
-![Cloudflare - Global Reverse Proxy](../images/network-fundamentals/16-proxy-servers--06.svg)
+![Cloudflare - Global Reverse Proxy](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/16-proxy-servers--06.svg)
 
 *Figure 6. Cloudflare - Global Reverse Proxy.*
 

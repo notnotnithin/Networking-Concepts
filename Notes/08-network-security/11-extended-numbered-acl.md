@@ -16,13 +16,13 @@ That's why standard ACLs are typically used for **matching blocks of IPs by feat
 
 Using standard ACLs for traffic filtering is limited to completely denying network access to a specific IP address or a block of addresses. For example, on R1, you can filter the IP address 10.1.1.1, which means PC1 will be unable to access the corporate network and will be limited to its local network only.
 
-![Standard ACL over-filtering example](../images/network-security/11-extended-numbered-acl--01.svg)
+![Standard ACL over-filtering example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--01.svg)
 
 *Figure 1. Standard ACL over-filtering example.*
 
 However, what if you want to block **only a specific application or service of PC1** but don't want to limit its network access completely? For example, you want to block PC1's web access (TCP ports 80 and 443) but want to allow all other applications. Well, you hit the limitations of the standard access list. The following diagram summarizes the good, bad, and ugly sides of the standard ACLs.
 
-![Standard ACL - The good, The bad and The ugly.](../images/network-security/11-extended-numbered-acl--02.svg)
+![Standard ACL - The good, The bad and The ugly.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--02.svg)
 
 *Figure 2. Standard ACL - The good, The bad and The ugly.*
 
@@ -32,7 +32,7 @@ At some point, Cisco realized that network administrators need **more granular c
 
 An extended ACL can filter network traffic **based on multiple criteria, not just source addresses**, as shown in yellow in the diagram below.
 
-![Extended ACL matching criteria](../images/network-security/11-extended-numbered-acl--03.svg)
+![Extended ACL matching criteria](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--03.svg)
 
 *Figure 3. Extended ACL matching criteria.*
 
@@ -40,7 +40,7 @@ You can see how much more granular an extended control list is. It can match tra
 
 Let's see the same example shown in Figure 1 above, but using an extended access list instead of a standard one. You can see that we can easily block only HTTP(s) traffic from PC1 to the corporate network while allowing all other traffic.
 
-![Extended ACL example](../images/network-security/11-extended-numbered-acl--04.svg)
+![Extended ACL example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--04.svg)
 
 *Figure 4. Extended ACL example.*
 
@@ -53,7 +53,7 @@ To summarize, the two types of access control lists that Cisco devices use are:
 
 An extended numbered ACL is an extended ACL **identified by a number** in the ranges 100–199 or 2000–2699, as shown in yellow in the diagram below.
 
-![Types of ACLs](../images/network-security/11-extended-numbered-acl--05.svg)
+![Types of ACLs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--05.svg)
 
 *Figure 5. Types of ACLs.*
 
@@ -67,7 +67,7 @@ Because it is “extended,” **it can look at Layer 3 and Layer 4 information**
 
 Both extended and standard ACLs follow a strict but straightforward logic, which is very important to understand. Let's summarize it in a few steps, using the diagram below.
 
-![Figure 6. How do](../images/network-security/11-extended-numbered-acl--06.svg)
+![Figure 6. How do](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--06.svg)
 
 *Figure 6. How does ACL work?*
 
@@ -171,7 +171,7 @@ You can see how easy it is to modify an ACL configured with the modern CLI way. 
 
 Now, let's see the general structure of an entry line in an extended ACL. It can match traffic using multiple parameters, as you can see in the diagram below.
 
-![ACE structure](../images/network-security/11-extended-numbered-acl--07.svg)
+![ACE structure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/11-extended-numbered-acl--07.svg)
 
 *Figure 7. ACE structure.*
 

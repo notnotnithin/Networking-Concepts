@@ -14,7 +14,7 @@ At the end of the lesson, you can download the EVE-NG file. You can begin by dow
 
 This ticket uses the following initial topology, highlighting the issues we investigate.
 
-![Ticket Initial Topology](../images/ospf/20-troubleshooting-ticket-4--01.svg)
+![Ticket Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/20-troubleshooting-ticket-4--01.svg)
 
 *Figure 1. Ticket Initial Topology.*
 

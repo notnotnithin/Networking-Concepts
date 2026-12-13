@@ -14,7 +14,7 @@ At the end of the lesson, there is a link to download the initial EVE-NG file. C
 
 A customer has a small corporate network that includes seven routers located at three locations: a data center and a large and small branch, as shown in the diagram below.
 
-![Lab Initial Topology](../images/ospf/33-final-ospf-configuration-lab--01.svg)
+![Lab Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/33-final-ospf-configuration-lab--01.svg)
 
 *Figure 1. Lab Initial Topology.*
 
@@ -526,7 +526,7 @@ The key to solving this task is to know how the protocol calculates the total co
 
 Therefore, these are the interfaces that participate in the total cost calculation between SRV1, SRV2, and PC3 (highlighted in yellow).
 
-![Task 10](../images/ospf/33-final-ospf-configuration-lab--02.svg)
+![Task 10](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/33-final-ospf-configuration-lab--02.svg)
 
 *Figure 2. Outgoing interfces between SRv1/2 and PC3.*
 

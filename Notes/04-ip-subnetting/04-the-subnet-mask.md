@@ -14,7 +14,7 @@ In short, **subnetting is all about the network mask**. To really understand IP 
 
 Imagine a world where there is no subnet mask alongside IP addresses, as illustrated in figure 1 below. Suppose that PC1 (192.168.1.10) wants to communicate with PC2 (192.168.2.150). **How would PC1 know whether PC2 is on the same network or not?** How would PC1 even know to which network it belongs?
 
-![Why do we need the subnet mask?](../images/ip-subnetting/04-the-subnet-mask--01.svg)
+![Why do we need the subnet mask?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/04-the-subnet-mask--01.svg)
 
 *Figure 1. Why do we need the subnet mask?*
 
@@ -27,7 +27,7 @@ Without knowing the network boundaries, PC1 does not know which process to follo
 
 That's where the Subnet Mask comes into the picture. Using the mask, PC1 now knows which hosts are on the same network and which are not, as illustrated in figure 2 below.
 
-![The role of the Subnet Mask](../images/ip-subnetting/04-the-subnet-mask--02.svg)
+![The role of the Subnet Mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/04-the-subnet-mask--02.svg)
 
 *Figure 2. The role of the Subnet Mask*
 
@@ -100,13 +100,13 @@ Figure 3 shows how the mask divides an IP address into network and host portions
 
 You can see in the example shown below that the mask defines that the first 24 bits of the IP address are the network identifier. Therefore, all IP addresses that start with bits 11000000.10101000.0000001.hhhhhhh are part of the same network. If we translate this into decimal numbers, every address that starts with 192.168.1.h with mask 255.255.255.0 is part of the same network.
 
-![The function of the Subnet Mask](../images/ip-subnetting/04-the-subnet-mask--03.svg)
+![The function of the Subnet Mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/04-the-subnet-mask--03.svg)
 
 *Figure 3. The function of the Subnet Mask*
 
 When we know the network portion of the address, we can figure out that the IP addresses in the network are as shown in figure 4 below.
 
-![Number of hosts per subnet](../images/ip-subnetting/04-the-subnet-mask--04.svg)
+![Number of hosts per subnet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/04-the-subnet-mask--04.svg)
 
 *Figure 4. Number of hosts per subnet*
 
@@ -145,7 +145,7 @@ If we want to be practical - We first convert the address and mask to binary and
 
 Let's start with a basic example. Let's calculate the boundary of 192.168.1.0/255.255.255.0.
 
-![Determining the boundaries of a subnet](../images/ip-subnetting/04-the-subnet-mask--05.svg)
+![Determining the boundaries of a subnet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/04-the-subnet-mask--05.svg)
 
 *Figure 5. Determining the boundaries of a subnet*
 

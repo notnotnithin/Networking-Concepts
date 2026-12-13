@@ -18,7 +18,7 @@ Policing is a QoS feature that monitors the traffic rate of an interface against
 
 For example, the following diagram shows a policer that discards traffic that exceeds the CIR rate.
 
-![Policing](../images/network-services/19-policing-and-shaping--01.svg)
+![Policing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/19-policing-and-shaping--01.svg)
 
 *Figure 1. QoS Policing.*
 
@@ -30,7 +30,7 @@ Shaping is a QoS feature that also prevents traffic from exceeding the configure
 
 For example, the following diagram shows a shaper that holds exceeding traffic in a buffer and transmits it over time when the current traffic rate is lower.
 
-![QoS Shaping](../images/network-services/19-policing-and-shaping--02.svg)
+![QoS Shaping](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/19-policing-and-shaping--02.svg)
 
 *Figure 2. QoS Shaping.*
 
@@ -48,7 +48,7 @@ By far, the most common use case for policing is ****enforcing service level agr
 
 So, what does the service provider do? It strictly enforces the agreed bandwidth limits (CIR) **by configuring a QoS policer on the customer-facing interface**, as shown in the diagram below.
 
-![QoS Policer use case](../images/network-services/19-policing-and-shaping--03.svg)
+![QoS Policer use case](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/19-policing-and-shaping--03.svg)
 
 *Figure 3. QoS Policer use case.*
 
@@ -64,7 +64,7 @@ Another common use of policing is protecting a device's control plane from denia
 
 QoS shaping is commonly used in scenarios where it is necessary to smooth traffic flows in order to comply with the service provider's SLA. For example, align traffic with the capacity of a WAN link, as shown in the diagram below.
 
-![QoS Shaper use case](../images/network-services/19-policing-and-shaping--04.svg)
+![QoS Shaper use case](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/19-policing-and-shaping--04.svg)
 
 *Figure 4. QoS Shaper use case.*
 

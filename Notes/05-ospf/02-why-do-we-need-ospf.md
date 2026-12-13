@@ -8,7 +8,7 @@
 
 Let's keep it simple. What does an IP network do? - An IP network enables computers to communicate with each other by forwarding data packets from router to router until packets reach their final destination. For example, PC-1 (192.168.1.5) sends packets to PC-2 (10.1.1.5) over the network shown in figure 1. When R1 receives the packets, it must know how to reach the destination subnet 10.1.1.0/24; otherwise, it will discard the packets. Typically, **all routers in a network must know how to reach each IP subnet**. To do that, routers install IP routes into their routing tables using three different techniques: **connected**routes, **static**routes, and routes learned by using **dynamic routing** protocols.
 
-![Figure 1. IP routing overview](../images/ospf/02-why-do-we-need-ospf--01.svg)
+![Figure 1. IP routing overview](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--01.svg)
 
 *Figure 1. IP routing overview*
 
@@ -27,13 +27,13 @@ In general, a dynamic routing protocol such as OSPF performs the following gener
 
 Figure 2 shows an example of the first three steps. R2 advertises its directly connected subnet 10.1.1.0/24 to its neighboring routers. R3 and R1 learn that routing information and re-advertise it to their neighboring routers. In the end, R1 receives two routes to 10.1.1.0/24 and must choose the best path and install it in its routing table.
 
-![Routing Protocol Functions in Normal Operations](../images/ospf/02-why-do-we-need-ospf--02.svg)
+![Routing Protocol Functions in Normal Operations](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--02.svg)
 
 *Figure 2. Routing Protocol Functions in Normal Operations*
 
 The fourth routing protocol function occurs when the network topology changes if a device or a link fails. When a failure occurs, the currently installed best route to a destination may no longer be the best available network path. In that case, routers inform each other, re-advertise the available paths, and collectively recalculate the network topology. Then each router selects a new best route. This process is called **convergence**.
 
-![Routing Protocol Functions in case of a failure](../images/ospf/02-why-do-we-need-ospf--03.svg)
+![Routing Protocol Functions in case of a failure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--03.svg)
 
 *Figure 3. Routing Protocol Functions in case of a failure*
 
@@ -52,7 +52,7 @@ Network routing protocols fall within two major categories based on their scope 
 
 Figure 4 shows an example of the scope of IGP and EGP. IGP is a routing protocol used within the boundaries of a single organization (a single autonomous system). Within organization-1's network, an interior routing protocol such as OSPF or EIGRP is used.
 
-![Interior vs. Exterior Routing Protocols](../images/ospf/02-why-do-we-need-ospf--04.svg)
+![Interior vs. Exterior Routing Protocols](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--04.svg)
 
 *Figure 4. Interior vs. Exterior Routing Protocols*
 
@@ -60,7 +60,7 @@ EGP is a routing protocol that exchanges routes between different organizations 
 
 Figure 5 shows a comparison between IGP and EGP protocols. If you are wondering why the protocol categories are called "*Gateway protocols,*" that's because network routers were called gateways back in the day.
 
-![Interior vs. Exterior Protocols Comparison](../images/ospf/02-why-do-we-need-ospf--05.svg)
+![Interior vs. Exterior Protocols Comparison](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--05.svg)
 
 *Figure 5. Interior vs. Exterior Protocols Comparison*
 
@@ -76,7 +76,7 @@ Routing protocols can be separated into three classes based on the underlying al
 
 A distance vector protocol is a dynamic routing algorithm where each network router sends its entire routing table **to its neighboring routers**. The neighboring routers then forward their routing knowledge to their adjacent routers, and so on, until each one learns everything. For example, R4 sends its whole network knowledge to R3 and R5. R3 then forwards that information to R1 and R2, and R5 forwards it to R6 and R7.
 
-![Routers running a distance-vector protocol](../images/ospf/02-why-do-we-need-ospf--06.svg)
+![Routers running a distance-vector protocol](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--06.svg)
 
 *Figure 6. Routers running a distance-vector protocol*
 
@@ -86,7 +86,7 @@ In the end, R4 only knows that it is connected to R3 and R5. It doesn't know whe
 
 A link-state protocol is a dynamic routing algorithm where each network router sends information about the state of all its connected links **to all routers in the network** through a process called "*flooding*." Ultimately, all routers learn all connected links, and each one calculates the network topology by itself. **In the end, all routers know the entire topology.** For example, R4 knows that R3 is connected to R1 and R2 and that R5 is connected to R6 and R7. It knows that 10.1.1.0/24 is connected to R1, 10.6.1.0/24 is connected to R6, and so on. It can calculate the cost to reach each destination by itself.
 
-![Routers running a link-state protocol](../images/ospf/02-why-do-we-need-ospf--07.svg)
+![Routers running a link-state protocol](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/02-why-do-we-need-ospf--07.svg)
 
 *Figure 7. Routers running a link-state protocol*
 

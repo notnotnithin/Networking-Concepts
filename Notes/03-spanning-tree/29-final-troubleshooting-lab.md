@@ -14,7 +14,7 @@ As with any Cisco exam, the show run command might be blocked—even though it's
 
 A customer's switching network consists of five switches arranged in a three-tier topology. The design includes one core switch, two distribution layer switches, and two access switches, as shown in the diagram below.
 
-![Initial Topology](../images/spanning-tree/29-final-troubleshooting-lab--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/29-final-troubleshooting-lab--01.svg)
 
 *Figure 1. Initial Topology.*
 
@@ -89,7 +89,7 @@ DS1# show spanning-tree interface ethernet 0/0 detail
 
 A switchport can be an **Access port** or a **Trunk port**. In that context, port type inconsistency means that one side of the link is configured as access and the other side as a trunk, causing a spanning-tree inconsistency, as shown in the diagram below.
 
-![Spanning-Tree Type_Inc](../images/spanning-tree/29-final-troubleshooting-lab--02.svg)
+![Spanning-Tree Type_Inc](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/29-final-troubleshooting-lab--02.svg)
 
 *Figure 2. Spanning-Tree Type_Inc.*
 
@@ -102,7 +102,7 @@ The STP expects both sides of a link to agree on the type of connection (trunk o
 
 For example, below are two BPDUs captured on a trunk link between two switches. The one on the left is tagged with VLAN 1, while the one on the right is tagged with VLAN 10.
 
-![Two BPDUs screenshot.](../images/spanning-tree/29-final-troubleshooting-lab--03.png)
+![Two BPDUs screenshot.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/29-final-troubleshooting-lab--03.png)
 
 *Figure 3. Two BPDUs screenshot.*
 
@@ -116,7 +116,7 @@ When there is a part type mismatch, the access port receives tagged BPDUs with V
 
 VLAN leakage occurs when traffic from one VLAN accidentally ends up in another VLAN, **violating VLAN isolation**. For example, let's imagine that STP is disabled. What would happen is that switch DS1 sends untagged traffic (VLAN 10) via its access port to the core. The core switchport is a trunk that sees the untagged traffic as part of its native VLAN (Vlan 1), as shown in the diagram below.
 
-![VLAN Leakage scenario (if STP is disabled))](../images/spanning-tree/29-final-troubleshooting-lab--04.svg)
+![VLAN Leakage scenario (if STP is disabled))](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/29-final-troubleshooting-lab--04.svg)
 
 *Figure 4. VLAN Leakage scenario (if STP is disabled).*
 
@@ -249,7 +249,7 @@ When two switches are connected using a trunk link, they must agree on the nativ
 
 In our instance, obviously, the newly replaced switch ACC2 has been misconfigured with the wrong native VLAN, as shown in the diagram below.
 
-![STP PVID_Inc](../images/spanning-tree/29-final-troubleshooting-lab--05.svg)
+![STP PVID_Inc](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/29-final-troubleshooting-lab--05.svg)
 
 *Figure 5. STP PVID_Inc.*
 

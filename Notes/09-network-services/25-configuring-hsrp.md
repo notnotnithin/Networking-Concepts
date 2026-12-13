@@ -12,7 +12,7 @@ In this lesson, we will demonstrate how to configure HSRP on Cisco routers. At t
 
 The diagram below shows the customer network we will work with. There are two local Vlans: Vlan10 with subnet 10.10.1.0/24 and Vlan 20 with subnet 10.20.1.0/24.
 
-![Lab Initial Topology](../images/network-services/25-configuring-hsrp--01.svg)
+![Lab Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/25-configuring-hsrp--01.svg)
 
 *Figure 1. Lab Initial Topology.*
 
@@ -227,7 +227,7 @@ If we enable debugging on one of the routers, we can see the state changes that 
 
 The following diagram visualizes the HSRP states as per the protocol [RFC](https://datatracker.ietf.org/doc/html/rfc2281). However, notice that the Learn state is leapfrogged because the router understands the VIP address during configuration.
 
-![HSRP States](../images/network-services/24-hot-standby-router-protocol-hsrp--05.svg)
+![HSRP States](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--05.svg)
 
 *Figure 2. Protocol state-machine.*
 
@@ -266,7 +266,7 @@ VRF info: (vrf in name/id, vrf out name/id)
 
 What happens? Although DSW1 has an uplink failure and doesn't have connectivity to the external world, **it is still the HSRP active router** in Vlan 10. Therefore, hosts send the traffic to DSW1, which discards it because it doesn't have routing to the external server, as shown in the diagram below.
 
-![Active router has an uplink down.](../images/network-services/25-configuring-hsrp--03.svg)
+![Active router has an uplink down.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/25-configuring-hsrp--03.svg)
 
 *Figure 3. Active router has an uplink down.*
 
@@ -307,7 +307,7 @@ DSW1(config-if)#
 
 The following diagram explains the process visually. Notice that the server doesn't experience any network degradation, even though the WAN is experiencing an ongoing failure (DSW1's uplink is down).
 
-![Figure 3. HSRP Track interface.](../images/network-services/25-configuring-hsrp--04.svg)
+![Figure 3. HSRP Track interface.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/25-configuring-hsrp--04.svg)
 
 *Figure 4. HSRP Track interface.*
 
@@ -341,7 +341,7 @@ In most cases, preemption only benefits the HSRP group. The network becomes pred
 
 However, there are scenarios when it might be better not to use preemption. For example, imagine the scenario shown in the diagram below.
 
-![HSRP with preemption disbled](../images/network-services/25-configuring-hsrp--05.svg)
+![HSRP with preemption disbled](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/25-configuring-hsrp--05.svg)
 
 *Figure 5.HSRP with preemption disbled.*
 

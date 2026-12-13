@@ -14,7 +14,7 @@ In simple terms, an antenna is **a device that sends and receives radio waves**,
 
 To understand the concept, let's look at an example of a radio transmission (sending signals). A device like an access point (AP) generates an electrical signal containing information (voice, video, data, etc.). This signal is sent to the antenna as an alternating current that oscillates with a specific frequency. The alternating current creates an electromagnetic field that radiates away from the antenna in the form of radio waves. These waves travel through free space until they reach a receiving antenna, as shown in the diagram below.
 
-![What is an antenna?](../images/wireless/07-understanding-antennas--01.gif)
+![What is an antenna?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--01.gif)
 
 *Figure 1. What is an antenna?*
 
@@ -28,7 +28,7 @@ Antennas come in different sizes and have different features and characteristics
 
 An isotropic radiator is an ideal theoretical antenna that radiates electromagnetic waves **equally in all directions with perfect efficiency**. It is a point source that emits energy uniformly in a spherical pattern without any preference for a particular direction, as shown in the diagram below.
 
-![The ideal antenna (Isotropic Radiator)](../images/wireless/07-understanding-antennas--02.svg)
+![The ideal antenna (Isotropic Radiator)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--02.svg)
 
 *Figure 2. The ideal antenna (Isotropic Radiator).*
 
@@ -40,13 +40,13 @@ To illustrate how an antenna performs, a sphere is often drawn with a size propo
 
 One slice, the H-plane (azimuth plane), shows a top-down view of the antenna's radiation pattern. The other slice, the E-plane (elevation plane), shows a side view. These two slices give a more practical way to visualize antenna behavior.
 
-![E and H Polar Plots](../images/wireless/07-understanding-antennas--03.svg)
+![E and H Polar Plots](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--03.svg)
 
 *Figure 3. E and H Polar Plots.*
 
 The shape of each slice is usually recorded on a polar plot, which consists of concentric circles. The outer circle represents the strongest signal, while the inner circles show weaker signal levels. These plots do not always show exact power levels but give a relative measurement of signal strength. The circles are divided into 360-degree sections, making it easier to track signal strength at different angles.
 
-![Azimuth and Elevation](../images/wireless/07-understanding-antennas--04.svg)
+![Azimuth and Elevation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--04.svg)
 
 *Figure 4. Azimuth and Elevation.*
 
@@ -58,7 +58,7 @@ If you become a wireless engineer, you will need to examine different antenna pa
 
 An antenna generates electromagnetic waves that have two parts: an electrical field wave and a magnetic field wave. The electrical part always **leaves the antenna in a specific orientation** with regard to the horizon. For instance, the diagram below shows an antenna that produces a wave that moves up and down vertically through space.
 
-![Vertical Polarization](../images/wireless/07-understanding-antennas--05.svg)
+![Vertical Polarization](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--05.svg)
 
 *Figure 5. Vertical Polarization.*
 
@@ -66,7 +66,7 @@ The direction in which the electrical field wave moves relative to the horizon i
 
 Antennas that are horizontally positioned and create horizontal waves are **horizontally polarized**, as shown in the diagram below.
 
-![Horizontal Polarization](../images/wireless/07-understanding-antennas--06.svg)
+![Horizontal Polarization](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--06.svg)
 
 *Figure 6. Horizontal Polarization.*
 
@@ -76,7 +76,7 @@ To understand polarization - imagine the example of two people holding the end o
 
 Now, imagine one person still moves her hand up and down vertically, but the other moves his hand side to side horizontally. The waves from one side don’t align with the other, so they get distorted. This is like having mismatched polarization, where one antenna is vertically polarized, and the other is horizontally polarized, leading to the degraded received signal.
 
-![Mismatched polarization](../images/wireless/07-understanding-antennas--07.svg)
+![Mismatched polarization](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--07.svg)
 
 *Figure 7. Mismatched polarization.*
 
@@ -88,7 +88,7 @@ Antenna Gain is one of the most misunderstood topics for beginners in the wirele
 
 Antennas don't create or make energy out of nothing. They just ****focus the energy in some direction at the expense of another direction******.** Let's look at an example that most people are familiar with. Imagine you have a light bulb, as shown on the left side of the diagram below. It spreads light in all directions equally. This is similar to an isotropic antenna, which radiates energy equally in all directions.
 
-![Antenna gain example with a light bulb](../images/wireless/07-understanding-antennas--08.svg)
+![Antenna gain example with a light bulb](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--08.svg)
 
 *Figure 8. Antenna gain example with a light bulb.*
 
@@ -98,7 +98,7 @@ The flashlight doesn't produce more energy; it just concentrates the energy radi
 
 Antennas work the same way. They don't create more energy out of nothing. They simply focus the transmitted energy to make it more concentrated in some directions at the examples of other directions (in the 3D space). This focusing effect is called gain. Essentially, the antenna directs the energy, giving us more signal strength, range, or distance.
 
-![Antenna Gain](../images/wireless/07-understanding-antennas--09.svg)
+![Antenna Gain](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--09.svg)
 
 *Figure 9. Antenna Gain.*
 
@@ -115,7 +115,7 @@ Beamwidth refers to the width of the RF signal's main beam when it is transmitte
 
 In wireless communication, a narrower beamwidth means **the signal is more focused in a particular direction**, which can increase the signal's strength and range. A wider beamwidth means the signal spreads out over a larger area, which can be useful for covering more ground, but the signal might be weaker and have a shorter range.
 
-![Antenna Bandwidth](../images/wireless/07-understanding-antennas--10.svg)
+![Antenna Bandwidth](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/07-understanding-antennas--10.svg)
 
 *Figure 10. Antenna Bandwidth.*
 

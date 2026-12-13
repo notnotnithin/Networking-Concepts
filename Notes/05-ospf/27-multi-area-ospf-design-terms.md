@@ -14,7 +14,7 @@ It is very important to understand from the beginning that **the OSPF Area is an
 
 The area assignment is made at the interface level. When configuring the routing process, you specify the area to which an interface belongs. This means that different interfaces on the same router can belong to a single area or different areas.
 
-![OSPF Design Terminology](../images/ospf/27-multi-area-ospf-design-terms--01.svg)
+![OSPF Design Terminology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--01.svg)
 
 *Figure 1. OSPF Design Terminology.*
 
@@ -28,7 +28,7 @@ An internal router is one whose directly connected interfaces are all assigned t
 - R2 and R3 are internal routers to area 25.
 - R4 and R5 are internal to area 5.
 
-![Internal Routers](../images/ospf/27-multi-area-ospf-design-terms--02.svg)
+![Internal Routers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--02.svg)
 
 *Figure 2. Internal Routers.*
 
@@ -77,7 +77,7 @@ Area Border Routers **have multiple instances of the LSDB database**. For exampl
 - ASBR1 has three LSDB instances - Areas 0, 25, and 34.
 - ASBR2 has two LSDB instances - Areas 0 and Area 0.0.0.5.
 
-![Area Border Routers (ABR)](../images/ospf/27-multi-area-ospf-design-terms--03.svg)
+![Area Border Routers (ABR)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--03.svg)
 
 *Figure 3. Area Border Routers (ABR).*
 
@@ -203,7 +203,7 @@ A router that is internal to Area 0 is considered **an internal backbone router.
 
 All interfaces of an internal backbone device are assigned to area 0 only, as shown in the diagram below.
 
-![Backbone Routers](../images/ospf/27-multi-area-ospf-design-terms--04.svg)
+![Backbone Routers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--04.svg)
 
 *Figure 4. Backbone Routers.*
 
@@ -215,7 +215,7 @@ When a router redistributes another routing protocol into the OSPF domain, it is
 
 An ASBR connects to multiple Autonomous Systems and exchanges routing information between them. Hence, the ASBR runs OSPF and another routing protocol or routing process of the same protocol.
 
-![Autonomous System Border Router (ASBR)](../images/ospf/27-multi-area-ospf-design-terms--05.svg)
+![Autonomous System Border Router (ASBR)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--05.svg)
 
 *Figure 5. Autonomous System Border Router (ASBR).*
 
@@ -235,7 +235,7 @@ The OSPF protocol uses ****a very CPU-intensive algorithm**** called the SPF. It
 
 Establishing a logical hierarchy is key to building large-scale networks. Dividing the network into multiple areas reduces the size of each area's LSDB database. Hence, reducing the CPU and RAM required to store the LSDB and run the SPF calculations, leading to a more stable network and faster network convergence.
 
-![Why do we need OSPF Areas?](../images/ospf/27-multi-area-ospf-design-terms--06.svg)
+![Why do we need OSPF Areas?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--06.svg)
 
 *Figure 6. Why do we need OSPF Areas?*
 
@@ -261,7 +261,7 @@ Et0/0        1     34              10.34.0.1/24       10    BDR   1/1
 
 Essentially, an area is a contiguous part of the network achieved by configuring all router interfaces of all devices with the same Area_ID. It hides the area's topology from routers outside of it, eliminating the need to run the SPF algorithm by outside devices when the topology changes.
 
-![Characteristics of OSPF Areas](../images/ospf/27-multi-area-ospf-design-terms--07.svg)
+![Characteristics of OSPF Areas](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--07.svg)
 
 *Figure 7. Characteristics of OSPF Areas.*
 
@@ -272,13 +272,13 @@ Each area maintains a separate link-state database (LSDB), which reduces the req
 Area_0 is a special case - it is the first level of the two-level hierarchy of the routing protocol. It is responsible for connecting and distributing routing information between all 
 non-backbone areas, as shown in the diagram below.
 
-![The Backbone](../images/ospf/27-multi-area-ospf-design-terms--08.svg)
+![The Backbone](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--08.svg)
 
 *Figure 8. The Backbone.*
 
 Something very important to remember is that you cannot configure Area 0 on some routers somewhere in the network and Area 0 on another part of the network. ****Area 0 must be contagious****. It must be one part. It cannot be divided into multiple parts that are not connected, as shown in the diagram below.
 
-![The backbone area - Invalid design](../images/ospf/27-multi-area-ospf-design-terms--09.svg)
+![The backbone area - Invalid design](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/27-multi-area-ospf-design-terms--09.svg)
 
 *Fogure 9. The backbone area - Invalid design.*
 

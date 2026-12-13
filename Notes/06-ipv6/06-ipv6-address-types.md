@@ -16,7 +16,7 @@ For reference, in IPv4 with its 32-bit address space, there are 4.29 billion pos
 
 The Internet Assigned Numbers Authority (IANA) allocates only a small portion of the whole IPv6 space. IANA provides global unicast addresses that start with leading leftmost bits 001. A small portion of the addresses starting with 000 and 111 are allocated for special types. All other possible addresses are reserved for future use and are currently not being allocated.
 
-![IANA’s Allocation of IPv6 Address Space](../images/ipv6/06-ipv6-address-types--01.png)
+![IANA’s Allocation of IPv6 Address Space](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--01.png)
 
 *Figure 1. IANA’s Allocation of IPv6 Address Space*
 
@@ -40,7 +40,7 @@ An IPv6 address is a 128-bit network layer identifier for a single interface of 
 - **Anycast**- A network layer identifier for **a set of interfaces**, belonging to different IPv6 enabled nodes. Packets sent to an anycast address are delivered to the "closest" interface identified by that address. "Closest" typically means the one with the best routing metric according to the IPv6 routing protocol. Therefore, it is **one-to-closest** communication.
 - **Broadcast**- There are no broadcast addresses in IPv6. Broadcast functionality is implemented using multicast addresses.
 
-![IPv6 Address Types](../images/ipv6/06-ipv6-address-types--02.png)
+![IPv6 Address Types](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--02.png)
 
 *Figure 2. IPv6 Address Types*
 
@@ -50,7 +50,7 @@ An IPv6 address is a 128-bit network layer identifier for a single interface of 
 
 Aggregatable global unicast addresses are part of the global routing prefix. The structure of these addresses enables for aggregation of routing entries to achieve a smaller global IPv6 routing table. At present, all global unicast addresses start with binary value 001 (2000::/3). Their structure consists of a 48-bit global routing prefix and a 16-bit subnet ID also referred to as Site-Level Aggregator (SLA).
 
-![Aggregatable Global IPv6 Address Format](../images/ipv6/06-ipv6-address-types--03.png)
+![Aggregatable Global IPv6 Address Format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--03.png)
 
 *Figure 3. Aggregatable Global IPv6 Address Format*
 
@@ -62,7 +62,7 @@ Let's take a look at the following example of allocating global unicast addresse
 
 Note that the prefix was given to Customer 1 2001:18B1:1::/48 is part of the bigger prefix 2001:18B1::/32 owned by the ISP, which itself is part of the bigger prefix 2001:18::/23 of ARIN and so on. That's is why these global IPv6 unicast addresses are called **aggregatable**.
 
-![IPv6 Allocation Example](../images/ipv6/06-ipv6-address-types--04.png)
+![IPv6 Allocation Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--04.png)
 
 *Figure 4. IPv6 Allocation Example*
 
@@ -70,13 +70,13 @@ Note that the prefix was given to Customer 1 2001:18B1:1::/48 is part of the big
 
 IPv6 link-local is a special type of unicast address that is auto-configured on any interface using a combination of the link-local prefix FE80::/10 (first 10 bits equal to 1111 1110 10) and the MAC address of the interface. The structure of a link-local address is shown in Figure 4.
 
-![IPv6 Link-local address structure](../images/ipv6/06-ipv6-address-types--05.png)
+![IPv6 Link-local address structure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--05.png)
 
 *Figure 5. IPv6 Link-local address structure*
 
 **The idea is to enable nodes attached to a common link to communicate without the need for globally unique addresses**. Similar concept to 169.254.0.0/16 in IPv4. If we connect several IPv6 enabled nodes to a switch, they will auto-configure their interfaces with link-local addresses, will discover each other, and be able to communicate. The scope of the link-local address is only its respective link. Routers do not forward packets that have a link-local source or destination addresses to other links.
 
-![IPv6 Link-local address autoconfigured on Windows](../images/ipv6/06-ipv6-address-types--06.png)
+![IPv6 Link-local address autoconfigured on Windows](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--06.png)
 
 *Figure 3. IPv6 Link-local address auto-configured on Windows*
 
@@ -106,7 +106,7 @@ A unique local address is a special type of globally unique IPv6 address that ha
 
 Internet routers filter out any incoming or outgoing Local IPv6 unicast routes. The structure of a unique local address is shown below.
 
-![IPv6 Unique-local Address Structure](../images/ipv6/06-ipv6-address-types--07.png)
+![IPv6 Unique-local Address Structure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--07.png)
 
 *Figure 6. IPv6 Unique-local Address Structure*
 
@@ -114,7 +114,7 @@ Internet routers filter out any incoming or outgoing Local IPv6 unicast routes. 
 
 Embedded IPv4-in-IPv6 is a unicast address that has only zeros in the first 96-bits of the address and an IPv4 address in the rightmost 32-bits.Therefore, when IPv4 address A.B.C.D (in hex digits) is embedded in IPv6 using this logic, it becomes 0:0:0:0:0:0:A:B:C:D or just ::A:B:C:D. These types of IPv6 addresses are used in automatic tunnels supporting both IPv4 and IPv6 protocol stacks. Shown in the figure below is the structure of an Embedded IPv4-in-IPv6 address.
 
-![Embedded IPv4-in-IPv6 Address Format](../images/ipv6/06-ipv6-address-types--08.png)
+![Embedded IPv4-in-IPv6 Address Format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--08.png)
 
 *Figure 7. Embedded IPv4-in-IPv6 Address Format*
 
@@ -157,7 +157,7 @@ When an interface is configured with an IPv6 unicast address, a solicited-node m
 
 As shown in figure 7, a solicited-node multicast address consists of the fixed prefix FF02::1:FF00:0/104 and the last 24 bits of the corresponding IPv6 address.
 
-![Solicited-node multicast address format](../images/ipv6/06-ipv6-address-types--09.png)
+![Solicited-node multicast address format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/06-ipv6-address-types--09.png)
 
 *Figure 8. Solicited-node multicast address format*
 

@@ -10,7 +10,7 @@ Ethernet LANs are most widely built using UTP cables. UTP cable is made of 8 cop
 
 Typical Ethernet UTP cable has RJ-45 connectors on both ends. Each RJ-45 connector has eight *pins*into which the eight wires can be inserted into. Based on the scheme that is used to tell each wire goes into which pin, UTP cables are **straight-through** cable or **cross-over** cable.
 
-![UTP Patch Cable](../images/ethernet/05-copper-cabling--01.jpg)
+![UTP Patch Cable](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--01.jpg)
 
 *Figure 1. UTP Cable with RJ45 connectors*
 
@@ -22,7 +22,7 @@ In order to understand the difference between the two main types of Ethernet cab
 
 Let's first have a look at the first group of devices such as **Computers, Routers, and Wireless Access Points. These devices use pins 1 and 2 to transmit data**in the form of electrical signals and pair of pins at positions 3 and 6 to receive data.
 
-![Devices that transmit on pins 1,2 and receive on 3,6](../images/ethernet/05-copper-cabling--02.gif)
+![Devices that transmit on pins 1,2 and receive on 3,6](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--02.gif)
 
 *Figure 1. Devices that transmit on pins 1,2 and receive on 3,6*
 
@@ -30,31 +30,31 @@ Shown in Figure 1 is an example of an RJ-45 port that transmits on pins 1 and 2 
 
 The other group of devices such as **Ethernet Hubs, Bridges and Switches use pins 3 and 6 to transmit data** in the form of electrical signals and pair of pins at positions 1 and 2 to receive data. If you look closer you will see that this is exactly the opposite of the devices shown in Figure 1.
 
-![Device that transmit on pins 3,6 and receive on 1,2](../images/ethernet/05-copper-cabling--03.gif)
+![Device that transmit on pins 3,6 and receive on 1,2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--03.gif)
 
 *Figure 2. Devices that transmit on pins 3,6 and receive on 1,2*
 
 A straight-through cable, as the name implies, connects the wire at pin 1 on one end of the cable straight to pin 1 at the other end of the cable; the wire at pin 2 to pin 2 on the other end of the cable; pin 3 on one end connects to pin 3 on the other, and so on, as shown in Figure 3.
 
-![Straight-Through cable  pinout](../images/ethernet/05-copper-cabling--04.png)
+![Straight-Through cable  pinout](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--04.png)
 
 *Figure 3. Straight-Through cable pinout*
 
 So let's look at what happens when we connect a device that transmits on pins 1,2 with a device that receives on pins 1,2. For example, a PC connected to a LAN switch using a straight-through UTP cable. As shown in Figure 4, everything works correctly because the devices on the right use the opposite pins to transmit and receive electrical signals.
 
-![Straigh-Through Cable used between devices](../images/ethernet/05-copper-cabling--05.gif)
+![Straigh-Through Cable used between devices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--05.gif)
 
 *Figure 4. Straight-Through Cable used between devices that transmit on opposite pair of pins*
 
 But let's look at what will happen if we connect two like devices with a straight cable as shown in Figure 5. For example, a router connected to a router or computer's NIC card connected directly to a router. The figure shows what happens on a link between the devices. The two routers both transmit on the pair at pins 1 and 2, and they both receive on the pair at pins 3 and 6. So the signal being transmitted on both sides can't get to the respective receiving end and communication is not possible.
 
-![Straigh-Through Cable used between devices that tramit on pins 1,2](../images/ethernet/05-copper-cabling--06.gif)
+![Straigh-Through Cable used between devices that tramit on pins 1,2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--06.gif)
 
 *Figure 5. Straight-Through Cable used between devices that transmit on pins 1,2*
 
 The solution to this problem is to cross-connect the cable wires in such a way, so the transmitting pins on one side to connect to the receiving pins on the other side and vice versa. **If some of the wires are crossed, the cable is not "straight" anymore, that's why it is called a crossover cable.**
 
-![Using crossover cable between devices that transmit on pins 1,2](../images/ethernet/05-copper-cabling--07.gif)
+![Using crossover cable between devices that transmit on pins 1,2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--07.gif)
 
 *Figure 6. Using crossover cable between devices that transmit on pins 1,2*
 
@@ -69,7 +69,7 @@ So in summary, the logic in choosing the correct cable to connect Ethernet devic
 
 Let's look at the following example of what happens if we use wrong cable type to connect two device and auto-mdix is disabled.
 
-![An example of using a wrong cable type](../images/ethernet/05-copper-cabling--08.png)
+![An example of using a wrong cable type](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/05-copper-cabling--08.png)
 
 *Figure 7. An example of using a wrong cable type*
 

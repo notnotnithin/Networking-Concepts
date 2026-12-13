@@ -10,7 +10,7 @@
 
 As we have already learned, *Ethernet*is not a single thing, it refers to a family of standards. The ultimate goal of the Ethernet is to act like a single LAN technology even though the data may traverse different types of links (optical and copper cables, wireless links) with different speeds (from 10Mbps trough 100Gbps), because it uses the same data-link layer standard over all links.
 
-![Data traversing different types of Ethernet links](../images/ethernet/04-ethernet-physical-layer-standards--01.gif)
+![Data traversing different types of Ethernet links](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/04-ethernet-physical-layer-standards--01.gif)
 
 *Figure 1. Data traversing different types of Ethernet links*
 
@@ -20,7 +20,7 @@ Let's look at the example in figure 1. We have several network devices connected
 
 Figure 2 shows an example of this. PC1 sends a message to PC2. The message is being encapsulated down the layers of the OSI models. When it gets to the Network layer (layer 3), it is encapsulated into an IP packet. Then it is passed down to the Ethernet layers. The Logical-Link Control sublayer is responsible to receive the IP packet and to encapsulate it in an Ethernet Frame, including all necessary information such as header and trailer. Then the frame is passed to the Media Access Control Layer. The MAC layer knows what media the frame has to be sent to and how to convert the frame to 1s and 0s based on the 802.3 media standard used. If the link is IEEE802.3u FastEthernet for example, the 1s and 0s are represented as electrical signals, if for example fiber optic link is used, the 1s and 0s are send as light pulses.
 
-![Switches sending frames over FastEthernet LAN.](../images/ethernet/04-ethernet-physical-layer-standards--02.gif)
+![Switches sending frames over FastEthernet LAN.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/04-ethernet-physical-layer-standards--02.gif)
 
 *Figure 2. Switches sending frames over FastEthernet LAN.*
 

@@ -17,7 +17,7 @@ Why run CML on Hyper-V, you might immediately wonder? Well, there are two very g
 
 If you are new to Cisco networking, you may not have heard of Cisco Modeling Labs. CML is a software tool that lets you build real networks **in a virtual environment using virtual devices**. This makes it **easier and cheaper to practice networking** without needing physical equipment. It is a must-have tool for students and network engineers who prepare for certifications like the CCNA and CCNP. There are a few alternative solutions that can also be used, such as EVE-NG, GNS3, and PNETlab. However, I find Cisco CML to be the best option, especially for entry-level students, since it is Cisco-made, offers a free version, and is under active development.
 
-![Cisco CML](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--01.jpg)
+![Cisco CML](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--01.jpg)
 
 *Figure 1. Cisco CML.*
 
@@ -38,7 +38,7 @@ There is one more thing. Many people report having problems running CML on VMwar
 
 Before we proceed to the CML setup portion of the lesson, let's address one more thing. Let's explain that Cisco Modeling Labs is not the only available platform for practicing networking at home. There are quite a few other alternatives that we compare in the following table.
 
-![Table 1. Comparison between CML, Packet Tracer, EVE-NG and GNS3.](../images/network-fundamentals/25-build-your-ccna-homelab--01.svg)
+![Table 1. Comparison between CML, Packet Tracer, EVE-NG and GNS3.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/25-build-your-ccna-homelab--01.svg)
 
 *Table 1. Comparison between CML, Packet Tracer, EVE-NG and GNS3.*
 
@@ -58,7 +58,7 @@ First, we need to enable the Hyper-V hypervisor on Windows. It is turned off by 
 
 You go to the Start menu and type "Windows Features". The Turn Windows Features on or off window will appear, as shown in the screenshot below.
 
-![Enable Hyper-V on Windows 11 Pro](../images/network-fundamentals/26-cml-on-hyperv--03.jpg)
+![Enable Hyper-V on Windows 11 Pro](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--03.jpg)
 
 *Figure 2. Enable Hyper-V on Windows 11 Pro.*
 
@@ -68,7 +68,7 @@ You need to enable the Hyper-V, Virtual Machine Platform, and Windows Hypervisor
 
 The next step is to download the required CML files. You go to the Cisco Software download page and download the **bare metal** deployment file and the **refplat ISO** file, as shown in the screenshot below.
 
-![Downloading CML files](../images/network-fundamentals/26-cml-on-hyperv--04.jpg)
+![Downloading CML files](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--04.jpg)
 
 *Figure 3. Downloading CML files.*
 
@@ -82,13 +82,13 @@ Once you have the files, you need to create a new Virtual Machine in the Hyper-V
 
 Then you need to specify a name and location for the VM. It is recommended to save the virtual machine on your fastest computer hard drive (if you have multiple).
 
-![Specify Name and Location](../images/network-fundamentals/26-cml-on-hyperv--05.png)
+![Specify Name and Location](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--05.png)
 
 *Figure 4. Specify Name and Location.*
 
 Then you go to Specify Generation and select Generation 2. You click Next.
 
-![Specify Generation](../images/network-fundamentals/26-cml-on-hyperv--06.png)
+![Specify Generation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--06.png)
 
 *Figure 5. Specify Generation.*
 
@@ -96,13 +96,13 @@ Next, you go to the Assign Memory tab and assign as much memory as you can. The 
 
 Next, you go to the Configure Networking tab. You select the network adapter to use the Default Switch as shown in the screenshot below.
 
-![Configure Networking](../images/network-fundamentals/26-cml-on-hyperv--07.png)
+![Configure Networking](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--07.png)
 
 *Figure 6. Configure Networking.*
 
 Lastly, you go to the Connect Virtual Hard Disk tab and give the VM's hard drive as much disk space as you want (at least 100GB is recommended). Then you click finish, as shown in the screenshot below.
 
-![Configure Virtual Hard Disk](../images/network-fundamentals/26-cml-on-hyperv--08.png)
+![Configure Virtual Hard Disk](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--08.png)
 
 *Figure 7. Configure Virtual Hard Disk.*
 
@@ -112,31 +112,31 @@ At this point, the virtual machine that will host the Cisco Modeling Labs softwa
 
 You right-click on the VM in the Hyper-V manager and go to Settings. The first thing you need **to change is the Secure Boot setting**, as shown in the screenshot below. You need to set it up with the **Microsoft UEFI Certificate Authority** or to disable it completely.
 
-![Configure Secure Boot](../images/network-fundamentals/26-cml-on-hyperv--09.png)
+![Configure Secure Boot](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--09.png)
 
 *Figure 8. Configure Secure Boot.*
 
 Next, you need to add two additional DVD drives to the virtual machine. You go to the **SCSI Controller tab** and click **Add DVD Drive**, as shown in the screenshot below.
 
-![Add the first DVD Drive](../images/network-fundamentals/26-cml-on-hyperv--10.png)
+![Add the first DVD Drive](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--10.png)
 
 *Figure 9. Add the first DVD Drive.*
 
 Then, you mount the CML ISO file that you downloaded from the Cisco.com software page, as shown below. This file contains the CML software that will be installed on the virtual machine.
 
-![Add the bootable CML ISO file](../images/network-fundamentals/26-cml-on-hyperv--11.png)
+![Add the bootable CML ISO file](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--11.png)
 
 *Figure 10. Add the bootable CML ISO file.*
 
 Then, you need to add one more DVD drive and mount **the RefPlat image** that you downloaded from Cisco, as shown in the screenshot below. It contains the network device images - routers, switches, and containers.
 
-![Add a second DVD drive](../images/network-fundamentals/26-cml-on-hyperv--12.png)
+![Add a second DVD drive](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--12.png)
 
 *Figure 11. Add a second DVD drive.*
 
 The last thing you need to set up is to change the Boot order, as shown in the screenshot below. The topmost bootable device must be the CML ISO file that you downloaded from Cisco.com.
 
-![Set boot order](../images/network-fundamentals/26-cml-on-hyperv--13.png)
+![Set boot order](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--13.png)
 
 *Figure 12. Set boot order.*
 
@@ -177,7 +177,7 @@ Now everything is ready to power up the VM.
 
 At this point, you can power up the virtual machine for the first time. It will immediately start the initial installation process, as shown in the screenshot below. It might take a few minutes to complete.
 
-![Start the CML VM](../images/network-fundamentals/26-cml-on-hyperv--14.png)
+![Start the CML VM](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--14.png)
 
 *Figure 13. Start the CML VM.*
 
@@ -185,31 +185,31 @@ After the initial installation completes, the VM will reboot and try to enter th
 
 At this point, you must turn off the VM manually by clicking the turn-off button as highlighted below. Then you need to power it on manually.
 
-![CML stuck at boot screen](../images/network-fundamentals/26-cml-on-hyperv--15.png)
+![CML stuck at boot screen](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--15.png)
 
 *Figure 14. CML stuck at boot screen.*
 
 After the VM reboot, you must enter the "Advanced options for CML2 -- GNU/Linux" as shown in the screenshot below.
 
-![Advanced options for CML](../images/network-fundamentals/26-cml-on-hyperv--16.png)
+![Advanced options for CML](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--16.png)
 
 *Figure 15. Advanced options for CML.*
 
 Once you enter the advanced menu, you must select **one of the recovery mode options**, as shown in the screenshot below. In our example, we select "CML2 -- GNU/Linux, with Linux 6.8.0.60-generic (recovery mode)", but in your instance, it might be different
 
-![Boot in Recovery Mode](../images/network-fundamentals/26-cml-on-hyperv--17.png)
+![Boot in Recovery Mode](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--17.png)
 
 *Figure 16. Boot in Recovery Mode.*
 
 Now the virtual machine must be able to boot correctly and enter the initial CML configuration wizard. We won't walk through each step of the wizard because it is pretty straightforward and self-explanatory. You basically need to accept their EULA and set up new admin and user passwords. If there is any setting you don't understand, always go with the default option.
 
-![Enter CML initial configuration wizard](../images/network-fundamentals/26-cml-on-hyperv--18.png)
+![Enter CML initial configuration wizard](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--18.png)
 
 *Figure 17. Enter CML initial configuration wizard.*
 
 After you complete the initial wizard, the VM must end up on a screen similar to the one below. It must tell you the IP address it acquired via DHCP. You will use this IP address to access the CML software via your Internet browser.
 
-![CML installed successfully](../images/network-fundamentals/26-cml-on-hyperv--19.png)
+![CML installed successfully](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--19.png)
 
 *Figure 18. CML installed successfully.*
 
@@ -217,7 +217,7 @@ If every step described so far completes successfully, you must be able to acces
 
 You log in with the username and password you specified during the CML initial configuration wizard.
 
-![Login to CML via browser](../images/network-fundamentals/26-cml-on-hyperv--20.png)
+![Login to CML via browser](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--20.png)
 
 *Figure 19. Login to CML via browser.*
 
@@ -227,7 +227,7 @@ Now it is up to you to discover the tool and spend as much time as you can learn
 
 The following diagram shows the "big picture" of the overall setup we created by following the steps in this lesson.
 
-![CML on Hyper-V Overview](../images/network-fundamentals/26-cml-on-hyperv--21.svg)
+![CML on Hyper-V Overview](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/26-cml-on-hyperv--21.svg)
 
 *Figure 20. CML on Hyper-V Overview.*
 

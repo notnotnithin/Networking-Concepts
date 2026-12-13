@@ -12,7 +12,7 @@ This lesson discusses the most basic method of forwarding data between VLANs usi
 
 Recall that LAN switches forward frames based on Layer 2 logic. This means that when a switch receives an Ethernet frame, it looks at the destination MAC address and forwards the frame out to another interface or multiple interfaces if it is a BUM frame. This type of switch is often called **a Layer 2 switch***.*
 
-![Figure 1. Connectivity between VLANs, physical view. (animated)](../images/ethernet/16-vlan-concept--05.svg)
+![Figure 1. Connectivity between VLANs, physical view. (animated)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--05.svg)
 
 *Figure 1. Connectivity between VLANs, physical view.*
 
@@ -20,7 +20,7 @@ Layer 2 forwarding logic is performed per VLAN. For example, in the diagram abov
 
 Because VLAN10 and VLAN20 are different broadcast domains, frames from one VLAN will never leak over to the other. Therefore, **the switch acts like two separate switches**, as shown in the diagram below.
 
-![Figure 2. Connectivity between VLANs, logical view. (animated)](../images/ethernet/16-vlan-concept--06.gif)
+![Figure 2. Connectivity between VLANs, logical view. (animated)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--06.gif)
 
 *Figure 2. Connectivity between VLANs, logical view. (animated)*
 
@@ -34,13 +34,13 @@ Ultimately, when we design networks, we want to have any-to-any connectivity bet
 
 Enabling connectivity between two VLANs means enabling connectivity between IP subnets. Therefore, we need to have a device that acts as a **router**. There are two possible solutions: we can use an actual router to do the routing, or the switch itself can perform routing functionalities. Switches that can perform Layer 3 routing functions are called Layer 3 switches or Multilayer switches.
 
-![Figure 3. Routing between VLANs with a router, physical view.](../images/ethernet/19-forwarding-data-between-vlans--03.svg)
+![Figure 3. Routing between VLANs with a router, physical view.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/19-forwarding-data-between-vlans--03.svg)
 
 *Figure 3. Routing between VLANs with a router, physical view.*
 
 In the following example, we are using a router to route data between VLAN10 and VLAN20. The router has one physical interface connected to the switchport in VLAN10 and one physical interface connected to the switchport in VLAN20. Thus, the router has one interface in subnet 192.168.1.0/24 and one interface in subnet 10.1.0.0/24, and it does what all routers do - route IP packets between subnets.
 
-![Figure 4. Routing between VLANs with a router, logical view.](../images/ethernet/19-forwarding-data-between-vlans--04.gif)
+![Figure 4. Routing between VLANs with a router, logical view.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/19-forwarding-data-between-vlans--04.gif)
 
 *Figure 4. Routing between VLANs with a router, logical view.*
 

@@ -25,7 +25,7 @@ The Spanning Tree protocol prevents network loops while keeping redundancy in pl
 
 Let's imagine a fictitious scenario where the STP process forwards traffic while it builds the loop-free topology. What would have happened is that BUM traffic would have replicated and looped around, as shown in the diagram below.
 
-![STP Temporary loops](../images/spanning-tree/09-spanning-tree-states-and-timers--01.gif)
+![STP Temporary loops](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/09-spanning-tree-states-and-timers--01.gif)
 
 *Figure 1. STP Temporary loops.*
 
@@ -35,7 +35,7 @@ STP uses port states to help prevent network loops while the protocol builds the
 
 Instead of letting each port immediately assume its final role, STP uses a series of port states **to safely transition a port into the determined STP role**. While each port goes through the states, it does not forward frames, as shown in the diagram below.
 
-![STP Port States animation](../images/spanning-tree/09-spanning-tree-states-and-timers--02.gif)
+![STP Port States animation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/09-spanning-tree-states-and-timers--02.gif)
 
 *Figure 2. STP Port States animation.*
 
@@ -45,7 +45,7 @@ For example, look at the animation shown above. The switches have just been powe
 
 Another reason why STP uses port states is **BPDUs travel time**. STP works by having switches send BPDUs to each other to build a loop-free network. These messages take some time to travel from one switch to another. If there’s a change in the network, like a failed link or root bridge, it also takes time for all switches to learn about it. Because of these travel delays, STP waits before finalizing the network path so all switches can get the latest information first. The following diagram visualizes this concept.
 
-![Why does STP use port states?](../images/spanning-tree/09-spanning-tree-states-and-timers--03.svg)
+![Why does STP use port states?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/09-spanning-tree-states-and-timers--03.svg)
 
 *Figure 3. Why does STP use port states?*
 
@@ -63,7 +63,7 @@ Spanning Tree Protocol (STP) uses port states to manage how each switch port beh
 
 The following table summarizes all spanning tree port states. Notice that some states are permanent while others are transitory. Also pay attention to the duration of each state transition.
 
-![STP Port Roles Table](../images/spanning-tree/09-spanning-tree-states-and-timers--04.svg)
+![STP Port Roles Table](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/09-spanning-tree-states-and-timers--04.svg)
 
 *Figure 4. STP Port Roles Table.*
 

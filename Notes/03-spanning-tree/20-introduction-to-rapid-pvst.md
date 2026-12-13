@@ -14,7 +14,7 @@ In this lesson, we begin our discussion on the modern Rapid per-VLAN spanning tr
 
 Let's look at the most basic switching topology possible - two switches connected via a single cable. The switches are just powered on. What happens if the switches run the classical PVST+? How much time would it take before clients connected to SW1 can communicate with clients connected to SW2?
 
-![Classical PVST+ convergence time](../images/spanning-tree/20-introduction-to-rapid-pvst--01.svg)
+![Classical PVST+ convergence time](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--01.svg)
 
 *Figure 1. Classical PVST+ convergence time.*
 
@@ -24,7 +24,7 @@ If any clients were connected to the two switches, they **would have waited 50 s
 
 The original 802.1D Spanning Tree Protocol (STP) was created in the 1990s when recovering from a network outage **within minutes** was considered acceptable. Most failure scenarios took STP around 30-50 seconds to reconverge, which was pretty Ok back then.
 
-![Cisco PVST Timeline](../images/spanning-tree/20-introduction-to-rapid-pvst--02.svg)
+![Cisco PVST Timeline](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--02.svg)
 
 *Figure 2. Cisco PVST Timeline (simplified).*
 
@@ -42,14 +42,14 @@ Let's jump directly into the process that makes the protocol "*Rapid*." It is ca
 
 - **Step 1.**When a switchport first initializes (device boots up, cable is plugged, port is unshut, etc.), it starts as**a designated port in the blocking state** (now called discarding). It starts sending BPDUs with**the proposal bit set**, as shown in the diagram below. This signals that the switch wants to become the designated bridge for that segment. The proposal includes the switch's Bridge ID (BID) and the role of the port.
 
-![Proposal](../images/spanning-tree/20-introduction-to-rapid-pvst--03.svg)
+![Proposal](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--03.svg)
 
 *Figure 3. Proposal.*
 
 - **Step 2.** When the remote switch (SW2) receives the BPDU with the proposal flag set, it begins **a synchronization process**. A port is considered in sync if it's either in the Blocking state or is an Edge port (configured with PortFast). To achieve this, the switch temporarily moves all non-edge ports to the Blocking state and checks the received BPDU to confirm it doesn’t conflict with its own port roles (more details on this process in [the next lesson](https://www.networkacademy.io/ccna/spanning-tree/understanding-rstp-synchronization)).
 - **Step 3**. Once this check is complete, SW2 selects a port role and moves the port into the Forwarding state. It then sends a BPDU back to SW1 **with the agreement flag set**, as shown in the diagram below.
 
-![RSTP Agreement](../images/spanning-tree/20-introduction-to-rapid-pvst--04.svg)
+![RSTP Agreement](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--04.svg)
 
 *Figure 4. RSTP Agreement.*
 
@@ -75,7 +75,7 @@ As industry standards moved toward 802.1Q trunking, Cisco responded with **PVST+
 
 Later, the IEEE introduced 802.1W, known as Rapid Spanning Tree Protocol (RSTP), drastically reducing convergence times from tens of seconds to just a few. Cisco adapted this standard into **Rapid PVST+**, keeping the per-VLAN architecture but with the fast convergence benefits of the new RSTP algorithm. Rapid PVST+ has become the default spanning-tree mode in all modern Cisco switches to this day.
 
-![STP protocols comparison](../images/spanning-tree/20-introduction-to-rapid-pvst--05.svg)
+![STP protocols comparison](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--05.svg)
 
 *Figure 5. STP protocols comparison.*
 
@@ -91,7 +91,7 @@ RSTP uses the BPDU format to the original IEEE 802.1D standard. This ensures **b
 
 One of the most important differences is that the RSTP BPDU uses all bits of the BPDU Flags field, while the classical STP only uses the first (TC) and the last (TCA) bits. RSTP uses all 8 bits to encode the port’s role and state in the proposal agreement process, speeding up convergence. The updated format is shown in the diagram below.
 
-![STP vs. RSTP BPDU](../images/spanning-tree/20-introduction-to-rapid-pvst--06.svg)
+![STP vs. RSTP BPDU](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--06.svg)
 
 *Figure 6. STP vs. RSTP BPDU.*
 
@@ -121,7 +121,7 @@ We have already discussed the classical PVST's port states: Disabled, Blocking, 
 - ****Learning****– The port still drops incoming frames but starts learning MAC addresses.
 - ****Forwarding****– The port forwards incoming frames based on the MAC addresses it has already learned and continues to learn.
 
-![Rapid PVST Port States Overview](../images/spanning-tree/20-introduction-to-rapid-pvst--07.svg)
+![Rapid PVST Port States Overview](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/20-introduction-to-rapid-pvst--07.svg)
 
 *Figure 7. Rapid PVST Port States Overview.*
 

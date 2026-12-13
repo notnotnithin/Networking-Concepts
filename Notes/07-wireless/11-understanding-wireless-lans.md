@@ -14,7 +14,7 @@ There is a common misconception among some people (even engineers) that all wire
 
 Wireless networks are categorized into four main types based on **the geographic area they cover.** The following figure visualizes the different network types and their coverage areas:
 
-![Types of Wireless Networks](../images/wireless/11-understanding-wireless-lans--01.svg)
+![Types of Wireless Networks](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--01.svg)
 
 *Figure 1. Types of Wireless Networks.*
 
@@ -39,7 +39,7 @@ A wireless local area network (WLAN) can consist of only one device or connect t
 
 Ad-hoc is a type of wireless LAN where devices communicate directly with each other **without relying on a central access point (AP)** or a wireless router. These networks are typically used for temporary connections and are created on the fly, often called "peer-to-peer" networks, as shown in the diagram below.
 
-![AdHoc](../images/wireless/11-understanding-wireless-lans--02.svg)
+![AdHoc](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--02.svg)
 
 *Figure 2. Ad-Hoc connection.*
 
@@ -49,13 +49,13 @@ Ad-hoc networks offer flexibility and ease of deployment, but they may face chal
 
 Additionally, **ad-hoc networks don't scale to connecting multiple devices**. The reason is that if multiple signals are received at the same time, they interfere with each other, and this interference becomes more likely as more wireless devices are added. For example, the following diagram shows four devices on the same channel and what might happen if some or all of them transmit simultaneously.
 
-![Multiple p2p connections resulting in interference](../images/wireless/11-understanding-wireless-lans--03.svg)
+![Multiple p2p connections resulting in interference](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--03.svg)
 
 *Figure 3. Multiple p2p connections resulting in interference.*
 
 If you think about it, this is the same effect that happens in an Ethernet LAN that is a single collision domain. Recall that all devices connected to a hub are in the same collision domain. To use the media effectively, **all hosts must operate in half-duplex mode**, which means they can't send and receive data at the same time.
 
-![A hub connecting four hosts](../images/wireless/11-understanding-wireless-lans--04.svg)
+![A hub connecting four hosts](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--04.svg)
 
 *Figure 4. A hub connecting four hosts.*
 
@@ -63,13 +63,13 @@ A refresher - a hub is a basic network device that operates at Layer 1 (Physical
 
 To understand the concept, imagine four people trying to have a conversation. If everyone talks at the same time, it's complete chaos—nobody can understand what’s being said. This is similar to interference in a Wi-Fi network. When multiple devices transmit at the same time on the same frequency, their signals collide, making communication impossible.
 
-![Talk interference](../images/wireless/11-understanding-wireless-lans--05.svg)
+![Talk interference](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--05.svg)
 
 *Figure 5. Talk interference.*
 
 Now, imagine how people communicate in reality. One person talks while everyone else listens. When that person finishes, someone else speaks. This way, everyone gets a chance to hear and understand the message, as shown in the diagram below. This is how **half-duplex communication works in wireless networks**. A Wi-Fi device can either send or receive data at any given moment, but not both at the same time. It must wait for its turn, just like in a conversation.
 
-![People take turns speaking](../images/wireless/11-understanding-wireless-lans--06.svg)
+![People take turns speaking](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--06.svg)
 
 *Figure 6. People take turns speaking.*
 
@@ -83,7 +83,7 @@ Now, knowing that all Wi-Fi clients share the same medium (free space), consider
 
 People realized that the solution was **to create closed, controlled groups of wireless devices**. A central device called an access point (AP) manages access to the group and the settings of all devices, as shown in the diagram below.
 
-![A closed wireless group - BSS](../images/wireless/11-understanding-wireless-lans--07.svg)
+![A closed wireless group - BSS](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--07.svg)
 
 *Figure 7. A closed wireless group - BSS.*
 
@@ -93,7 +93,7 @@ Before joining the group, a device must announce its capabilities and receive pe
 
 BSS (Basic Service Set) is the fundamental building block of a Wi-Fi network. It refers to a group of wireless devices that communicate with each other through a single Access Point (AP), as shown in the diagram below.
 
-![Communication inside a BSS](../images/wireless/11-understanding-wireless-lans--08.svg)
+![Communication inside a BSS](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--08.svg)
 
 *Figure 8. Communication inside a BSS.*
 
@@ -103,7 +103,7 @@ Inside a BSS, all devices (clients) communicate through the AP, which ensures da
 
 Since the AP is the hearth of a BSS, the BSS's network coverage is limited to the area where the AP’s signal is available. This area is called **a cell**or **the Basic Service Area (BSA)**. The diagram below represents the cell as a circular area. The coverage shape depends on the AP's antenna type. The cell area can be circular if the AP uses an omnidirectional antenna. However, there are APs with different antenna types, which change the shape of the coverage area.
 
-![Basic Service Set (BSS)](../images/wireless/11-understanding-wireless-lans--09.svg)
+![Basic Service Set (BSS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--09.svg)
 
 *Figure 9. Basic Service Set (BSS).*
 
@@ -119,7 +119,7 @@ Before joining the BSS, a device must request permission from the AP, a process 
 
 All communication between devices inside a Basic Service Set (BSS) must go through the Access Point (AP). The AP acts as the central hub that controls and manages all traffic. When a device wants to send data to another device in the same BSS, it first sends the data to the AP, as shown in the diagram below. The AP then forwards the data to the receiving device.
 
-![BSS as a collision domain](../images/wireless/11-understanding-wireless-lans--10.svg)
+![BSS as a collision domain](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--10.svg)
 
 *Figure 10. BSS as a collision domain*
 

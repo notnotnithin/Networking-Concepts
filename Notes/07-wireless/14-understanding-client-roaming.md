@@ -18,7 +18,7 @@ First, recall what a Basic Service Set (BSS) is. It is the fundamental building 
 
 When a wireless client moves around, it can switch from one BSS to another by roaming between access points (APs).
 
-![A Basic Service Set (BSS)](../images/wireless/11-understanding-wireless-lans--09.svg)
+![A Basic Service Set (BSS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--09.svg)
 
 *Figure 1. A Basic Service Set (BSS).*
 
@@ -26,13 +26,13 @@ The first fundamental part of the roaming process is that **a client constantly 
 
 Let's look at a real example. The following diagram shows a simple topology with two access points and one wireless client. The client is associated with SSID "WiFi" via AP-1. The SSID maps to Vlan 50 upstream in the switched network. Since the access points operate in autonomous mode, each keeps a list of its connected clients. AP-1 currently has one client, while AP-2 has none.
 
-![Client 1 moves between APs](../images/wireless/14-understanding-client-roaming--02.svg)
+![Client 1 moves between APs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/14-understanding-client-roaming--02.svg)
 
 *Figure 2. Client 1 moves between APs.*
 
 Now, let's see what happens when the client moves from AP-1 toward AP-2’s coverage area. At some point, **it detects a weaker signal from AP-1 and decides to switch to AP-2**. The following diagram shows the updated scenario. Both APs adjust their client lists to reflect the change. If AP-1 still has data for the client, it forwards it to AP-2 over the wired network.
 
-![Client 1 re-associates with another AP.](../images/wireless/14-understanding-client-roaming--03.svg)
+![Client 1 re-associates with another AP.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/14-understanding-client-roaming--03.svg)
 
 *Figure 3. Client 1 re-associates with another AP.*
 
@@ -42,7 +42,7 @@ Additionally, keep in mind that roaming as a capability is vendor-agnostic. Howe
 
 Roaming is not limited to two access points. In larger wireless networks, many autonomous APs can overlap to provide a continuous coverage area where clients can move around while staying connected. The following diagram shows how a client moves through multiple different APs.
 
-![Roaming between Autonomous APs](../images/wireless/14-understanding-client-roaming--04.svg)
+![Roaming between Autonomous APs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/14-understanding-client-roaming--04.svg)
 
 *Figure 4. Roaming between Autonomous APs.*
 
@@ -56,7 +56,7 @@ With the Split-MAC architecture, lightweight APs connect to a wireless controlle
 
 Let's first look at the overview high-level diagram below so that you can compare it with the autonomous architecture above. Then, we can zoom in on more details.
 
-![Roaming between lightweight APs](../images/wireless/14-understanding-client-roaming--05.svg)
+![Roaming between lightweight APs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/14-understanding-client-roaming--05.svg)
 
 *Figure 5. Roaming between lightweight APs.*
 

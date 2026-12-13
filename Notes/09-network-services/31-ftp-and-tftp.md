@@ -12,7 +12,7 @@ In this lesson, we are going to discuss two very widely adopted protocols called
 
 FTP and TFTP are standard protocols for copying files from one host to another. They support all kinds of file types and operate in a client-server model, as shown in the diagram below.
 
-![Client-Server Architecture](../images/network-services/31-ftp-and-tftp--01.svg)
+![Client-Server Architecture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--01.svg)
 
 *Figure 1. Client-Server Architecture.*
 
@@ -22,7 +22,7 @@ FTP (File Transfer Protocol) is a standard network protocol used to transfer fil
 
 It uses the TCP transport layer, which means it provides reliable delivery of data. Because it uses TCP, the network stack **ensures that the file is transferred correctly** by checking for errors and resending lost data packets if needed.
 
-![FTP and TFTP and the OSI model](../images/network-services/31-ftp-and-tftp--02.svg)
+![FTP and TFTP and the OSI model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--02.svg)
 
 *Figure 2. FTP and TFTP and the OSI model.*
 
@@ -37,7 +37,7 @@ As we have already said, FTP is **a client-server protocol**. This immediately t
 
 When a client connects to an FTP server, it first establishes a control connection on the well-known TCP port 21. This connection is called **a TCP control connection** and is used to send commands like USER, PASS, LIST, RETR, and STOR, as shown in the diagram below. These commands tell the server what the client wants to do—such as list files, download, or upload.
 
-![FTP Control Connection](../images/network-services/31-ftp-and-tftp--03.svg)
+![FTP Control Connection](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--03.svg)
 
 *Figure 3. FTP Control Connection.*
 
@@ -51,7 +51,7 @@ This means **the server initiates the TCP data connection**.
 
 However, if the FTP client is inside a private enterprise network and the FTP server is on the Internet, **active mode fails**. Most firewalls block incoming TCP connections from the Internet unless there is a specific rule allowing them. So what typically happens is that the firewall drops the connection attempt from the server, as shown in the diagram below.
 
-![Active mode issue](../images/network-services/31-ftp-and-tftp--04.svg)
+![Active mode issue](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--04.svg)
 
 *Figure 4. Active mode issue.*
 
@@ -61,7 +61,7 @@ Active mode works well when **both the FTP client and server are inside the same
 
 Passive Mode solves this firewall problem. How? In Passive Mode, the client **initiates both the control and data connections**. This techique makes it work better through firewalls and NAT.
 
-![Passive mode overview](../images/network-services/31-ftp-and-tftp--05.svg)
+![Passive mode overview](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--05.svg)
 
 *Figure 5. Passive mode overview.*
 
@@ -83,7 +83,7 @@ TFTP uses UDP port 69 for the initial connection. After the session starts, data
 
 The answer is that, as a network engineer, there are multiple use scenarios when you need to transfer files to a network device, and you need to know how. Additionally, FTP and TFTP are commonly used by all infrastructure teams to transfer files.
 
-![FTP/TFTP file transfer](../images/network-services/31-ftp-and-tftp--06.svg)
+![FTP/TFTP file transfer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--06.svg)
 
 *Figure 6. FTP/TFTP file transfer.*
 
@@ -101,7 +101,7 @@ Like other computer systems, Cisco devices use **various types of local storage 
 - **ROM:** Read-only non-volatile memory used for system bootstrap processes.
 - **USB Drives:** Some devices support external USB storage for data transfers and backups. Represented as usbflash0: or similar.
 
-![Cisco IOS File System (IFS)](../images/network-services/31-ftp-and-tftp--07.svg)
+![Cisco IOS File System (IFS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/31-ftp-and-tftp--07.svg)
 
 *Figure 7. Cisco IOS File System (IFS).*
 

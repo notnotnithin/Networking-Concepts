@@ -17,7 +17,7 @@ Let's first examine the header of each protocol and then study the differences b
 
 In the previous few lessons, we discussed the application and transport layers in detail. We saw that the application layer has many protocols, like HTTP, FTP, SSH, and DNS. The transport layer has fewer protocols, with the two most common being TCP and UDP. However, **the network layer mainly uses one protocol**—the Internet Protocol (IP), as shown in the diagram below. That’s why the Network layer is often called ****the IP layer****.
 
-![The Network Layer uses the IP protocol](../images/network-fundamentals/05-network-layer--01.svg)
+![The Network Layer uses the IP protocol](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--01.svg)
 
 *Figure 1. The Network Layer uses the IP protocol.*
 
@@ -32,7 +32,7 @@ Let's revisit our analogy with the postal service to explain how the Network lay
 
 Let's imagine again that you want to send a letter to a friend who lives in another city or even another country. What do you do - you just write the letter, put it in an envelope with the names and addresses of the sender and receiver, and ****drop it in your mailbox****. You then expect the letter to be delivered to your friend's address by the Postal Service. You don't need to know the exact route the letter takes to go there.
 
-![The Network layer as Postal Service](../images/network-fundamentals/05-network-layer--02.svg)
+![The Network layer as Postal Service](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--02.svg)
 
 *Figure 2. The Network layer as Postal Service.*
 
@@ -45,7 +45,7 @@ Now let's focus on the difference between the person sending the letter and the 
 
 This is a very close analogy to the interaction between the Transport and Network layers of the OSI model. The Transport layer is like the person sending the letter. It puts the source and destination port numbers in the message and passes it to the network layer for delivery. The Network layer is responsible for moving the packet from router to router until it reaches the destination. Each router works like a post office, looking at the destination address and forwarding the packet.
 
-![Routing packets based on destination IP address](../images/network-fundamentals/05-network-layer--03.svg)
+![Routing packets based on destination IP address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--03.svg)
 
 *Figure 3. Routing packets based on destination IP address.*
 
@@ -60,7 +60,7 @@ The Internet Protocol (IP) has evolved through two main versions - **IPv4 and IP
 
 The IPv4 header is 20 to 60 bytes long and contains key information for the routing and delivery of packets. It includes 14 fields as shown in the diagram below. Each one has a specific role and provides important information to the network devices along the path.
 
-![IPv4 header format](../images/network-fundamentals/05-network-layer--04.svg)
+![IPv4 header format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--04.svg)
 
 *Figure 4. IPv4 header format.*
 
@@ -83,13 +83,13 @@ Routers use the IP addresses in the IP header to forward packets to their destin
 
 Let's go back to our example with sending letters. A post office in New York doesn't need to know every street address and every house in California. It simply needs to know that a letter destined for Los Angeles must be sent to LA's Central Post Office, which knows where the exact street and zip code are located in their area.
 
-![IP routing - postal service example](../images/network-fundamentals/05-network-layer--05.svg)
+![IP routing - postal service example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--05.svg)
 
 *Figure 5. IP routing - postal service example.*
 
 IP addresses work like zip codes and street addresses. A router in one part of the network doesn't need to know where each individual address is located. It only needs to know where blocks of address space are located. For example, R1 knows that packets destined to IP addresses that start with **1.*.*.*** must be sent to R4, as shown in the diagram below.
 
-![IP routing - simplified example](../images/network-fundamentals/05-network-layer--06.svg)
+![IP routing - simplified example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--06.svg)
 
 *Figure 6. IP routing - simplified example.*
 
@@ -103,7 +103,7 @@ You will often encounter the explanation that a router is a network device that 
 
 It means that routers **read the layer 3 header of packets** and make forwarding decisions based on that information, as shown in the diagram below. That's why we say they operate at Layer 3.
 
-![A router works at Layer 3](../images/network-fundamentals/05-network-layer--07.svg)
+![A router works at Layer 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/05-network-layer--07.svg)
 
 *Figure 7. A router works at Layer 3.*
 

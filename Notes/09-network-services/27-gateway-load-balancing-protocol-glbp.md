@@ -16,7 +16,7 @@ To provide context around this lesson and understand why Cisco has introduced GL
 
 However, this is still not enough. We also need to configure one-half of the hosts with a default gateway pointing to HSRP 1's VIP and the other half of the hosts with a default gateway pointing to HSRP 2's VIP, as shown in the diagram below.
 
-![HSRP Load Sharing](../images/network-services/27-gateway-load-balancing-protocol-glbp--01.svg)
+![HSRP Load Sharing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--01.svg)
 
 *Figure 1. HSRP Load Sharing.*
 
@@ -24,7 +24,7 @@ The load-sharing process involves configuring different default gateways on host
 
 **Load Balancing** refers to the process of **dynamically distributing traffic evenly across multiple routers** based on real-time conditions without requiring different default gateway addresses on different hosts on the local network. HSRP and VRRP support only load-sharing, as shown in the diagram above. That's why Cisco introduced another first-hop redundancy protocol specially designed to perform true load balancing - the Gateway Load Balancing Protocol (GLBP).
 
-![GLBP vs HSRP/VRRP](../images/network-services/27-gateway-load-balancing-protocol-glbp--02.svg)
+![GLBP vs HSRP/VRRP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--02.svg)
 
 *Figure 2. GLBP vs HSRP/VRRP.*
 
@@ -34,7 +34,7 @@ GLBP is the only protocol that can do proper load-balancing inside one virtual r
 
 GLBP is a first-hop redundancy protocol (FHRP) that provides redundancy for the default gateway router, similar to HSRP and VRRP. However, the main improvement that GLBP provides compared to HSRP/VRRP is that **it supports proper load balancing**. Look at the diagram below and compare it to Figure 1 above.
 
-![What is GLBP?](../images/network-services/27-gateway-load-balancing-protocol-glbp--03.svg)
+![What is GLBP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--03.svg)
 
 *Figure 3. What is GLBP?*
 
@@ -59,7 +59,7 @@ Then, based on the configured priority values, all routers in the GLBP group ele
 
 There is only one AVG per GLBP group. The function of the AVG router is **to assign **a virtual MAC address** to each other member of the GLBP group**. Once a router is assigned a virtual MAC address, it becomes an **Active Virtual Forwarder (AVF)**.
 
-![Cisco GLBP Overview](../images/network-services/27-gateway-load-balancing-protocol-glbp--04.svg)
+![Cisco GLBP Overview](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--04.svg)
 
 *Figure 4. Cisco GLBP Overview.*
 
@@ -97,7 +97,7 @@ When GLBP is configured on a router interface, the router starts exchanging hell
 
 The router with the highest priority becomes **the Active Virtual Gateway (AVG)**. The router with the second-highest priority (or IP address) becomes the standby router. It monitors the AVG and takes over if the current AVG fails.
 
-![Electing an Active Virtual Gateway (AVG)](../images/network-services/27-gateway-load-balancing-protocol-glbp--05.svg)
+![Electing an Active Virtual Gateway (AVG)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--05.svg)
 
 *Figure 5. Electing an Active Virtual Gateway (AVG).*
 
@@ -138,7 +138,7 @@ Notice that R1 is the Active Virtual Gateway (AVG) for GLBP group 1 with a prior
 
 Once the AVG router has been elected, **it assigns a virtual MAC address to every group member** through Hello Request/Response messages. Once a member is assigned a virtual MAC, it becomes **an Active Virtual forwarder (AVF)** for that virtual MAC address, as shown in the diagram below.
 
-![Assigning virtual MAC addresses to members](../images/network-services/27-gateway-load-balancing-protocol-glbp--06.svg)
+![Assigning virtual MAC addresses to members](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--06.svg)
 
 *Figure 6. Assigning virtual MAC addresses to members.*
 
@@ -173,7 +173,7 @@ Et0/0       1    3   -   Active   0007.b400.0103  local           -
 
 Notice that GLBP uses the MAC address format shown below. The group number in blue represents the configured group in HEX. The AFV number represents the forwarder number in HEX.
 
-![Virtual MAC address format](../images/network-services/27-gateway-load-balancing-protocol-glbp--07.svg)
+![Virtual MAC address format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--07.svg)
 
 *Figure 7. Virtual MAC address format.*
 
@@ -183,7 +183,7 @@ There can be up to four virtual MAC addresses per group. Hence, there can be up 
 
 The last piece of the puzzle that glues everything together is the Address Resolution Process (ARP) that every host on the subnet uses to resolve the MAC address of its default gateway. When a host sends an ARP Request for the VIP 10.1.1.1, the AVG router responds to the request with the first virtual MAC address 0007.b400.0101. When another host sends an ARP request, the AVG responds with the next MAC address, 0007.b400.0102. When another host ARPs, the AVG responds with 0007.b400.0103, and so on. The AVG answers to ARP with different virtual MAC addresses in a round-robin manner.
 
-![AVG answers ARP requests](../images/network-services/27-gateway-load-balancing-protocol-glbp--08.svg)
+![AVG answers ARP requests](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--08.svg)
 
 *Figure 8. AVG answers ARP requests.*
 
@@ -193,7 +193,7 @@ In the end, each server has a different ARP entry for the default gateway addres
 
 After the control plane operation is completed, every host in the local network **receives an ARP response with a different AVF MAC address** for the default gateway. Recall that at the Ethernet layer, data packets (called frames) are sent directly to the destination MAC address based on the ARP table. Since every host has different IP-to-MAC binding for the default gateway, the traffic is balanced between the three active virtual forwarders (AVF), as shown in the diagram below.
 
-![GLBP Data plane](../images/network-services/27-gateway-load-balancing-protocol-glbp--09.svg)
+![GLBP Data plane](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/27-gateway-load-balancing-protocol-glbp--09.svg)
 
 *Figure 9. GLBP Data plane.*
 

@@ -18,7 +18,7 @@ Routers typically have a routing entry for every subnet within the organization.
 
 Let's go through the example shown in the diagram below.
 
-![What is a Default Route?](../images/ospf/10-default-route--01.svg)
+![What is a Default Route?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/10-default-route--01.svg)
 
 *Figure 1. What is a Default Route?*
 
@@ -30,7 +30,7 @@ In a typical small or medium-sized enterprise network, the default route often p
 
 Let's look at the example shown in the diagram below. On one side, end hosts connect to local routers participating in an OSPF Area 0. On the other side, we have router R1 that connects to an Internet Service Provider (ISP) that provides connectivity to the Internet. R1 has a default route pointing to the ISP's next-hop IP address. We must ensure that end hosts can access the Internet.
 
-![Why do we need to advertise a default route?](../images/ospf/10-default-route--02.svg)
+![Why do we need to advertise a default route?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/10-default-route--02.svg)
 
 *Figure 2. Why do we need to advertise a default route?*
 
@@ -44,7 +44,7 @@ To provide Internet access to the OSPF network, a router that connects to the In
 
 Let's quickly go through the lab's initial state. We have R1 connecting to the Internet Service Provider (ISP). R1 has a static route 0.0.0.0/0 that points to the ISP via interface Eth0/1, as shown in the diagram below.
 
-![Lab Initial State](../images/ospf/10-default-route--03.svg)
+![Lab Initial State](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/10-default-route--03.svg)
 
 *Figure 3. Lab Initial State*
 
@@ -120,7 +120,7 @@ First, remember that even if an OSPF router has a default route (0.0.0.0/0), **i
 
 For the OSPF router to advertise the default route into the network, a network administrator must explicitly configure the **default-information originate** command under the routing process, as shown in the diagram below.
 
-![OSPF Default Information Originate](../images/ospf/10-default-route--04.svg)
+![OSPF Default Information Originate](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/10-default-route--04.svg)
 
 *Figure 4. OSPF Default Information Originate*
 
@@ -187,7 +187,7 @@ Success rate is 100 percent (5/5), round-trip min/avg/max = 2/2/3 ms
 
 Now, let's quickly see what happens when R1's connection to the ISP goes down. The following diagram shows the two steps that R1 takes when the connectivity to the Internet Service Provider goes down.
 
-![R1's link to the ISP goes down.](../images/ospf/10-default-route--05.svg)
+![R1's link to the ISP goes down.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/10-default-route--05.svg)
 
 *Figure 5. R1's link to the ISP goes down.*
 
@@ -217,7 +217,7 @@ Let's discuss each one of them.
 
 Imagine that R1 is the only router that connects to the Internet Service Provider. R1 originates a default into the network, and 100+ remote routers use R1 as the next hop to the Internet, as shown in the following diagram.
 
-![Default-Information Originate Always - Scenario 1](../images/ospf/10-default-route--06.svg)
+![Default-Information Originate Always - Scenario 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/10-default-route--06.svg)
 
 *Figure 6. Default-Information Originate Always - Scenario 1*
 

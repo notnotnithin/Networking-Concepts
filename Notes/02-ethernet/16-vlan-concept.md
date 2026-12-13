@@ -12,7 +12,7 @@ This lesson discusses arguably the most important topic in the networking field 
 
 Before understanding the VLAN concept, you must first understand two core concepts about the Ethernet standard - what is **a broadcast domain** and what **BUM traffic** is. Let's start with the BUM data type. BUM stands for broadcast, unknown unicast, and multicast. When a LAN switch receives a frame that belongs to one of these types, **it sends the frame to all its ports except the port it received the frame on.** This behavior is shown in the diagram below.
 
-![Figure 1. LAN switch forwards BUM traffic.](../images/ethernet/16-vlan-concept--01.gif)
+![Figure 1. LAN switch forwards BUM traffic.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--01.gif)
 
 *Figure 1. LAN switch forwards BUM traffic (animated).*
 
@@ -43,7 +43,7 @@ We have said that to create two separate LANs (such as one for servers and one f
 
 By using VLANs, ****a single switch can act as multiple logical switches**** and create multiple broadcast domains. This is done on a port-by-port basis. Using the following diagram as an example, the ports where the users are connected are configured to be part of VLAN10 (or, in other words, to be connected to virtual switch 10), and the ports where the servers are connected are configured to be part of VLAN20 (or in other words to be connected to virtual switch 20). The switch will then never forward a frame sent by any user to any of the servers and vice-versa because they are part of different broadcast domains.
 
-![Figure 2. Two broadcast domains using a single switch.](../images/ethernet/16-vlan-concept--02.gif)
+![Figure 2. Two broadcast domains using a single switch.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--02.gif)
 
 *Figure 2. Two broadcast domains using a single switch (animated).*
 
@@ -53,7 +53,7 @@ VLANs are actually a very simple concept (but very powerful at the same time). *
 
 By default, **all switchports on a Cisco switch are assigned to VLAN 1**, as shown in the diagram below. This means the entire switch operates as a single broadcast domain. Any BUM frame (broadcast, unknown unicast, or multicast) sent by one device is received by all other devices connected to the switch. This is called a flat network, with no separation between users or devices.
 
-![Cisco Default VLAN 1](../images/ethernet/16-vlan-concept--03.svg)
+![Cisco Default VLAN 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--03.svg)
 
 *Figure 3. Cisco Default VLAN 1.*
 
@@ -61,7 +61,7 @@ When we want to separate some devices into separate broadcast domains, we config
 
 For example, we can configure all switchports that connect to servers with VLAN number 20. Then, any BUM traffic received on ports assigned to VLAN 20 goes out **ONLY to other ports assigned to VLAN 20**, as shown in the diagram below.
 
-![Figure 3. VLANs per port view.](../images/ethernet/16-vlan-concept--04.gif)
+![Figure 3. VLANs per port view.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--04.gif)
 
 *Figure 4. VLANs per port view (animated).*
 
@@ -92,7 +92,7 @@ To configure VLANs on a Cisco switch, additional configuration must be added. Th
 
 For this example we will use the following topology. We will create two VLANs - VLAN10 named CLIENTS and VLAN20 named SERVERS and will assign four access ports to each VLAN as shown in the diagram below.
 
-![Example of a switch with two VLANs](../images/ethernet/16-vlan-concept--05.svg)
+![Example of a switch with two VLANs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--05.svg)
 
 *Figure 5. Example of a switch with two VLANs.*
 
@@ -220,7 +220,7 @@ Ping statistics for 10.1.0.10:
 
 We can see that client 1 cannot ping server 1, because they are part of different VLANs now. The switch acts **as two logical switches** with the clients connected to logical switch VLAN10 and the servers connected to logical switch VLAN20, as shown in the diagram below.
 
-![Isolation between VLANs, logical view](../images/ethernet/16-vlan-concept--06.gif)
+![Isolation between VLANs, logical view](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--06.gif)
 
 *Figure 6. Isolation between VLANs, logical view.*
 

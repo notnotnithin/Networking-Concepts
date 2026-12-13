@@ -18,7 +18,7 @@ Modern networks **rely heavily on the public Internet**. Employees work from hom
 
 However, there is one problem - the Internet **is not safe by default**. Packets travel over the public network. They can be intercepted, modified, or spoofed, as shown in the diagram below. Attackers can watch unencrypted traffic and learn usernames, cookies, and database queries.
 
-![Why do we need a VPNs?](../images/network-security/06-vpns-essentials--01.gif)
+![Why do we need a VPNs?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/06-vpns-essentials--01.gif)
 
 *Figure 1. Why do we need a VPNs?*
 
@@ -30,7 +30,7 @@ Another reason organizations need a VPN is that **private IPs are not routable a
 
 Let's see the following example. Suppose a remote user connected to the Internet wants to access a corporate printer with the IP address 10.0.7.5. The user sends the packets with the source IP set to its own IP address and the destination IP set to 10.0.7.5 (the address of the printer). What do you think will happen? Of course, the remote user cannot reach any internal resource with a private IP address, because **RFC1918 addresses are not routable over the Internet**, as shown in the diagram below.
 
-![Rouitng private IPs (RC1918) across the Internet](../images/network-security/06-vpns-essentials--02.svg)
+![Rouitng private IPs (RC1918) across the Internet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/06-vpns-essentials--02.svg)
 
 *Figure 2. Rouitng private IPs (RC1918) across the Internet.*
 
@@ -50,7 +50,7 @@ There are two primary types of VPNs: Remote access VPN (also called SSL VPN) and
 
 When a remote user connects with a remote-access VPN, **their device becomes an extension of the corporate network**. The VPN tunnel acts like a secure virtual cable between the user and the office, as shown in the diagram below.
 
-![Figure 3. What is IPsec Remote Access VPN?](../images/network-security/06-vpns-essentials--03.svg)
+![Figure 3. What is IPsec Remote Access VPN?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/06-vpns-essentials--03.svg)
 
 *Figure 3. What is IPsec Remote Access VPN?*
 
@@ -62,7 +62,7 @@ A site-to-site VPN links two distant networks so **they act like one private net
 
 Each site has a VPN device, usually a router or firewall. These devices build an encrypted tunnel over the internet. Inside that tunnel, they exchange traffic between the two LANs. Users on one side can reach servers and hosts on the other side as if they were on the same internal network.
 
-![What is Site-to-site VPN?](../images/network-security/06-vpns-essentials--04.svg)
+![What is Site-to-site VPN?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/06-vpns-essentials--04.svg)
 
 *Figure 4. What is Site-to-site VPN?*
 
@@ -72,7 +72,7 @@ The key point is that the connection is always between networks, not individual 
 
 Now, let's see a high-level overview of how a remote access VPN works. Let's use the same example as above. Suppose a remote user wants to access a corporate printer with IP address 10.0.7.5 over the Internet. To do so, the user establishes a remote access VPN, such as Cisco AnyConnect, to connect to the corporate network. Behind the scenes, we can break down the process into five simplified steps, as shown in the diagram below.
 
-![How does Remote Access VPN work?](../images/network-security/06-vpns-essentials--05.svg)
+![How does Remote Access VPN work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/06-vpns-essentials--05.svg)
 
 *Figure 5. How does Remote Access VPN work?*
 
@@ -84,7 +84,7 @@ Now, let's see a high-level overview of how a remote access VPN works. Let's use
 
 Ultimately, from a logical perspective, it appears that the remote user is directly connected to the corporate network, as illustrated in the diagram below.
 
-![Remote Access VPN logical view](../images/network-security/06-vpns-essentials--06.svg)
+![Remote Access VPN logical view](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/06-vpns-essentials--06.svg)
 
 *Figure 6. Remote Access VPN logical view.*
 

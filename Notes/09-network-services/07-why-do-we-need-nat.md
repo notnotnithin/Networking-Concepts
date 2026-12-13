@@ -16,7 +16,7 @@ An IP address is used as an endpoint identifier in IP-based communications. It i
 
 In the same way, when a device wants to communicate using IP communication, it sends the data to the remote end's IP address. **The communication is established between IP addresses.** Every mobile phone has a telephone number. In the same way, every device needs an IP address to send and receive data over an IP network.
 
-![IPv4 address space](../images/network-services/07-why-do-we-need-nat--01.svg)
+![IPv4 address space](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/07-why-do-we-need-nat--01.svg)
 
 *Figure 1. IPv4 address space.*
 
@@ -24,7 +24,7 @@ In the same way, when a device wants to communicate using IP communication, it s
 
 The original idea when the Internet protocol was first introduced was that every organization would ask for and be given an IP address range, and IP addresses would be unique and not reused. People thought we had so many IPv4 addresses (4 billion) that everybody would have a unique IP that nobody else uses anywhere on the planet.
 
-![Allocating IPv4 addresses back in the old days](../images/network-services/07-why-do-we-need-nat--02.svg)
+![Allocating IPv4 addresses back in the old days](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/07-why-do-we-need-nat--02.svg)
 
 *Figure 2. Allocating IPv4 addresses back in the old days.*
 
@@ -47,7 +47,7 @@ It is evident that, at some point, there will not be enough IPv4 addresses for e
 
 And that's how **the private IPv4 address space was born**. A small portion of each class of usable IPv4 addresses was dedicated to addressing inside private networks (highlighted in yellow in the diagram below). These addresses were called private IP addresses and can be used anywhere by anyone without permission. They are not subject to IANA allocation.
 
-![RFC1918 private addresses](../images/network-services/07-why-do-we-need-nat--03.svg)
+![RFC1918 private addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/07-why-do-we-need-nat--03.svg)
 
 *Figure 3. RFC1918 private addresses.*
 
@@ -55,7 +55,7 @@ IPv4 private addresses **are not routable on the public Internet**. These addres
 
 Every home network in the diagram below uses the same private network 192.168.1.0/24. For example, every device inside Home-1 has a private IPv4 address. However, when a device communicates with a host on the Internet, its address is translated into a public address assigned to the Internet router (37.3.45.100). All devices in Home-1 share this public IPv4 address when talking to the Internet.
 
-![Reusing private IPv4 addresses](../images/network-services/07-why-do-we-need-nat--04.svg)
+![Reusing private IPv4 addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/07-why-do-we-need-nat--04.svg)
 
 *Figure 4. Reusing private IPv4 addresses.*
 
@@ -65,13 +65,13 @@ The idea is that anyone can use these addresses or re-use them for as many hosts
 
 Network Address Translation (NAT) is a network capability that allows a device (typically a router or a firewall) to modify the IP address information in the IP packet headers while in transit. For example, let's look at the diagram shown below. PC2 is configured with the private IPv4 address 192.168.1.5. This address is not routable on the Internet. However, PC2 can access the Internet because the router does Network Address Translation (NAT). When PC2's packets reach the router, the router changes the source IP address in the IP header from 192.168.1.5 to 37.3.45.7, as shown in the diagram. Hence, all devices on the Internet see PC2's traffic as coming from the public IP address 37.3.45.7.
 
-![What is NAT?](../images/network-services/07-why-do-we-need-nat--05.svg)
+![What is NAT?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/07-why-do-we-need-nat--05.svg)
 
 *Figure 5. What is NAT?*
 
 NAT is most commonly used to enable multiple devices on a private network to access the internet using a single public IP address, which helps conserve the limited number of IPv4 addresses available. For example, all devices inside Home-1, as shown in the diagram below, use private IPv4 addresses from subnet 192.168.1.0/24. The router translates all internal IP addresses to the public IPv4 address assigned to the interface that connects to the Internet. Devices on the Internet see all traffic from Home-1 as coming from the public IP address 37.3.45.100.
 
-![Basic NAT operation](../images/network-services/07-why-do-we-need-nat--06.svg)
+![Basic NAT operation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/07-why-do-we-need-nat--06.svg)
 
 *Figure 6. Basic NAT operation.*
 

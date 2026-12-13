@@ -12,7 +12,7 @@ All LAN switching examples up until now were with simple LAN topologies. In the 
 
 If you recall what we have learned in the [previous lesson](https://www.networkacademy.io/cisco-ccna-200-301-complete-certification-learning-path/1/ethernet-fundamentals-ccna-students/overview-switching-logic) when a switch receives a frame, it checks the destination MAC address against its MAC table and if there is no matching entry, it forwards the frame out all interfaces except the incoming interface. This process is often referred to as **flooding** and the frame whose destination MAC is unknown is called an **unknown unicast**.
 
-![Figure 1. An Ethernet switch flooding unknown unicast frames.](../images/ethernet/11-an-switching-redundant-links--01.gif)
+![Figure 1. An Ethernet switch flooding unknown unicast frames.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/11-an-switching-redundant-links--01.gif)
 
 *Figure 1. An Ethernet switch flooding unknown unicast frames.*
 
@@ -32,7 +32,7 @@ Ethernet networks rely on this **flood-and-learn** behavior to work. It is strai
 
 If we apply this flooding logic to a switching topology with redundant links, a strange effect takes place. Let's look at the example shown in Figure 2. PC1 sends out a broadcast frame. When switch 1 receives the broadcast, it sends it out on all ports, except the incoming one. Therefore, it sends a copy of the frame to switch 2 and switch 3. The same happens when SW2 and SW3 receive the copies. They see that this is a broadcast and send a copy of it out on all ports except the incoming one. In the end, the flooding of this broadcast results in **the frame looping around the three switches indefinitely** until one of them crashes because of high CPU, or one of the links gets completely congested and unusable. This effect is referred to as *Ethernet Loop, Layer 2 Loop,* or *Broadcast Storm.*
 
-![Network topology with redundant links without STP](../images/ethernet/11-an-switching-redundant-links--02.gif)
+![Network topology with redundant links without STP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/11-an-switching-redundant-links--02.gif)
 
 *Figure 2. Network topology with redundant links without STP.*
 
@@ -42,7 +42,7 @@ Redundant topology like Figure 2 is necessary for high availability, but switche
 
 Shown in Figure 3 is an example of the same network but with a mechanism that breaks the looped topology. Note that the link between switch 2 and switch 3 is not used for frame forwarding and therefore there is no way for the broadcast frames to loop around indefinitely.
 
-![Redundant links with Spanning-Tree (STP)](../images/ethernet/11-an-switching-redundant-links--03.gif)
+![Redundant links with Spanning-Tree (STP)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/11-an-switching-redundant-links--03.gif)
 
 *Figure 3. Redundant links with Spanning-Tree (STP).*
 

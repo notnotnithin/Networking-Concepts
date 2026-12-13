@@ -12,7 +12,7 @@ The last lesson introduced the most fundamental OSPF terms, such as LSA, LSDB, S
 
 To explain how the link-state protocol works, **we have broken down the OSPF operation into five steps**. Let's walk through each step and see how it works and what its function is in the bigger picture.
 
-![OSPF Operation Overview](../images/ospf/04-how-does-ospf-work--01.svg)
+![OSPF Operation Overview](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--01.svg)
 
 *Figure 1. OSPF Operation Overview*
 
@@ -29,7 +29,7 @@ Now, let's walk through each step in more detail and discuss the most important 
 
 By default, the OSPF process is disabled on every Cisco IOS-XE device. It is enabled manually using the router ospf command via the CLI.
 
-![OSPF Basic Configuration](../images/ospf/04-how-does-ospf-work--02.svg)
+![OSPF Basic Configuration](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--02.svg)
 
 *Figure 2. OSPF Basic Configuration*
 
@@ -119,7 +119,7 @@ The process of becoming OSPF neighbors can be broken down into two main phases, 
 
 Let's look at the example shown in the diagram below, where two routers, R1 (1.1.1.1) and R2 (2.2.2.2), are directly connected via a link. Both routers have just been configured and the link between them has just been brought up.
 
-![Becoming 2-Way Neighbors](../images/ospf/04-how-does-ospf-work--03.svg)
+![Becoming 2-Way Neighbors](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--03.svg)
 
 *Figure 3. Becoming 2-Way Neighbors*
 
@@ -133,7 +133,7 @@ Notice that there may be more routers sitting on the same link. In that case, ev
 
 Once two routers become 2-way neighbors, they can start exchanging their Link-State Database information.
 
-![Becoming Fully Adjacent](../images/ospf/04-how-does-ospf-work--04.svg)
+![Becoming Fully Adjacent](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--04.svg)
 
 *Figure 4. Becoming Fully Adjacent*
 
@@ -166,7 +166,7 @@ When a router wants to advertise a new link or change in the topology, it sends 
 
 The LSA flooding process ensures that all devices have a synchronized link-state database. The following diagram shows an example of the flooding process in a signal area network.
 
-![The LSA Flooding](../images/ospf/04-how-does-ospf-work--05.gif)
+![The LSA Flooding](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--05.gif)
 
 *Figure 5. The LSA Flooding (animated)*
 
@@ -188,7 +188,7 @@ The LSA flooding process ensures that every device has the same LSDB database. H
 
 Let's look at the diagram below, for example. Notice that **each router has the same topology view** of the network. However, every router must run the SPF algorithm to calculate the best route to every remote network **from his local point of view**. Because every router is at a different point in the topology. (every device is at a different place on the map)
 
-![SPF Algorithm](../images/ospf/04-how-does-ospf-work--06.svg)
+![SPF Algorithm](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--06.svg)
 
 *Figure 6. SPF Algorithm*
 
@@ -200,7 +200,7 @@ In that context, OSPF uses the Dijkstra Shortest Path First (SPF) algorithm to p
 
 As we have already said, single-area OSPF design suffers when the network grows beyond 50+ routers. The solution to this scaling limitation is to break the network into several smaller network areas. For example, if a large single-area network is analogous to a large city, a network with multiple smaller areas is analogous to multiple smaller interconnected cities.
 
-![OSPF Area Design](../images/ospf/04-how-does-ospf-work--07.svg)
+![OSPF Area Design](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/04-how-does-ospf-work--07.svg)
 
 *Figure 7. OSPF Area Design*
 

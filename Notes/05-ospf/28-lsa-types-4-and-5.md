@@ -18,7 +18,7 @@ Let's quickly review the three basic LSA types and their functions in the OSPF o
 
 LSAs Type 1 and 2 are the topological LSAs. The SPF algorithm uses them to build the area's topology and to calculate the best paths to every destination inside the area. The following diagram shows an example of an area and the Router LSAs that are present.
 
-![Router LSA](../images/ospf/28-lsa-types-4-and-5--01.svg)
+![Router LSA](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/28-lsa-types-4-and-5--01.svg)
 
 *Figure 1. Router_LSA.*
 
@@ -34,7 +34,7 @@ Let's look at the example shown in Figure 1. There are four routers in the area.
 
 For every multiaccess segment with **a Designated Router and at least one more neighbor**, the DR generates a Type 2 LSA that describes the network.
 
-![Network LSA](../images/ospf/28-lsa-types-4-and-5--02.svg)
+![Network LSA](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/28-lsa-types-4-and-5--02.svg)
 
 *Figure 2. Network_LSA.*
 
@@ -46,7 +46,7 @@ It is important to understand that ****a single-area OSPF network only needs LSA
 
 The OSPF area is a property of each interface. When a router configures multiple interfaces with different area IDs, it becomes an Area Border Router (ABR). ABRs connect areas together by generating Type 3 LSAs for each network that exists in one area into the other, as shown below.
 
-![Summary LSA](../images/ospf/28-lsa-types-4-and-5--03.svg)
+![Summary LSA](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/28-lsa-types-4-and-5--03.svg)
 
 *Figure 3. Summary_LSA.*
 
@@ -72,7 +72,7 @@ When a router is connected to the OSPF domain and another routing protocol, it i
 
 For example, if the ASBR redistributes 20 EIGRP routes into the OSPF network, it generates 20 Type 5 LSAs and floods them into the OSPF area it connects to, as shown in the diagram below.
 
-![Redistributing external routing protocol into OSPF](../images/ospf/28-lsa-types-4-and-5--04.svg)
+![Redistributing external routing protocol into OSPF](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/28-lsa-types-4-and-5--04.svg)
 
 *Figure 4. Redistributing external routing protocol into OSPF.*
 
@@ -102,7 +102,7 @@ ASBR# sh ip ospf database external
 
 Now, let's see how routers inside the OSPF domain can reach external routes. When an internal router inside the area where the ASBR connects receives an LSA Type 5, it goes through the following steps, illustrated in the diagram below.
 
-![Connectivity to external routes](../images/ospf/28-lsa-types-4-and-5--05.svg)
+![Connectivity to external routes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/28-lsa-types-4-and-5--05.svg)
 
 *Figure 5. Connectivity to external routes.*
 
@@ -111,7 +111,7 @@ Now, let's see how routers inside the OSPF domain can reach external routes. Whe
 
 This is how the redistribution of external routes works at a high level in OSPF. However, this is not the entire story. Let's see how internal routers in other areas (which the ASBR does not directly connect to) reach the external networks. Consider the following example from the point of view of a router inside area 0. When it receives the LSA Type 5 from the ABR, it goes through the following steps, illustrated in the diagram below.
 
-![Connectivity to external routes from other areas](../images/ospf/28-lsa-types-4-and-5--06.svg)
+![Connectivity to external routes from other areas](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/28-lsa-types-4-and-5--06.svg)
 
 *Figure 6. Connectivity to external routes from other areas.*
 

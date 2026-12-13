@@ -14,7 +14,7 @@ At the end of the lesson, you can download the EVE-NG file from the Download sec
 
 Company A recently merged with Company B and must interconnect their networks. An engineer has already connected the two networks from physical and routing point of view, as shown in the diagram below.
 
-![Ticket Initial Topology](../images/network-services/13-lab-2-overlapping-ip-ranges--01.svg)
+![Ticket Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/13-lab-2-overlapping-ip-ranges--01.svg)
 
 *Figure 1. Ticket Initial Topology.*
 
@@ -40,7 +40,7 @@ In this lab example, Company A and Company B use the overlapping subnet 10.1.1.0
 
 The first step in any NAT configuration is identifying NAT Inside and Outside. Since we will reconfigure router R1, the Inside and Outside directions are from R1's perspective.
 
-![Identifying Inside and Outside](../images/network-services/13-lab-2-overlapping-ip-ranges--02.svg)
+![Identifying Inside and Outside](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/13-lab-2-overlapping-ip-ranges--02.svg)
 
 *Figure 2. Identifying Inside and Outside.*
 
@@ -66,7 +66,7 @@ Notice that the real configured IP addresses on the hosts on the Inside are refe
 
 The next step in the process is configuring static one-to-one mapping for the hosts on the Inside. Until now, we have only seen how to configure one-to-one mapping between two IP addresses. However, for this use case, it is not practical to configure mappings for each pair of Inside Local-Inside Global IP addresses. It is much more convenient to configure static mapping at a network scale.
 
-![NATing Inside Local to Inside Global](../images/network-services/13-lab-2-overlapping-ip-ranges--03.svg)
+![NATing Inside Local to Inside Global](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/13-lab-2-overlapping-ip-ranges--03.svg)
 
 *Figure 3.NATing Inside Local to Inside Global.*
 

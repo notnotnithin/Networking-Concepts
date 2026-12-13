@@ -16,7 +16,7 @@ In the early 1990s, VLANs were introduced as a way to segment layer 2 networks. 
 
 Since ISL could carry VLAN information, Cisco designed PVST to take advantage of it by running **a separate instance of the Spanning Tree Protocol (STP) for each VLAN**. This gave more control and flexibility in how traffic flowed through the layer 2 network. However, **it only worked on Cisco equipment** because both ISL and PVST were Cisco proprietary.
 
-![PVST vs. PVST+](../images/spanning-tree/15-configuring-pvst--01.svg)
+![PVST vs. PVST+](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/15-configuring-pvst--01.svg)
 
 *Figure 1. PVST vs. PVST+.*
 
@@ -39,7 +39,7 @@ All modern switches support only PVST+ and 802.1Q trunking. **ISL and PVST are p
 
 Now let's see the PVST protocol in action. We are going to use the topology shown in the diagram below.
 
-![Per VLAN topologies](../images/spanning-tree/15-configuring-pvst--02.svg)
+![Per VLAN topologies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/15-configuring-pvst--02.svg)
 
 *Figure 2. Per VLAN topologies.*
 
@@ -103,7 +103,7 @@ VLAN0030
 
 Notice that the priority of all switches is the default one 32768. Technically the priority is a combination of the priority value and the vlan number, as shown in yellow in the diagram below.
 
-![Bridge ID components](../images/spanning-tree/15-configuring-pvst--03.svg)
+![Bridge ID components](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/15-configuring-pvst--03.svg)
 
 *Figure 3. Bridge ID components.*
 
@@ -136,7 +136,7 @@ Since none of the switches is explicitly configured to be the root bridge for an
 
 Let's now configure the VLAN topologies as shown in the diagram below.
 
-![Figure 4. Per-VLAN topologies](../images/spanning-tree/15-configuring-pvst--04.svg)
+![Figure 4. Per-VLAN topologies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/15-configuring-pvst--04.svg)
 
 *Figure 4. Per-VLAN topologies.*
 
@@ -216,7 +216,7 @@ Et0/2               Desg FWD 100       128.3    P2p
 
 Now, SW1 is the root bridge for VLANs 1 and 10. The spanning-tree topology for these VLANs looks like follows:
 
-![VLANs 1 and 10 PVST topology](../images/spanning-tree/15-configuring-pvst--05.svg)
+![VLANs 1 and 10 PVST topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/15-configuring-pvst--05.svg)
 
 *Figure 5. VLANs 1 and 10 PVST topology.*
 

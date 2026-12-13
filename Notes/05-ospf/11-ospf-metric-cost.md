@@ -16,7 +16,7 @@ Every dynamic routing protocol, such as OSPF, has a way to compare different pat
 
 Every router calculates the Cost of every OSPF-enabled link using a formula we will see later. The cost is a property of every link, as shown in the diagram below.
 
-![What is OSPF Cost?](../images/ospf/11-ospf-metric-cost--01.svg)
+![What is OSPF Cost?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--01.svg)
 
 *Figure 1. What is OSPF Cost?*
 
@@ -77,7 +77,7 @@ Notice that the cost is an OSPF property of every interface participating in the
 
 The OSPF cost is calculated based on the bandwidth of the interface using the formula:
 
-![OSPF Cost Formula](../images/ospf/11-ospf-metric-cost--02.svg)
+![OSPF Cost Formula](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--02.svg)
 
 *Figure 2. OSPF Cost Formula*
 
@@ -106,7 +106,7 @@ OSPF calculates the sum of the costs for all outgoing interfaces in a path to a 
 
 Let's take the following diagram as an example. There are three possible paths from R1 to subnet 172.16.8.0/24.
 
-![Initial Topology](../images/ospf/11-ospf-metric-cost--03.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--03.svg)
 
 *Figure 3. Initial Topology*
 
@@ -136,7 +136,7 @@ Using this technique, the link state protocol chooses the best routes to every d
 
 Look at the diagram below. Which path to destination 172.16.8.0/24 will R1 choose as best? Which one do you think is actually the best path?
 
-![Issue with high-speed interfaces](../images/ospf/11-ospf-metric-cost--04.svg)
+![Issue with high-speed interfaces](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--04.svg)
 
 *Figure 4. The issue with high-speed interfaces.*
 
@@ -160,7 +160,7 @@ The problem is that because of the default reference bandwidth of 100Mbps, the c
 
 Since the metric formula has three components, there are three ways to manipulate the OSPF cost of links, as shown in the diagram below.
 
-![Three ways to manipulate the OSPF Cost](../images/ospf/11-ospf-metric-cost--05.svg)
+![Three ways to manipulate the OSPF Cost](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--05.svg)
 
 *Figure 5. Three ways to manipulate the OSPF Cost*
 
@@ -189,7 +189,7 @@ R1#
 
 The configuration change is made per device and takes effect immediately. Once we configure the Reference Bandwidth to 40,000 Mbps (40Gbps), the formula changes, as shown in the diagram below.
 
-![Reference Bandwidth set to 40 Gbps](../images/ospf/11-ospf-metric-cost--06.svg)
+![Reference Bandwidth set to 40 Gbps](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--06.svg)
 
 *Figure 6. Reference Bandwidth set to 40 Gbps.*
 
@@ -218,7 +218,7 @@ router ospf 1
 
 The following diagram reflects the new link metric when the Reference Bandwidth value is set to 40,000 Mbps on every router in the topology.
 
-![Best path selection with ref.bandwidth set to 40Gbps](../images/ospf/11-ospf-metric-cost--07.svg)
+![Best path selection with ref.bandwidth set to 40Gbps](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/11-ospf-metric-cost--07.svg)
 
 *Figure 7. Best path selection with reference bandwidth set to 40Gbps*
 

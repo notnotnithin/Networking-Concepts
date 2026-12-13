@@ -16,7 +16,7 @@ OSPF works by forming neighbor adjacencies and exchanging the link-state databas
 
 We will use the diagram shown below to explain why we need the concept of a Designated Router and a Backup Designated Router. Seven routers are attached to the same Ethernet segment—Vlan 10 with prefix 10.1.1.0/24.
 
-![Initial Toology - Seven OSPF routers on a shared segment](../images/ospf/06-dr-and-bdr--01.svg)
+![Initial Toology - Seven OSPF routers on a shared segment](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--01.svg)
 
 *Figure 1. Initial Toology - Seven OSPF routers on a shared segment.*
 
@@ -26,13 +26,13 @@ All routers run OSPF in a single area. The topology is fully converged, and ther
 
 Let's see what happens when we connect a new OSPF router to the same Vlan, as shown in the following diagram.
 
-![A new router connects to the segment](../images/ospf/06-dr-and-bdr--02.svg)
+![A new router connects to the segment](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--02.svg)
 
 *Figure 2. A new router connects to the segment.*
 
 R1 starts sending OSPF Hello messages onto the LAN. Every router receives the Hello packet and inserts R1's Router ID in their Hello messages. This results in **R1 becoming an OSPF neighbor with all seven routers, as** shown in the topology below. Is this a bad thing? Let's continue ahead and see.
 
-![Inefficiency of the LSDB exchange process](../images/ospf/06-dr-and-bdr--03.svg)
+![Inefficiency of the LSDB exchange process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--03.svg)
 
 *Figure 3. Inefficiency of the LSDB exchange process.*
 
@@ -51,7 +51,7 @@ Logically, it is enough for R1****to only receive the LSDB from one of the neigh
 
 Additionally, every router becomes fully adjacent (neighbor in the state: Full) to every other device in the topology. This means **there are n(n-1)/2****adjacencies on the segment**, as shown in the diagram below. This is also inefficient.
 
-![Full mesh of neighbor adjacencies](../images/ospf/06-dr-and-bdr--04.svg)
+![Full mesh of neighbor adjacencies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--04.svg)
 
 *Figure 4. A full mesh of neighbor adjacencies.*
 
@@ -61,13 +61,13 @@ Upon a topology change in the area, such as an interface flap, **every pair of r
 
 To overcome the inefficiencies we have just seen, OSPF introduced the concept of a Designated Router. When multiple routers sit on the same VLAN, they automatically elect one router to act as the Designated Router.
 
-![R2 elected the DR](../images/ospf/06-dr-and-bdr--05.svg)
+![R2 elected the DR](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--05.svg)
 
 *Figure 5. R2 elected the Designated Router*
 
 When a Designated Router is elected for the segment, **routers only exchange database information with the DR,** as shown in the diagram below. This significantly optimizes the LSDB exchange process.
 
-![R2 has been elected the Designated Router (DR)](../images/ospf/06-dr-and-bdr--06.svg)
+![R2 has been elected the Designated Router (DR)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--06.svg)
 
 *Figure 6. R2 has been elected the Designated Router.*
 
@@ -102,7 +102,7 @@ Let's walk through a couple of scenarios to demonstrate how the election process
 
 We have a simple topology of four devices connected to the same VLAN via a layer two switch that has just been powered on. This clarification is very important because it means no DR has been elected yet, and the process starts from scratch.
 
-![DR election on a new link](../images/ospf/06-dr-and-bdr--07.svg)
+![DR election on a new link](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--07.svg)
 
 *Figure 7. Designated Router election on a new link.*
 
@@ -112,7 +112,7 @@ During the WAIT interval of 40 seconds (equal to the DEAD timer or four Hello in
 
 The following diagram shows the OSPF neighboring states that routers go through before becoming fully adjacent and exchanging their LSDB. On multiaccess segments such as an Ethernet VLAN, routers become fully adjacent only with the DR and the BDR when such are elected.
 
-![Neighboring States](../images/ospf/06-dr-and-bdr--08.svg)
+![Neighboring States](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--08.svg)
 
 *Figure 8. Neighboring States*
 
@@ -128,7 +128,7 @@ Neighbor ID     Pri   State           Dead Time   Address         Interface
 
 Once the WAIT timer has passed, all four routers arrive at the conclusion that R4 is elected the Designated Router and R3 the Backup Designated Router. Since all four routers have the default priority of 1, R4 is elected the DR because it has the highest Router ID (4.4.4.4). R3 is the BDR because it has the second-highest RID. The routers include the DR and BDR IP addresses in their Hello packets, as shown in the diagram below.
 
-![DR Election completed on a new link](../images/ospf/06-dr-and-bdr--09.svg)
+![DR Election completed on a new link](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--09.svg)
 
 *Figure 9. The election process is now completed.*
 
@@ -196,7 +196,7 @@ Now, let's look at another scenario where a DR already exists in the segment.
 
 We have an existing topology of three OSPF devices that have been connected to the same VLAN for a long time. DR and BDR have already been elected for the VLAN.
 
-![DR/BDR have already been elected](../images/ospf/06-dr-and-bdr--10.svg)
+![DR/BDR have already been elected](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/06-dr-and-bdr--10.svg)
 
 *Figure 10. Designated routers have already been elected.*
 

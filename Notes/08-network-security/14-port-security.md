@@ -14,7 +14,7 @@ Access switches live at the edge, where humans and devices connect. That edge is
 
 Imagine an open office space with desks everywhere. What stops someone with access to the office **from unplugging a device at an empty desk** and plugging their rogue device into the wall jack, as shown in the diagram?
 
-![An attacket connects to the corporate network](../images/network-security/14-port-security--01.svg)
+![An attacket connects to the corporate network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/14-port-security--01.svg)
 
 *Figure 1. An attacket connects to the corporate network.*
 
@@ -26,7 +26,7 @@ Several layer 2 security features are designed to close this security loophole. 
 
 On Cisco Catalyst switches, port security is a per-interface feature that**enforces a limit and a list of allowed MAC addresses**. If a device connects and its MAC is allowed, all good. If too many MACs appear or an unexpected MAC is detected, the port goes into an err-disabled state, as shown in the diagram below.
 
-![What is port-security?](../images/network-security/14-port-security--02.svg)
+![What is port-security?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/14-port-security--02.svg)
 
 *Figure 2. What is port-security?*
 
@@ -97,7 +97,7 @@ interface Ethernet0/1
 
 With the command above, the port will allow **up to two learned MACs**. If someone plugs an unauthorized switch and connects three or more devices, as shown in the diagram below, that’s a violation, and the violation action is triggered (which we will discuss later).
 
-![Maximum MAC addresses](../images/network-security/14-port-security--03.svg)
+![Maximum MAC addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/14-port-security--03.svg)
 
 *Figure 3. Maximum MAC addresses.*
 
@@ -139,7 +139,7 @@ Instead of a network admin typing the MAC address by hand, **the switch sees the
 
 A typical example when mac-address sticky is used is when the network team wants to secure large deployments of static devices like printers, cameras, sensors, or other IoT devices, where typing MACs manually would be unscalable and painful. For example, there is a project to install multiple printers in the campus network. The day when the printers are connected to the network, the network team configures the switchports with port-security and mac-address sticky, as shown in the diagram below.
 
-![MAC address sticky example](../images/network-security/14-port-security--04.svg)
+![MAC address sticky example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/14-port-security--04.svg)
 
 *Figure 4. MAC address sticky example.*
 
@@ -149,7 +149,7 @@ At that point, the MAC address of each printer is stored in the running configur
 
 Now let's see a CLI example of the feature. First, we configure the switchport as shown in the top part of the diagram below. This is done before connecting the permanent device to the switchport.
 
-![mac-address sticky CLI example](../images/network-security/14-port-security--05.svg)
+![mac-address sticky CLI example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/14-port-security--05.svg)
 
 *Figure 5. mac-address sticky CLI example.*
 

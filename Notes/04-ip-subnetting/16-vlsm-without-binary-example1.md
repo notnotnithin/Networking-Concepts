@@ -16,7 +16,7 @@ Why do organizations need to use subnetting?
 
 First thing to understand is that **IP address space is a valuable resource**. IPv4, in particular, is a scarce resource, as shown in the diagram below. Public IPv4 addresses are finite numbers and are expensive, even impossible to buy in some parts of the world. As with any valuable resource, organizations want to manage it as efficiently as possible.
 
-![IPv4 address space as valuable resource](../images/ip-subnetting/16-vlsm-without-binary-example1--01.svg)
+![IPv4 address space as valuable resource](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--01.svg)
 
 *Figure 1. IPv4 address space as valuable resource.*
 
@@ -29,7 +29,7 @@ There are two different approaches to dividing a block of IP addresses into smal
 - ****FLSM**** means Fixed Length Subnet Mask. In this method, you divide a large IP block into subnets that have the same size and the same subnet mask. It is simple to plan, but it often wastes many IP addresses because small networks still get a large block.
 - ****VLSM****means Variable Length Subnet Mask. In this method, you divide a large IP block into subnets of different sizes and subnet masks. You choose a mask based on how many hosts each subnet needs. This saves IP space and makes the design more flexible.
 
-![FLSM vs. VLSM](../images/ip-subnetting/16-vlsm-without-binary-example1--02.svg)
+![FLSM vs. VLSM](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--02.svg)
 
 *Figure 2. FLSM vs. VLSM.*
 
@@ -43,7 +43,7 @@ Now, let's see a couple of examples of how an organization can use VLSM to divid
 
 Suppose a company owns the IPv4 block 37.1.1.0/24. This means it owns 256 IPv4 addresses, as shown in the diagram. All addresses on either side of the company's block are owned by other organizations.
 
-![Example Requirements](../images/ip-subnetting/16-vlsm-without-binary-example1--03.svg)
+![Example Requirements](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--03.svg)
 
 *Figure 3. Example Requirements.*
 
@@ -80,13 +80,13 @@ We found that 64 is the lowest pattern value that satisfies Office 1's requireme
 - The closest low pattern value number is 0 (in red).
 - Having the pattern value, we can reverse engineer the subnet mask's fourth octet's decimal value using the formula 256-x=64.
 
-![Finding the right subnet for Office 1](../images/ip-subnetting/16-vlsm-without-binary-example1--04.svg)
+![Finding the right subnet for Office 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--04.svg)
 
 *Figure 4. Finding the right subnet for Office 1.*
 
 Therefore, we found out that the subnet 37.1.1.0/255.255.255.192 has 62 usable IPv4 addresses and satisfies Office 1's requirements, as shown in the diagram below.
 
-![Addressing Office 1](../images/ip-subnetting/16-vlsm-without-binary-example1--05.svg)
+![Addressing Office 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--05.svg)
 
 *Figure 5. Addressing Office 1.*
 
@@ -96,7 +96,7 @@ After that, we move to the next largest office and repeat the same steps.
 
 At this point, it is important to keep in mind that part of the company's IPv4 address block is already taken, as shown in the diagram below. We already allocated the first 64 addresses to Office 1. Therefore, we cannot use that block for other locations.
 
-![Figure x. Figure x. Addresses left in the original subnet.](../images/ip-subnetting/16-vlsm-without-binary-example1--06.svg)
+![Figure x. Figure x. Addresses left in the original subnet.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--06.svg)
 
 *Figure 6. Addresses left in the original subnet.*
 
@@ -120,7 +120,7 @@ Office 2 has **25 users**. Hence, it requires 25 usable IPv4 addresses. We look 
 
 So we pick the subnet size based on 25, which gives us 30 usable addresses. Once we know the size, we can set the subnet mask and calculate the subnet ID, as shown in the diagram below.
 
-![Finding the Subnet ID for Office 2.](../images/ip-subnetting/16-vlsm-without-binary-example1--07.svg)
+![Finding the Subnet ID for Office 2.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--07.svg)
 
 *Figure 7. Finding the Subnet ID for Office 2.*
 
@@ -128,7 +128,7 @@ We divide a line from 64 to 256 into multiples of the pattern value 32. Notice t
 
 Then we reverse engineer the subnet mask's fourth octet value using the formula 256-x=32, which gives us x=224. Hence, the network 37.1.1.0/255.255.255.224 gives us 32 addresses, which we allocated to Office 2, as shown in the diagram below.
 
-![Addressing Office 2](../images/ip-subnetting/16-vlsm-without-binary-example1--08.svg)
+![Addressing Office 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--08.svg)
 
 *Figure 8. Addressing Office 2.*
 
@@ -152,7 +152,7 @@ Office 3 requires 15 usable IP addresses. Let's again test which power of 2 minu
 
 So we again pick the subnet size based on 25, which gives us 30 usable addresses. Once we know the size, we can set the subnet mask and calculate the subnet ID, as shown in the diagram below.
 
-![Finding the Subnet ID for Office 3](../images/ip-subnetting/16-vlsm-without-binary-example1--09.svg)
+![Finding the Subnet ID for Office 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--09.svg)
 
 *Figure 9. Finding the Subnet ID for Office 3.*
 
@@ -160,7 +160,7 @@ Notice that we start from 96 because the first 96 addresses (in green) have alre
 
 In the end, we allocated subnet 37.1.1.96/255.255.255.224 to Office 3 as shown in the diagram below.
 
-![Finding the Subnet ID for Office 3.](../images/ip-subnetting/16-vlsm-without-binary-example1--10.svg)
+![Finding the Subnet ID for Office 3.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--10.svg)
 
 *Figure 10. Finding the Subnet ID for Office 3.*
 
@@ -172,13 +172,13 @@ Office 4 requires 10 host IPv4 addresses. First, let's quickly think which power
 
 Next, we can divide a line from 128 (in red) to 256 into multiples of the pattern value and take the lowest one as the subnet ID, as shown in the diagram below.
 
-![Finding the Subnet ID for Office 4.](../images/ip-subnetting/16-vlsm-without-binary-example1--11.svg)
+![Finding the Subnet ID for Office 4.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--11.svg)
 
 *Figure 11. Finding the Subnet ID for Office 4.*
 
 Again, notice that we don't start from 0 because the addresses from 0 through 128 (in green) have already been allocated. This gives us the network 37.1.1.128/255.255.255.240 as a subnet for Office 4, as shown in the diagram below.
 
-![Finding the Subnet ID for Office 4.](../images/ip-subnetting/16-vlsm-without-binary-example1--12.svg)
+![Finding the Subnet ID for Office 4.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/16-vlsm-without-binary-example1--12.svg)
 
 *Figure 12. Finding the Subnet ID for Office 4.*
 

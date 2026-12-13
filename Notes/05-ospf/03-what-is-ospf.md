@@ -19,7 +19,7 @@ Suppose we have a large enterprise network like the one shown in the diagram bel
 - They can manually configure each router in the network with the best path to each destination and then reconfigure it again on link failure.
 - Or they can use a dynamic routing protocol such as OSPF that **automatically calculates the best paths and reacts to link failures** and topology changes.
 
-![An OSPF Network](../images/ospf/03-what-is-ospf--01.svg)
+![An OSPF Network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--01.svg)
 
 *Figure 1. An IP Network*
 
@@ -33,7 +33,7 @@ However, using OSPF messages, each router advertises practically every detail ab
 
 From a single router perspective, OSPF is a process that runs on the device alongside all other processes. It uses a set of tables, databases, and messages to exchange information with other routers. The ultimate goal of the routing process is to update the device's routing table with the best paths, as shown in Figure 2.
 
-![The OSPF Process](../images/ospf/03-what-is-ospf--02.svg)
+![The OSPF Process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--02.svg)
 
 *Figure 2. The OSPF Process*
 
@@ -66,7 +66,7 @@ Each router uses the following steps when trying to assign the RID:
 2. **Step 2.** If no ID is explicitly provided, the router tries to use the highest loopback IP address, which is not in the admin shutdown state.
 3. **Step 3.** If the router still cannot assign RID at step 2, it tries to use the highest non-loopback IP address.
 
-![OSPF Router ID](../images/ospf/03-what-is-ospf--03.svg)
+![OSPF Router ID](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--03.svg)
 
 *Figure 3. The Router ID*
 
@@ -78,7 +78,7 @@ Once the OSPF process on a router has successfully chosen a Router ID, it starts
 
 When two routers sit on the same VLAN, Serial, or WAN link, they hear each other's Hello messages and become neighbors, as shown below.
 
-![Becoming OSPF neighbors](../images/ospf/03-what-is-ospf--04.svg)
+![Becoming OSPF neighbors](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--04.svg)
 
 *Figure 4. Becoming OSPF neighbors*
 
@@ -102,7 +102,7 @@ Once two devices become neighbors, the next step is to exchange their link-state
 - A link is simply a router interface. Look at the diagram below, for example. Interface A is a link. Interface B is another link. Interface C is another, and so on.
 - The link state describes the interface's properties, such as its IP address and mask, interface type, relationship with neighboring routers, and so on.
 
-![Exchanging Database Information](../images/ospf/03-what-is-ospf--05.svg)
+![Exchanging Database Information](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--05.svg)
 
 *Figure 5. Exchanging Database Information*
 
@@ -112,7 +112,7 @@ For example, router 1.1.1.1 has three links: A, B, and C. Using a Link-State Adv
 
 If we look at the database exchange process on a larger scale, we can see how the link-state advertisement process works. Suppose we have just added a new link on router 1.1.1.1, as shown in the diagram below. To ensure that every router knows that a new link with IP 10.1.1.1 that connects to 10.1.1.0/24 exists, router 1.1.1.1 sends a new LSA update to all neighbors. Each router then resends the LSA to all other neighbors until every router receives a copy of the LSA. This process is called the LSA flooding.
 
-![LSA flooding](../images/ospf/03-what-is-ospf--06.svg)
+![LSA flooding](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--06.svg)
 
 *Figure 6. LSA flooding*
 
@@ -122,7 +122,7 @@ Of course, there is a loop prevention mechanism that ensures an LSA update does 
 
 Every router stores the LSAs it receives into a database called the Link-State Database (LSDB). Since the LSA flooding ensures that every router receives a copy of every LSA, **each router in the OSPF network maintains an identical LSDB** and has a consistent view of the network.
 
-![Each router has the same Link-State Database](../images/ospf/03-what-is-ospf--07.svg)
+![Each router has the same Link-State Database](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--07.svg)
 
 *Figure 7. Each router has the same Link-State Database (LSDB)*
 
@@ -134,7 +134,7 @@ Another important aspect of OSPF is that **LSAs do not contain routing informati
 
 The OSPF's mathematical algorithm, SPF, **uses the information in the link-state database as an input to calculate the shortest paths** that the router must add to its routing table, as shown in the diagram below.
 
-![The SPF Algorithm](../images/ospf/03-what-is-ospf--08.svg)
+![The SPF Algorithm](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--08.svg)
 
 *Figure 8. The SPF Algorithm*
 
@@ -150,7 +150,7 @@ The SPF (Shortest Path First) algorithm uses the link cost to calculate the netw
 
 OSPF commonly uses **the link's outgoing bandwidth to determine its cost**. Higher bandwidth links typically have lower costs, making them more attractive for routing decisions. The default formula used by many OSPF implementations for calculating cost is:
 
-![Link Cost formula](../images/ospf/03-what-is-ospf--09.svg)
+![Link Cost formula](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--09.svg)
 
 *Link Cost formula*
 
@@ -187,7 +187,7 @@ Ethernet0/0 is up, line protocol is up
 
 Let's look at the following diagram as an example of how the cost works.
 
-![The cost value](../images/ospf/03-what-is-ospf--10.svg)
+![The cost value](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--10.svg)
 
 *Figure 9. The cost value*
 
@@ -240,7 +240,7 @@ To account for these scaling limitations, the protocol incorporates the concept 
 
 To scale, OSPF implements the area concept. An area **is a segment of the network where routers exchange routing information**. It helps in scaling large networks by dividing them into smaller sections, reducing the amount of routing information each device must process and store.
 
-![OSPF Areas](../images/ospf/03-what-is-ospf--11.svg)
+![OSPF Areas](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/03-what-is-ospf--11.svg)
 
 *Figure 10. OSPF Areas*
 

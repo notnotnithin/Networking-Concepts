@@ -14,7 +14,7 @@ When OSPF is configured on a router, it activates the routing on specific interf
 
 When a router receives a Hello packet, it examines the information in the received Hello message with the locally configured OSPF settings. Specific settings must match to become fully adjacent to the remote device. Figure 1 below shows which requirements must be met before routers become neighbors and exchange their link-state databases.
 
-![OSPF Neighbor Requirements](../images/ospf/16-troubleshooting-ospf-adjacencies--01.svg)
+![OSPF Neighbor Requirements](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/16-troubleshooting-ospf-adjacencies--01.svg)
 
 *Figure 1. OSPF Neighbor Requirements.*
 
@@ -41,7 +41,7 @@ Let's start with the link requirements. They are not directly related to the rou
 
 Obviously, this requirement needs little discussion. An interface must be in UP/UP so the OSPF process can send and receive any messages. If a physical issue prevents the interface from going up or a protocol issue prevents it from going UP/UP, routing adjacency won't be able to form.
 
-![Interface is shutdown](../images/ospf/16-troubleshooting-ospf-adjacencies--02.svg)
+![Interface is shutdown](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/16-troubleshooting-ospf-adjacencies--02.svg)
 
 *Figure 2. The interface is shut down.*
 
@@ -74,7 +74,7 @@ The interface could also be unshut but simply down because the cable is unplugge
 
 This is another requirement that needs little discussion. Logically, if an interface has an applied Access Control List (ACL) that filters out OSPF messages, routing adjacency cannot form over this interface.
 
-![ACL blocks incoming OSPF messages](../images/ospf/16-troubleshooting-ospf-adjacencies--03.svg)
+![ACL blocks incoming OSPF messages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/16-troubleshooting-ospf-adjacencies--03.svg)
 
 *Figure 3. ACL blocks incoming OSPF messages.*
 
@@ -106,7 +106,7 @@ An interface's maximum transmission unit (MTU) defines the largest IP packet the
 
 Generally, all devices attached to the same data link must have the same IP MTU. However, routers do not have a mechanism to verify mismatched MTU automatically.
 
-![MTU is mismatched](../images/ospf/16-troubleshooting-ospf-adjacencies--04.svg)
+![MTU is mismatched](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/16-troubleshooting-ospf-adjacencies--04.svg)
 
 *Figure 4. MTU is mismatched*
 
@@ -143,7 +143,7 @@ If you are not following our lessons in order, you may not be familiar with the 
 
 Typically, in LAN environments, the network type is always set to the default Broadcast type. However, in WAN or exam environments, you can encounter a situation where one side is configured with one network type while the other is set to a different type. Logically, in such situations, the neighbor adjacency doesn't form.
 
-![Network Type is mismatched](../images/ospf/16-troubleshooting-ospf-adjacencies--05.svg)
+![Network Type is mismatched](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/16-troubleshooting-ospf-adjacencies--05.svg)
 
 *Figure 5. Network Type is mismatched*
 
@@ -168,7 +168,7 @@ We can troubleshoot almost any OSPF configuration mismatch using the **show ip o
 
 For example, you log into two routers that are connected and must become neighbors. You execute the command on both and compare the highlighted values, as shown in the diagram below. This can immediately show you the problem 99% of the time.
 
-![Output of show ip ospf interface](../images/ospf/16-troubleshooting-ospf-adjacencies--06.svg)
+![Output of show ip ospf interface](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/16-troubleshooting-ospf-adjacencies--06.svg)
 
 *Figure 6. Output of show ip ospf interface.*
 

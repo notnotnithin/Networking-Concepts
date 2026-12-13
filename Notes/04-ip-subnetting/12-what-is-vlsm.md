@@ -8,7 +8,7 @@
 
 To understand what **Variable Length Subnet Masking (VLSM)** is, let's go through a business example. Suppose a company has bought the IP address range 37.1.1.0/24 (256 addresses). The company has 5 offices, as shown in figure 1 below:
 
-![Subnetting Business Requirements](../images/ip-subnetting/12-what-is-vlsm--01.svg)
+![Subnetting Business Requirements](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/12-what-is-vlsm--01.svg)
 
 *Figure 1. Subnetting Business Requirements*
 
@@ -18,7 +18,7 @@ We are tasked to subnet the 37.1.1.0/24 IP address block and assign each office 
 
 The first approach to this task is to divide the 256-address block into four equal-sized subnets. This technique is called **Fixed Lenght Subnet Mask (FLSM)**. The benefit of this approach is that all subnets have the same subnet mask, which makes the process very straightforward and less prone to errors. Figure 2 below illustrates this example.
 
-![What is FLSM?](../images/ip-subnetting/12-what-is-vlsm--02.svg)
+![What is FLSM?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/12-what-is-vlsm--02.svg)
 
 *Figure 2. What is FLSM?*
 
@@ -28,7 +28,7 @@ However, this method **results in a significant waste of IP addresses**. For exa
 
 VLSM stands for **Variable Length Subnet Mask**. VLSM is a subnetting technique that allows network admins to allocate IP addresses more efficiently using different subnet masks for different network segments. It provides greater flexibility in assigning IP addresses by creating subnets of varying sizes based on the specific needs and number of hosts in each subnet. This technique **helps reduce the waste of IP addresses**and better uses the available IP space.
 
-![What is VLSM?](../images/ip-subnetting/12-what-is-vlsm--03.svg)
+![What is VLSM?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/12-what-is-vlsm--03.svg)
 
 *Figure 3. What is VLSM?*
 

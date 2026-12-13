@@ -23,7 +23,7 @@ Each architecture has its advantages and is chosen based on factors like network
 
 Let's start with the very basic question - What is an access point (AP)? An access point is a hardware device that creates a wireless network (SSID) and **bridges wireless data to the wired network (VLAN)**. The following image shows a screenshot of a model of Cisco 500 Series Wireless Access Points.
 
-![Cisco Wireless Access Point (AP)](../images/wireless/12-autonomous-ap-architecture--01.png)
+![Cisco Wireless Access Point (AP)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--01.png)
 
 *Figure 1. Cisco Wireless Access Point (AP).*
 
@@ -31,7 +31,7 @@ The access point (AP) allows wireless clients to connect to a wired network usin
 
 The wireless network that AP creates is called **a Basic Service Set (BSS)**. It consists of an access point (AP) and the wireless devices connected to it, as shown in the diagram below.
 
-![An AP creating a wireless network](../images/wireless/12-autonomous-ap-architecture--02.svg)
+![An AP creating a wireless network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--02.svg)
 
 *Figure 2. An AP creating a wireless network.*
 
@@ -41,13 +41,13 @@ Each BSS operates within a specific coverage area (the dashed line) and is ident
 
 An Autonomous Access Point (AP) works as ****a standalone device**** that provides a fully functional wireless network (BSS). It basically extends the switched network via a wireless signal to mobile devices. It maps a wireless network (SSID) to a wired network (VLAN) at the access layer as shown in the diagram below.
 
-![Autonomous AP design](../images/wireless/12-autonomous-ap-architecture--03.svg)
+![Autonomous AP design](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--03.svg)
 
 *Figure 3. Autonomous AP design.*
 
 Let's look at the diagram above, for example. The clients PC 1, 2, and 3 connect to the wireless SSID "*MyWiFI*", while the clients PC 4, 5, and 6 connect via cables to the access switch. However, from an IP connectivity point of view, all six hosts are in Vlan 5 and have IP addresses from the same subnet, 10.5.1.0/24. They can ping each other and can reach every other address in Vlan 5. From the local router point of view, they are all in the same Vlan/Subnet, as shown in the diagram below.
 
-![Vlan-5 Routing view](../images/wireless/12-autonomous-ap-architecture--04.svg)
+![Vlan-5 Routing view](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--04.svg)
 
 *Figure 4. Vlan-5 Routing view.*
 
@@ -55,7 +55,7 @@ In this context, the access point (AP) simply **maps SSID "MyWiFi" to Vlan 5** a
 
 Additionally, an autonomous AP can broadcast and support multiple logical wireless networks - multiple SSIDs. Each SSID can then be mapped to a different VLAN, allowing different groups of users to connect to different segments of the wired network. The following diagram shows an AP that supports three SSIDs that map to different VLANs. If a client connects to SSID Guest, for example, it connects to an extension of the switched vlan 5.
 
-![Multiple SSIDs on a single AP](../images/wireless/12-autonomous-ap-architecture--05.svg)
+![Multiple SSIDs on a single AP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--05.svg)
 
 *Figure 5. Multiple SSIDs on a single AP.*
 
@@ -65,7 +65,7 @@ Notice that for this setup to work, the VLANs must be trunked from the access sw
 
 We can build a sizeable wireless solution using access points working in autonomous mode. Let's take the following diagram, for example. We have two APs connected to two different access switches, which are interconnected through a distribution switch. Both APs broadcast and support the same SSIDs as shown on the right side of the diagram.
 
-![Multiple Autonomous APs](../images/wireless/12-autonomous-ap-architecture--06.svg)
+![Multiple Autonomous APs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--06.svg)
 
 *Figure 6. Multiple Autonomous APs.*
 
@@ -75,7 +75,7 @@ Let's say that PC-1 connects to SSID "Guest" via AP-1, while PC-2 connects to th
 
 One of the primary advantages of using wireless communication instead of wired one is that **clients can move around while staying connected**. This capability is called **roaming**. Nowadays, people are so used to this capability they don't even think about it. However, roaming imposes some network requirements for working.
 
-![Roaming](../images/wireless/12-autonomous-ap-architecture--07.svg)
+![Roaming](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--07.svg)
 
 *Figure 7. Roaming.*
 
@@ -91,7 +91,7 @@ Like every other network design, the autonomous AP architecture has pros and con
 
 Each autonomous AP is a standalone device. It has a management IP address for remote configuration. This allows you to configure parameters such as SSIDs, VLANs and wireless settings such as channel selection and transmit power. The management IP is usually separate from the data VLANs, so a dedicated management VLAN (VLAN 20 in our example above) is included in the trunk link to reach the AP. Since each AP operates independently, **they must be configured one by one** unless you use automation or a centralized management solution like the Cisco DNA Center.
 
-![Manual Configuration](../images/wireless/12-autonomous-ap-architecture--08.svg)
+![Manual Configuration](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--08.svg)
 
 *Figure 8. Manual Configuration.*
 
@@ -101,7 +101,7 @@ Imagine if an enterprise has hundreds of access points. Managing many autonomous
 
 The client mobility capability in the autonomous AP architecture requires layer 2 connectivity between all access points because **a roaming client must remain on the same VLAN** and subnet to keep the same IP address. The following diagram visualizes this requirement.
 
-![Roaming at scale](../images/wireless/12-autonomous-ap-architecture--09.svg)
+![Roaming at scale](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/12-autonomous-ap-architecture--09.svg)
 
 *Figure 9. Roaming at scale.*
 

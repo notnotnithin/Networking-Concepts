@@ -10,7 +10,7 @@ In this lesson, we will discuss what EtherChannel (also called Port-Channel) and
 
 Everybody wants their network to be reliable. Nobody wants a network that fails if someone unplugs a cable. But this is exactly what happens if you have two switches and a single cable between them, as shown in the diagram below.
 
-![Two switches connected with a single cable](../images/ethernet/12-etherchannel-port-channel--01.svg)
+![Two switches connected with a single cable](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--01.svg)
 
 *Figure 1. Two switches connected with a single cable.*
 
@@ -18,13 +18,13 @@ If that single cable between the switches fails, connectivity between the client
 
 Additionally, **this single cable becomes a bottleneck** for a high volume of traffic crossing back and forth between the users and applications on both sides. If the link is 1 Gbps, for example, the maximum capacity between the two sides is 1 Gbps.
 
-![The cable between switches fails.](../images/ethernet/12-etherchannel-port-channel--02.svg)
+![The cable between switches fails.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--02.svg)
 
 *Figure 2. The cable between switches fails.*
 
 So what can you do? The obvious solution is simple - just **add one or more additional cables between the switches**, as shown in the diagram below. This simultaneously increases the bandwidth capacity between the switches and eliminates the single point of failure (SPOF) problem. But does it?
 
-![Two switches interconnected with four cables.](../images/ethernet/12-etherchannel-port-channel--03.svg)
+![Two switches interconnected with four cables.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--03.svg)
 
 *Figure 3. Two switches interconnected with four cables.*
 
@@ -36,7 +36,7 @@ Why? Because broadcast frames could circulate indefinitely between the switches.
 
 So let's go back to the example. What happens when we connect the switches with four cables instead of one? We create a loop topology, and the Spanning Tree Protocol **immediately blocks all redundant links**. In the end, the traffic still goes over a single link, as shown in the animated diagram below.
 
-![Four cables between two swtiches](../images/ethernet/12-etherchannel-port-channel--04.gif)
+![Four cables between two swtiches](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--04.gif)
 
 *Figure 4. Four cables between two switches.*
 
@@ -50,7 +50,7 @@ At some point, the industry realized it would be much better to provide redundan
 
 EtherChannel is a link aggregation technology that **combines multiple physical Ethernet links into a single logical link (Port-Channel)**. For example, once we connect the switches with four physical links, the physical topology between SW1 and SW2 looks like it is shown on the left side of the diagram below.
 
-![Physical vs. Logical Topology](../images/ethernet/12-etherchannel-port-channel--05.svg)
+![Physical vs. Logical Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--05.svg)
 
 *Figure 5. Physical vs. Logical Topology.*
 
@@ -60,7 +60,7 @@ From STP's perspective, the EtherChannel is a single logical link (Port-Channel 
 
 In the data plane, traffic can be distributed across all four physical links that belong to the Port-Channel, as shown in the animated diagram below.
 
-![Two switches connected via EtherChannel (Port-channel).](../images/ethernet/12-etherchannel-port-channel--06.gif)
+![Two switches connected via EtherChannel (Port-channel).](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--06.gif)
 
 *Figure 6. Two switches connected via EtherChannel (Port-channel).*
 
@@ -80,7 +80,7 @@ The basic EtherChannel process is quite simple. It works in two steps, as follow
 
 The switch creates a logical port-channel interface representing the entire group.
 
-![EtherChannel Process](../images/ethernet/12-etherchannel-port-channel--07.svg)
+![EtherChannel Process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--07.svg)
 
 *Figure 7. EtherChannel Process.*
 
@@ -94,7 +94,7 @@ Higher-level functions such as VLAN trunking and Spanning Tree can then operate 
 
 LACP allows two devices ****to negotiate dynamically**** which physical links can safely become members of the same logical Port-Channel.
 
-![What is LACP?](../images/ethernet/12-etherchannel-port-channel--08.svg)
+![What is LACP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--08.svg)
 
 *Figure 8. What is LACP?*
 
@@ -131,7 +131,7 @@ Therefore, these combinations work as shown in the following table. It is very i
 
 Pay close attention to the following combination of LACP modes on both sides. If you configure both groups of interfaces to work in passive mode, a port-channel won't form, as shown in the diagram below.
 
-![LACP Passive mode](../images/ethernet/12-etherchannel-port-channel--09.svg)
+![LACP Passive mode](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--09.svg)
 
 *Figure 9. LACP Passive mode.*
 
@@ -148,7 +148,7 @@ SW1# show lacp sys-id
 
 At this point, someone may ask: "*I still can't understand why we need a dynamic protocol for this?*" Let's examine the following example. You want to make a port-channel between SW1 and SW2 that includes physical links Gi1/0/1 through Gi1/0/4. However, you mistakenly patched the Gi1/0/4's cable to another switch. What would happen?
 
-![Why do we need LACP?](../images/ethernet/12-etherchannel-port-channel--10.svg)
+![Why do we need LACP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--10.svg)
 
 *Figure 10. Why do we need LACP?*
 
@@ -199,7 +199,7 @@ The Port-Channel can continue forwarding traffic through the remaining three lin
 
 Now let's quickly show a simple EtherChannel configuration example. We will use the physical links e0/0 and e0/1 between SW1 and SW2, as shown in the diagram below. We will bundle these two physical links into a single logical link, **port-channel1**, using LACP active mode.
 
-![EtherChannel configuration topology](../images/ethernet/12-etherchannel-port-channel--11.svg)
+![EtherChannel configuration topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/12-etherchannel-port-channel--11.svg)
 
 *Figure 11. EtherChannel configuration topology.*
 

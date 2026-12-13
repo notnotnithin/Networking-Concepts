@@ -17,7 +17,7 @@ Every network interface uses at least one queue to copy and temporarily hold pac
 
 The following diagram illustrates the concept of interface queuing.
 
-![Interface queue with no QoS](../images/network-services/20-queuing-and-scheduling--01.svg)
+![Interface queue with no QoS](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--01.svg)
 
 *Figure 1. Interface queue with no QoS.*
 
@@ -25,7 +25,7 @@ The following diagram illustrates the concept of interface queuing.
 
 The router manages the packets in the queue using a queuing method called FIFO (First In, First Out). FIFO means that the packets are processed in the order of their arrival in the queue, as shown in the diagram below.
 
-![What is FIFO?](../images/network-services/20-queuing-and-scheduling--02.svg)
+![What is FIFO?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--02.svg)
 
 *Figure 2. What is FIFO?*
 
@@ -37,7 +37,7 @@ This default single queue using FIFO has one major disadvantage in the context o
 
 To treat different traffic classes based on their importance to the business, the device needs to have multiple queues and split different traffic classes into separate queues, as shown in the diagram below.
 
-![An interface with multiple queues](../images/network-services/20-queuing-and-scheduling--03.svg)
+![An interface with multiple queues](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--03.svg)
 
 *Figure 3. An interface with multiple queues.*
 
@@ -47,7 +47,7 @@ Splitting the traffic into multiple queues allows the scheduler to treat differe
 
 Now, consider the example with an interface with multiple queues in greater detail. The next logical question is **how to split the traffic into different queues**. This is the job of the classification process. It can rely on previously marked DSCP values or perform more complex matching. In a typical QoS strategy, packets are classified and marked with DSCP values at the network's access layer (as close to the end host as possible). Then, on the WAN edge, the classification process simply matches the existing QoS marking - the DSCP values in the IP header.
 
-![QoS Classification and Queuing](../images/network-services/20-queuing-and-scheduling--04.svg)
+![QoS Classification and Queuing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--04.svg)
 
 *Figure 4. QoS Classification and Queuing.*
 
@@ -61,7 +61,7 @@ It has the same logic as tunnel interfaces—for example, interface Tunnel5. It 
 
 Queues and Buffers have the same relationship. We work with the logical construct - queues. We configure queues. We check if a queue is full and drops traffic, etc. The software (ISO-XE) translates the logical construct into a physical process behind the scenes.
 
-![Queue vs Buffer](../images/network-services/20-queuing-and-scheduling--05.svg)
+![Queue vs Buffer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--05.svg)
 
 *Figure 5. Queue vs Buffer.*
 
@@ -71,7 +71,7 @@ In summary, queues determine the order and how packets are processed, while buff
 
 When an interface has multiple queues with packets, a logical question arises: **In what order does the device transmit packets from each queue?** Since there are multiple queues, the question is not simple at all. This is the job of the scheduler and the scheduling algorithm.
 
-![Queuing and Scheduling](../images/network-services/20-queuing-and-scheduling--06.svg)
+![Queuing and Scheduling](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--06.svg)
 
 *Figure 6. Queuing and Scheduling.*
 
@@ -85,7 +85,7 @@ Priority Queuing (PQ) is a simple scheduling algorithm that supports differentia
 
 Consider the example shown in the diagram below. The PQ scheduler only services Queue 0 until it is empty. Then, it only services Queue 1 until it's empty. Then Queue 2 and so on.
 
-![Priority Queueing (PQ)](../images/network-services/20-queuing-and-scheduling--07.svg)
+![Priority Queueing (PQ)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--07.svg)
 
 *Figure 7. Priority Queueing (PQ).*
 
@@ -97,7 +97,7 @@ Priority Queueing (PQ) is a very effective scheduling method for delay-sensitive
 
 Weighted Fair Queueing (WFQ) is another scheduling method that **services queues in rounds** (also called turns). It assigns each queue a weight value, which determines how much bandwidth the queue receives each round. Queues with higher weights receive more bandwidth than those with lower weights.
 
-![Weighted Fair Queuing](../images/network-services/20-queuing-and-scheduling--08.svg)
+![Weighted Fair Queuing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/20-queuing-and-scheduling--08.svg)
 
 *Figure 8. Weighted Fair Queuing.*
 

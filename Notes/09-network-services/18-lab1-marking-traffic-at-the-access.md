@@ -12,7 +12,7 @@ QoS is not a single tool. It involves multiple QoS features and capabilities tha
 
 The diagram below shows the customer network we will work with. The data center servers connect to the distribution switch in VLAN 10 within subnet 10.16.1.0/24. The switch connects to the WAN routers R1 and R2, which connect to the service provider.
 
-![Initial Topology](../images/network-services/18-lab1-marking-traffic-at-the-access--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/18-lab1-marking-traffic-at-the-access--01.svg)
 
 *Figure 1. Initial Topology.*
 
@@ -44,7 +44,7 @@ Anyway, try to complete the objectives yourself and then return to cross-check y
 
 We configure Quality of Service (QoS) on Cisco devices using the MQC framework, as shown in the diagram below.
 
-![Cisco Modular QoS CLI (MQC)](../images/network-services/17-modular-qos-cli-mqc--01.svg)
+![Cisco Modular QoS CLI (MQC)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/17-modular-qos-cli-mqc--01.svg)
 
 *Figure 2. Cisco Modular QoS CLI (MQC).*
 
@@ -173,7 +173,7 @@ SW1#
 
 The policy ensures that traffic is classified and marked as it enters the network, preparing it for downstream QoS treatment (e.g., prioritization, policing, or shaping in the core and WAN layers), as shown in the diagram below.
 
-![Classification and Marking policy applied](../images/network-services/18-lab1-marking-traffic-at-the-access--03.svg)
+![Classification and Marking policy applied](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/18-lab1-marking-traffic-at-the-access--03.svg)
 
 *Figure 3. Classification and Marking policy applied.*
 

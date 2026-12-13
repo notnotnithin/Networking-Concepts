@@ -11,7 +11,7 @@ In this lesson, we examine the 4th layer of the OSI model called **the Transport
 - **TCP**is used when **reliability and data order** matter.
 - **UDP**is used when **speed and low latency** are more important than perfect delivery.
 
-![The Transport Layer](../images/network-fundamentals/04-transport-layer--01.svg)
+![The Transport Layer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--01.svg)
 
 *Figure 1. The Transport Layer.*
 
@@ -36,7 +36,7 @@ The TCP header contains information used to ensure the **reliable delivery of da
 - Checksum for error checking.
 - Optional fields for additional features.
 
-![TCP Header](../images/network-fundamentals/04-transport-layer--02.svg)
+![TCP Header](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--02.svg)
 
 *Figure 2. TCP Header.*
 
@@ -50,7 +50,7 @@ The UDP header is much simpler. It has **a fixed size of 8 bytes**. It contains 
 - Length (total size of the UDP header and data).
 - Checksum (used for basic error checking).
 
-![UDP Header](../images/network-fundamentals/04-transport-layer--03.svg)
+![UDP Header](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--03.svg)
 
 *Figure 3. UDP Header.*
 
@@ -71,7 +71,7 @@ First and foremost, the transport layer header is used **to identify the applica
 
 Let's look at the diagram below, for example. The server is running several applications at the same time and keeps receiving packets. All the packets have the same MAC (Layer 2) and IP (Layer 3) headers. Because of this, the server **cannot determine which application should receive each packet's data** solely by reading the Layer 2 and 3 information. This is where the information in the transport header comes in.
 
-![Multiplexing based on ports](../images/network-fundamentals/04-transport-layer--04.svg)
+![Multiplexing based on ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--04.svg)
 
 *Figure 4. Multiplexing based on ports.*
 
@@ -107,7 +107,7 @@ TCP provides end-to-end connectivity by establishing a TCP session that maintain
 
 Once these three steps are done, the two hosts can start sending and receiving data. The process is visualized in the diagram below.
 
-![Establishing a TCP session](../images/network-fundamentals/04-transport-layer--05.svg)
+![Establishing a TCP session](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--05.svg)
 
 *Figure 5. Establishing a TCP session.*
 
@@ -145,7 +145,7 @@ For example, let's say a client uses a web browser to retrieve a homepage from a
 
 But what if the server's response—the web page itself—is lost during transmission? The web page wouldn’t show up in the client's browser.
 
-![TCP Sequence Numbers](../images/network-fundamentals/04-transport-layer--06.svg)
+![TCP Sequence Numbers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--06.svg)
 
 *Figure 6. TCP Sequence Numbers.*
 
@@ -165,7 +165,7 @@ Lastly, let's look at the bigger picture and possibly clear up some confusion th
 
 The Network layer (IP) is responsible for actually delivering packets from the source to the destination. It is **the information in the Layer 3 header** (source and destination IP addresses) that guides packets through the network. The source and destination IP addresses are like the sender and receiver addresses on a letter sent through the postal service — they tell the postal service where the letter comes from and where it should go. IP addresses do the same- they tell the network where the packet comes from and where it must be delivered.
 
-![Transport and Network layers working together](../images/network-fundamentals/04-transport-layer--07.svg)
+![Transport and Network layers working together](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/04-transport-layer--07.svg)
 
 *Figure 7. Transport and Network layers working together.*
 

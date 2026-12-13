@@ -14,13 +14,13 @@ The visible light we can see with our eyes is an electromagnetic wave. It's part
 
 Well, all electromagnetic waves can experience reflection. When an RF signal in the Wi-Fi band hits a dense material such as metal or water, it bounces off, as shown in the diagram below.
 
-![RF Reflection](../images/wireless/04-radio-signals-in-real-world-environments--01.svg)
+![RF Reflection](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--01.svg)
 
 *Figure 1. RF Reflection.*
 
 In practice, the signal from our indoor wireless access point reflects when it hits dense walls, water tanks, metal objects, and dense doors, as shown in the diagram below. On the outside, outdoor wireless signals reflect from buildings, metal construction, or even the ground.
 
-![RF Multipath due to Reflection](../images/wireless/04-radio-signals-in-real-world-environments--02.svg)
+![RF Multipath due to Reflection](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--02.svg)
 
 *Figur 2. RF Multipath due to Reflection.*
 
@@ -32,7 +32,7 @@ However, reflection is not always a bad thing. People realized that they could t
 
 MIMO (Multiple-Input Multiple-Output) means that a device has multiple antennas that can transmit and receive RF signals.
 
-![MIMO (Multiple-Input Multiple-Output)](../images/wireless/04-radio-signals-in-real-world-environments--03.svg)
+![MIMO (Multiple-Input Multiple-Output)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--03.svg)
 
 *Figure 3.MIMO (Multiple-Input Multiple-Output).*
 
@@ -42,7 +42,7 @@ Imagine WiFi signals bouncing off objects like walls and furniture, creating mul
 
 When an RF signal passes through an object made of materials with different densities, it changes direction (bends), which is called refraction. If we compare it with reflection, reflection is bouncing off a surface, and refraction is bending while passing through a surface, as shown in the diagram below.
 
-![RF Refraction](../images/wireless/04-radio-signals-in-real-world-environments--04.svg)
+![RF Refraction](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--04.svg)
 
 *Figure 4. RF Refraction.*
 
@@ -52,7 +52,7 @@ Refraction can also occur when an RF signal passes through layers of air with di
 
 When an RF signal goes through materials made up of different tiny particles, it can scatter in many different directions. Typically, it occurs when a wireless signal travels through a sandy or dusty environment, as shown in the diagram below.
 
-![RF Scattering](../images/wireless/04-radio-signals-in-real-world-environments--05.svg)
+![RF Scattering](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--05.svg)
 
 *Figure 5. RF Scattering.*
 
@@ -64,7 +64,7 @@ The effect is more pronounced at higher frequencies (such as 5 GHz WiFi) because
 
 When an RF signal passes through dense materials, it loses energy. The denser the material, the more the signal weakens. The following diagram shows how absorption affects a signal and how a receiver can be impacted by the lower signal strength.
 
-![RF Absorption](../images/wireless/04-radio-signals-in-real-world-environments--06.svg)
+![RF Absorption](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--06.svg)
 
 *Figure 6. RF Absorption.*
 
@@ -72,7 +72,7 @@ Absorption is the most significant factor in ****indoor signal loss**** and ****
 
 Another example of absorption is **the human body**, which is mostly water (yes, humans are 60% water on average). People usually hold their phones and laptops close to their bodies. Depending on how a person is positioned relative to the transmitter, their body might be between the transmitter and the receiver, weakening the signal. For example, covering a phone antenna with a hand can decrease the signal by –8 dB, and a person's body might weaken the signal by 15 dB.
 
-![RF absorpt by a human body](../images/wireless/04-radio-signals-in-real-world-environments--07.svg)
+![RF absorpt by a human body](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--07.svg)
 
 *Figure 7. RF absorpt by a human body.*
 
@@ -98,7 +98,7 @@ However, keep in mind that these values are just for general reference. In reali
 
 Diffraction occurs when an RF signal bends around obstacles or spreads after passing through narrow openings. This allows the signal to reach areas not directly in the access point's line of sight. However, diffraction weakens the signal, reducing its strength and lowering data speeds. It is most noticeable when signals encounter the edges of walls, furniture, or buildings.
 
-![Diffraction](../images/wireless/04-radio-signals-in-real-world-environments--08.svg)
+![Diffraction](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--08.svg)
 
 *Figure 8. Diffraction.*
 
@@ -112,13 +112,13 @@ Everybody understands how light propagates in free space. When it hits a smooth 
 
 Thinking of wireless signals as light when planning the placement of access points and wireless routers is a good thought process. Of course, some materials are transparent for wi-fi frequencies but are opaque for light. Anyway, the RF effects are very similar so it is a good starting point.
 
-![Lightt bulb illuminating a room](../images/wireless/04-radio-signals-in-real-world-environments--09.svg)
+![Lightt bulb illuminating a room](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--09.svg)
 
 *Figure 9. Lightt bulb illuminating a room.*
 
 Placing wireless access points (APs) in a room, house, or office is similar to positioning light bulbs for even illumination. Just as light spreads from a bulb to cover an area, a Wi-Fi signal radiates from an AP to provide signal coverage. Both light and Wi-Fi signals are forms of electromagnetic waves, meaning they experience similar effects, such as reflection, refraction, absorption, and interference.
 
-![Access point covering a room](../images/wireless/04-radio-signals-in-real-world-environments--10.svg)
+![Access point covering a room](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/04-radio-signals-in-real-world-environments--10.svg)
 
 *Figure 10. Access point covering a room*
 

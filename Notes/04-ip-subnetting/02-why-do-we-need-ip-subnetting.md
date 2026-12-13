@@ -14,7 +14,7 @@ An IP address is an Internet Protocol address used as an endpoint identifier in 
 
 A key point here is that, by standard, **an IP address is 32 bits long** (4 bytes), which means that there are only 232 (4,294,967,296) possible unique IP addresses (and they were officially exhausted in April 2017). That's it; new addresses could never be produced. **The IPv4 address space is a finite resource,** and we need to wisely utilize each IP address (similar to our planet's land).
 
-![IPv4 address space is a finite resource](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--01.svg)
+![IPv4 address space is a finite resource](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--01.svg)
 
 *Figure 1. IPv4 address space is a finite resource*
 
@@ -24,7 +24,7 @@ So every device in the world needs an IP address, and on the other hand, the IPv
 
 Let's get back to the analogy with telephony to understand what is an IP network. When you call a landline telephone number in your area, you just call the number directly. However, when you call another landline telephone number in another area, you do not call the number directly but dial the area code first. An **IP network is a group of IP addresses that share the same broadcast domain** and don't need a router to communicate - similar to how we directly dial phone numbers within the same area. Within one IP network, each device can resolve the MAC addresses of each IP address via ARP and communicate directly at the Ethernet layer because all IPs share the same broadcast domain and can receive a copy of each other's broadcast packets.
 
-![What is an IP network?](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--02.gif)
+![What is an IP network?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--02.gif)
 
 *Figure 2. What is an IP network?*
 
@@ -42,7 +42,7 @@ Okay, at this point, you might be wondering - "*Why don't we just assign an IP a
 
 Figure 3 shows what will happen if we have one giant IP network that spans the entire planet. Let's suppose PC 1 wants to communicate to PC2 and both clients are very close together - all other hosts in the IP network will receive a copy of the broadcast packets that PC1 will send. Basically, each broadcast packet will be heard by all hosts worldwide. Even if two hosts adjacent to each other communicate, their broadcast packets will have to go to the other side of the planet.
 
-![One Giant IP Network](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--03.gif)
+![One Giant IP Network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--03.gif)
 
 *Figure 3. One Giant IP Network*
 
@@ -74,7 +74,7 @@ As we have said, when a device communicates with a remote IP address that is par
 
 The network mask tells the device which part of the IP address is identifying the network and which is identifying a particular host on that network. The 255s in the network mask define the network portion of the addresses, and the 0s in the mask define the host portion as shown in figure 4 below.
 
-![Classful IP addresses Network Mask](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--04.svg)
+![Classful IP addresses Network Mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--04.svg)
 
 *Figure 4. Classful IP Addresses Network Mask*
 
@@ -84,7 +84,7 @@ Let's see what the network mask does with a few examples.
 
 The network mask in the Class A address space**is fixed to 255.0.0.0**. This means that the first octet of the IP address identifies the network and the other three octets identify the particular host, as shown in figure 5 below.
 
-![Class A Netmask Example](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--05.svg)
+![Class A Netmask Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--05.svg)
 
 *Figure 5. Class A Netmask Example*
 
@@ -94,7 +94,7 @@ When a device gets the IP address 10.4.21.43 with mask 255.0.0.0, it immediately
 
 The network mask in the Class B address space**is fixed to 255.255.0.0**. This means the first two octets of the IP address identify the network, and the other two identify the particular host, as shown in figure 6.
 
-![Class B Netmask Example](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--06.svg)
+![Class B Netmask Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--06.svg)
 
 *Figure 6. Class B Netmask Example*
 
@@ -104,7 +104,7 @@ When a host gets the IP address 144.1.32.45 with mask 255.255.0.0, it immediatel
 
 When a host gets the IP address 192.168.1.45 with mask 255.255.255.0, it immediately understands that all IPs start with the first two octets 192.168.1. are part of the same IP network (hence part of the same broadcast domain, the same VLAN). For example, when the host wants to communicate with 192.168.1.243, it knows that this IP is part of the same network and can directly ARP for the MAC address.
 
-![Class C Netmask Example](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--07.svg)
+![Class C Netmask Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--07.svg)
 
 *Figure 7. Class C Netmask Example*
 
@@ -118,7 +118,7 @@ Rolling the years ahead, it became obvious again that we need to use the IPv4 ad
 
 At some point in the 1990s, people realized that **the size of IP networks shouldn't necessarily be fixed to the classful subnet mask**. And this idea created a technique called **variable-length subnet masking (VLSM)**. VSLM allowed organizations to **subdivide**their classful network into smaller subnets that most efficiently fit their needs. The idea is visualized in figure 8 below.
 
-![Subnetting Example](../images/ip-subnetting/02-why-do-we-need-ip-subnetting--08.svg)
+![Subnetting Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/02-why-do-we-need-ip-subnetting--08.svg)
 
 *Figure 8. Subnetting Example*
 

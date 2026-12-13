@@ -14,7 +14,7 @@ The short answer is that Spanning-Tree prevents loops by **breaking the redundan
 
 High availability is paramount in networking so we always want to have redundancy at all layers in our network. Let's look at the simplest of LAN topologies as an example. In figure 1 we can see two interconnected Ethernet switches. If we have clients connected to SW1 and clients connected to SW2 we would like to have a redundant connection between the switches. Otherwise, if the link between them fails, clients on SW1 lose connection to clients on SW2.
 
-![Looped topology with two Ethernet switches](../images/spanning-tree/03-what-stp-does--01.gif)
+![Looped topology with two Ethernet switches](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/03-what-stp-does--01.gif)
 
 *Figure 1. Looped topology with two Ethernet switches*
 
@@ -27,19 +27,19 @@ When Spanning-Tree is enabled on a switch (it is by default on all Cisco switche
 
 Using this logic, Spanning-Tree breaks the looped physical topology into a loop-free logic topology. Let's visualize this with the example shown in figure 2. We have a triangle of interconnected switches. This creates a looped topology and Spanning-Tree detects that by exchanging messages over each link. In the end, STP places ports highlighted in green in forwarding state and the one in orange in blocking state. This results in the logical topology presented on the right. You can see that logically there is a loop-free topology.
 
-![Redundant LAN with Spanning-Tree](../images/spanning-tree/03-what-stp-does--02.gif)
+![Redundant LAN with Spanning-Tree](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/03-what-stp-does--02.gif)
 
 *Figure 2. Redundant LAN with Spanning-Tree*
 
 The same logic applies to larger topologies with many redundant links. If we look at figure 3 for example, we can that there are multiple looped topologies. Hence the STP protocol must block a few ports in order to achieve the loop-free topology shown on the right.
 
-![Redundant LAN with Spanning-Tree Example 2](../images/spanning-tree/03-what-stp-does--03.gif)
+![Redundant LAN with Spanning-Tree Example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/03-what-stp-does--03.gif)
 
 *Figure 3. Redundant LAN with Spanning-Tree*
 
 Let's look at one more example with a higher number of switches. Note how many ports must be placed in a blocking state by Spanning-Tree in order to achieve a loop-free topology. It is important to understand that Spanning-Tree is controlling the topology by placing blocking individual ports and not links.
 
-![Redundant LAN with Spanning-Tree Example 3](../images/spanning-tree/03-what-stp-does--04.png)
+![Redundant LAN with Spanning-Tree Example 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/03-what-stp-does--04.png)
 
 *Figure 4. Redundant LAN with Spanning-Tree*
 

@@ -22,7 +22,7 @@ An ACL is both a single item and, at the same time, **a list of match-action ent
 
 Let's look at the following diagram, for example. A packet arrives on the GI0/0, where the standard access list number 50 is applied.
 
-![Standard ACL matching logic](../images/network-security/09-standard-numbered-acl--01.svg)
+![Standard ACL matching logic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--01.svg)
 
 *Figure 1. Standard ACL matching logic.*
 
@@ -42,7 +42,7 @@ Now, let's walk through a few examples of the ACL matching logic. To match a spe
 
 For example, to permit packets from 192.168.1.1, we use the following configuration syntax, as shown on the left in the diagram below:
 
-![Standard ACL matching exact IP address](../images/network-security/09-standard-numbered-acl--02.svg)
+![Standard ACL matching exact IP address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--02.svg)
 
 *Figure 2. Standard ACL matching exact IP address.*
 
@@ -52,7 +52,7 @@ Note that there is an older and a newer syntax to match one exact source IP addr
 
 More often than not, the goal of an ACL is not to match a single IP address but rather a group of addresses, such as all addresses in a subnet or across several subnets. In other words, you want the ACL **to check a range of IPs**, not just one. For example, you have a router with hundreds of directly connected servers, as shown in the diagram below. It is impractical to try to match each server by its exact IP address. You will have to add hundreds of ACL lines.
 
-![Why do we need the Wildcard Mask?](../images/network-security/09-standard-numbered-acl--03.svg)
+![Why do we need the Wildcard Mask?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--03.svg)
 
 *Figure 3. Why do we need the Wildcard Mask?*
 
@@ -65,7 +65,7 @@ Wildcard masks can be understood in both decimal and binary, but first, let's th
 
 For example, a wildcard mask of 0.0.0.255 tells the ACL to ignore the last octet of the IP address, as shown in the diagram below.
 
-![Matching range of IPs with a simple wildcard](../images/network-security/09-standard-numbered-acl--04.svg)
+![Matching range of IPs with a simple wildcard](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--04.svg)
 
 *Figure 4. Matching range of IPs with a simple wildcard.*
 
@@ -78,7 +78,7 @@ We can use the same logic with a looser wildcard mask like the following:
 
 For example, the following standard numbered access list matches all IP addresses that start with **192.168. *.***, regardless of the numbers in the third and fourth octets.
 
-![Using a wildcard mask to match a broader IP range.](../images/network-security/09-standard-numbered-acl--05.svg)
+![Using a wildcard mask to match a broader IP range.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--05.svg)
 
 *Figure 5. Using a wildcard mask to match a broader IP range.*
 
@@ -86,7 +86,7 @@ For example, 192.168.45.123 matches the ACL. 192.168.0.55 also matches. 192.168.
 
 Written in simple language, a 255 in the wildcard mask means that this octet is a *****, meaning any number matches. The following diagram illustrates the three most common WC masks. Based on the 255s in the mask, the octet in the IP address matches everything (*).
 
-![Summary of most common wildcard masks](../images/network-security/09-standard-numbered-acl--06.svg)
+![Summary of most common wildcard masks](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--06.svg)
 
 *Figure 6. Summary of most common wildcard masks.*
 
@@ -133,19 +133,19 @@ Binary: 00000000.11111111.11111111.11111111
 
 Since both the IP address and the WC mask are in binary, we can have IP/WC mask combinations that are hard to understand unless we convert them to binary. For example, the following diagram shows the decimal representation of a WC mask that is harder to make sense of on the fly. Which IP addresses will match such an ACL entry? Let's find out using binary.
 
-![A complex WC mask example](../images/network-security/09-standard-numbered-acl--07.svg)
+![A complex WC mask example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--07.svg)
 
 *Figure 7. A complex WC mask example.*
 
 First, we need to convert both the IP address portion and the WC mask portion of the ACL entry into binary. Now we have two 32-bit binary numbers. The ACL compares each bit where the wildcard mask is 0 and ignores each bit where the wildcard mask is 1, as shown in the diagram below.
 
-![Working with binary WC mask](../images/network-security/09-standard-numbered-acl--08.svg)
+![Working with binary WC mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--08.svg)
 
 *Figure 8. Working with binary WC mask.*
 
 This gives us the following result: the first 27 bits of a source IP address must start with 00001010.00000001.00000001.000 to match the ACL entry. The last 5 bits can vary. But what does this mean in decimal representation? We need to convert the binary representation of the IP portion back to decimal as shown in the diagram below.
 
-![Calculating matching IPs using binary](../images/network-security/09-standard-numbered-acl--09.svg)
+![Calculating matching IPs using binary](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--09.svg)
 
 *Figure 9. Calculating matching IPs using binary.*
 
@@ -186,7 +186,7 @@ access-list 50 permit any
 
 If a packet doesn't match any rule in the ACL, the router **drops it by default**. Even though you don’t see a final “deny any” entry in the ACL, Cisco devices act like it’s there. That’s why many engineers add an explicit permit any at the end of an ACL—to avoid accidentally dropping all traffic.
 
-![ACL Implicit Deny](../images/network-security/09-standard-numbered-acl--10.svg)
+![ACL Implicit Deny](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--10.svg)
 
 *Figure 10. ACL Implicit Deny.*
 
@@ -199,7 +199,7 @@ There are two different syntaxes that you can use to create a new standard numbe
 - The older one that is still widely used is by **using global commands**.
 - The newer syntax, which is a bit more structured, creates a new ACL object and allows you to add access-list entries (ACEs) **as subcommands**.
 
-![Global vs. Named-style Syntax](../images/network-security/09-standard-numbered-acl--11.svg)
+![Global vs. Named-style Syntax](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/09-standard-numbered-acl--11.svg)
 
 *Figure 11. Global vs. Named-style Syntax.*
 

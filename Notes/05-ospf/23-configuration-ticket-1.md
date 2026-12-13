@@ -18,7 +18,7 @@ At the end of the lesson, you can download the initial EVE-NG file and try to so
 
 The customer's network is shown in the diagram below. It runs a single-area OSPF.
 
-![Initial Topology](../images/ospf/23-configuration-ticket-1--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/23-configuration-ticket-1--01.svg)
 
 *Figure 1. Initial Topology.*
 

@@ -8,7 +8,7 @@
 
 In this lesson, we examine the 2nd layer of the OSI model, called **the Data Link Layer**. Its main job is to move data between two devices that are directly connected at the physical layer. It adds framing, error detection, and MAC addressing. The physical layer then converts this data into electrical, optical, or radio signals and sends it over the medium.
 
-![The Data Link Layer](../images/network-fundamentals/06-data-link-layer--01.svg)
+![The Data Link Layer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--01.svg)
 
 *Figure 1. The Data Link Layer.*
 
@@ -22,7 +22,7 @@ Let's first examine the layer 2 header of the Ethernet protocol and then discuss
 
 The data link layer adds **a layer 2 header and a layer 2 trailer**to the packet it receives from the Network Layer (Layer 3). This forms an Ethernet frame, as shown in the diagram below.
 
-![IP packets into frames](../images/network-fundamentals/06-data-link-layer--02.svg)
+![IP packets into frames](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--02.svg)
 
 *Figure 2. IP packets into frames.*
 
@@ -34,7 +34,7 @@ Now, to understand the bigger picture and how the layer 2 framing works, let's c
 
 When you send a letter to someone in another country, you just drop it in your local mailbox. You don’t worry about how it will travel all the way there. Behind the scenes, the postal system moves your letter **from one post office to another**. Between each pair of offices, they might use cars, trucks, trains, or airplanes. Depending on the transport method, they place your letter in different temporary packages or containers, as shown in the diagram below.
 
-![The Data Link Layer - Postal Service example](../images/network-fundamentals/06-data-link-layer--03.svg)
+![The Data Link Layer - Postal Service example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--03.svg)
 
 *Figure 3. The Data Link Layer - Postal Service example.*
 
@@ -60,7 +60,7 @@ Think of a frame like **a transport package around the IP packet**, with:
 
 Let's see an example and make an analogy with the postal service, as shown in the section above. Suppose the user 10.1.1.1 sends data to Google. It first encapsulates the data into a packet. This packet includes the destination IP address of google.com. That IP packet is then placed inside a Layer 2 frame, for example, an 802.11 wireless frame, so that it can travel across the local network to the local wireless router.
 
-![Hop-by-hop frame re-encapsulation](../images/network-fundamentals/06-data-link-layer--04.svg)
+![Hop-by-hop frame re-encapsulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--04.svg)
 
 *Figure 4. Hop-by-hop frame re-encapsulation.*
 
@@ -83,7 +83,7 @@ The MAC sublayer is especially tied to the physical layer, as it controls how de
 
 The physical layer deals with the actual hardware. It defines things like cables and the electrical signals sent through them. The data-link layer adds rules for how that data should be sent over the physical connection.
 
-![Data Link Sublayers](../images/network-fundamentals/06-data-link-layer--05.svg)
+![Data Link Sublayers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--05.svg)
 
 *Figure 5. Data Link Sublayers.*
 
@@ -104,7 +104,7 @@ At the Data Link layer, devices use MAC addresses to deliver data. Each network 
 
 Remember, these MAC addresses are just made-up examples. In real life, a MAC address is **48 bits long** and written in hexadecimal, like 00aa.bbcc.ddee. However, let's use these short imaginary MACs to emphasize how a packet travels across the network from PC1 to server SRV1.
 
-![Frame hop-by-hop re-encapsulation](../images/network-fundamentals/06-data-link-layer--06.svg)
+![Frame hop-by-hop re-encapsulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--06.svg)
 
 *Figure 6. Frame hop-by-hop re-encapsulation.*
 
@@ -138,7 +138,7 @@ You will often encounter the explanation that a switch is a network device that 
 
 It means that switches read only the layer 2 header of frames and make switching decisions based on that information, as shown in the diagram below. That's why we say they operate at Layer 2.
 
-![A switch operates at Layer 2](../images/network-fundamentals/06-data-link-layer--07.svg)
+![A switch operates at Layer 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/06-data-link-layer--07.svg)
 
 *Figure 7. A switch operates at Layer 2.*
 

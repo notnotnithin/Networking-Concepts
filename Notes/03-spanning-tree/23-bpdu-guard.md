@@ -12,7 +12,7 @@ This lesson discusses another spanning-tree security feature called BPDU Guard. 
 
 Spanning-tree and most of the other layer 2 technologies were developed back in the 1980s and 1990s when security was not the main focus of network protocols. By default, switches allow you to connect whatever device you want. However, this creates **a security vulnerability**at the access layer. Anyone can simply **unplug its end device and connect a switch**, as shown in the diagram below.
 
-![Why do we need BPDU Guard?](../images/spanning-tree/23-bpdu-guard--01.svg)
+![Why do we need BPDU Guard?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/23-bpdu-guard--01.svg)
 
 *Figure 1. Why do we need BPDU Guard?*
 
@@ -22,13 +22,13 @@ By default, there is no protection in place for the spanning tree topology. If a
 
 BPDU Guard is a feature that is designed to protect the spanning-tree network from potential rogue switches (physical or virtual). The feature works per switchport. We enable it using the spanning-tree bpduguard enable command, as shown in the diagram below.
 
-![Enabling BPDU Guard on a port](../images/spanning-tree/23-bpdu-guard--02.svg)
+![Enabling BPDU Guard on a port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/23-bpdu-guard--02.svg)
 
 *Figure 2. Enabling BPDU Guard on a port.*
 
 When a switchport with BPDU Guard configured receives a BPDU, the feature **immediately disables the port** by putting it into an err-disabled state. Hence the name "BPDU Guard".
 
-![BPDU Guard disabling a port](../images/spanning-tree/23-bpdu-guard--03.svg)
+![BPDU Guard disabling a port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/23-bpdu-guard--03.svg)
 
 *Figure 3. BPDU Guard disabling a port.*
 
@@ -122,7 +122,7 @@ In a real-world environment, it is typically recommended that BPDU Guard be enab
 
 Looking from a design perspective, BPDU Guard **defines the boundaries of the Spanning Tree domain** and keeps the active topology and Root Bridge location stable and predictable. In that context, it is a general rule of thumb to apply BPDU Guard on edge ports that should not receive BPDUs under normal conditions, as shown in the diagram below.
 
-![BPDU Guard Design](../images/spanning-tree/23-bpdu-guard--04.svg)
+![BPDU Guard Design](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/23-bpdu-guard--04.svg)
 
 *Figure 4. BPDU Guard Design.*
 
@@ -183,7 +183,7 @@ Always ensure that BPDU Guard is enabled only on ports where BPDUs are not expec
 
 Configuring both PortFast and BPDU Guard **globally** on access layer switches is widely regarded **as a best practice** in enterprise networks.
 
-![BPDU Guard Best Practices](../images/spanning-tree/23-bpdu-guard--05.svg)
+![BPDU Guard Best Practices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/23-bpdu-guard--05.svg)
 
 *Figure 5. BPDU Guard Best Practices.*
 

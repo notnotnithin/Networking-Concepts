@@ -19,7 +19,7 @@ All other binary numbers are created using these two digits. For example, 10, 10
 
 Now with binary in mind, let's see what an IPv4 address is. An IP address is a 32-bit long binary number divided into four octets, as shown in the diagram below.
 
-![An IP address example](../images/ip-subnetting/03-converting-ip-addresses-into-binary--01.svg)
+![An IP address example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--01.svg)
 
 *Figure 1. An IP address example*
 
@@ -66,7 +66,7 @@ The table above shows that the bits with the values 128, 64, 32, 2, and 1 are al
 
 The following animation shows a few examples of converting binary numbers into decimals using the power of two tables.
 
-![Binary to Decimal Examples](../images/ip-subnetting/03-converting-ip-addresses-into-binary--02.gif)
+![Binary to Decimal Examples](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--02.gif)
 
 *Figure 2. Binary to Decimal Examples*
 
@@ -76,7 +76,7 @@ Binary arithmetic is pretty easy once you know what's going on.
 
 Converting decimal numbers to binary uses the same logic. We start with the decimal number we want to convert and look for the highest column value that goes into the decimal. Then we subtract the column value from the original number and repeat the process until the original number becomes zero. Figure 3 illustrates the process graphically.
 
-![Converting an IP address to Binary](../images/ip-subnetting/03-converting-ip-addresses-into-binary--03.svg)
+![Converting an IP address to Binary](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--03.svg)
 
 *Figure 3. Converting an IP address to a Binary*
 
@@ -86,25 +86,25 @@ Let's now make some more exercises to master this concept.
 
 The following figure shows how we convert the decimal number 244 into binary.
 
-![Converting a decimal number 244 to Binary](../images/ip-subnetting/03-converting-ip-addresses-into-binary--04.svg)
+![Converting a decimal number 244 to Binary](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--04.svg)
 
 *Figure 4. Converting a decimal number 244 to a Binary*
 
 The following figure shows how we convert the decimal number 55 into binary.
 
-![Converting a decimal number 55 to Binary](../images/ip-subnetting/03-converting-ip-addresses-into-binary--05.svg)
+![Converting a decimal number 55 to Binary](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--05.svg)
 
 *Figure 5. Converting a decimal number 244 to a Binary*
 
 The following figure shows how we convert the decimal number 4 into binary.
 
-![Converting a decimal number 4 to Binary](../images/ip-subnetting/03-converting-ip-addresses-into-binary--06.svg)
+![Converting a decimal number 4 to Binary](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--06.svg)
 
 *Figure 6. Converting a decimal number 4 to a Binary*
 
 In the following animation, we are going to show how you can easily convert decimal numbers to binary using the technique we have just seen. I have personally used this method on my CCNA exam.
 
-![Decimal to Binary Examples](../images/ip-subnetting/03-converting-ip-addresses-into-binary--07.gif)
+![Decimal to Binary Examples](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/03-converting-ip-addresses-into-binary--07.gif)
 
 *Figure 7. Decimal to Binary Examples*
 

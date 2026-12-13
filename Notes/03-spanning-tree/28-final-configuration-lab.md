@@ -14,7 +14,7 @@ At the end of this lesson, you’ll find two links to download the initial CML o
 
 A customer is setting up a redundant switching infrastructure using five devices, as shown in the topology below. The network includes several redundant paths between switches to ensure high availability.
 
-![Initial Topology](../images/spanning-tree/28-final-configuration-lab--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/28-final-configuration-lab--01.svg)
 
 *Figure 1. Initial Topology.*
 

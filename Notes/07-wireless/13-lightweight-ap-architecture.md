@@ -12,7 +12,7 @@ In this lesson, we will explore how lightweight APs operate, the role of the wir
 
 In the previous lesson, we saw that an autonomous AP is managed as a standalone device. This means that every parameter is configured manually directly on the device. However, each AP has a wide range of configuration parameters: SSIDs, VLANs, IP addresses, Security mode, Encryption types, Channel settings, Transmit Power settings, QoS policies, ACLs, Failover settings, etc. It is obvious that in a large-scale network, **manually setting up everything AP-per-AP is inefficient**. What if an organization has hundreds of access points, as shown in the diagram below?
 
-![Inefficiencies of Autonomous APs](../images/wireless/13-lightweight-ap-architecture--01.svg)
+![Inefficiencies of Autonomous APs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--01.svg)
 
 *Figure 1. Inefficiencies of Autonomous APs.*
 
@@ -24,7 +24,7 @@ The industry has realized that in order to scale the wireless network, they must
 
 To address the scaling limitations of the autonomous AP architecture, the industry realized that they must separate the control-plane functions of the autonomous APs into a centralized management controller, as shown in the diagram below.
 
-![Separating control and data planes of an autonomous AP](../images/wireless/13-lightweight-ap-architecture--02.svg)
+![Separating control and data planes of an autonomous AP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--02.svg)
 
 *Figure 2. Separating control and data planes of an autonomous AP.*
 
@@ -34,7 +34,7 @@ The access point is responsible for Layer 1 and Layer 2 tasks, moving 802.11 fra
 
 This separation of functionalities allows for several significant scaling improvements. First, instead of configuring each AP individually, the WLC allows network administrators **to manage all lightweight APs from a single node**, as shown in the diagram below. This is a massive improvement in large-scale environments with hundreds of access points. Now, if an admin wants to configure a new SSID, it doesn't have to configure hundreds of APs manually one by one.
 
-![Centralized Lightweight AP architecture](../images/wireless/13-lightweight-ap-architecture--03.svg)
+![Centralized Lightweight AP architecture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--03.svg)
 
 *Figure 3. Centralized Lightweight AP architecture.*
 
@@ -63,7 +63,7 @@ Now, let's zoom into each component of the lightweight AP architecture and see h
 
 A lightweight AP is designed **to work with a wireless controller (WLC)**rather than operate independently. It handles real-time tasks like 802.11 frame transmission and encryption. It only has a data plane, as shown in the diagram below. The control plane is separated into a remote centralized controller.
 
-![What is a Lightweight AP (LAP)?](../images/wireless/13-lightweight-ap-architecture--04.svg)
+![What is a Lightweight AP (LAP)?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--04.svg)
 
 *Figure 4. What is a Lightweight AP (LAP)?*
 
@@ -79,7 +79,7 @@ Additionally, APs and LAPs have different part numbers so that people can differ
 
 The Wireless LAN controller (called WLC for short) is **a separate physical appliance** that manages all lightweight access points (LAP) in a centralized manner. It is typically deployed in the organization's data center or regional hub. It provides **a single-pane-of-glass interface** for configuring and operating everything related to the organization's wireless network.
 
-![Introducing the WLC](../images/wireless/13-lightweight-ap-architecture--05.svg)
+![Introducing the WLC](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--05.svg)
 
 *Figure 5. Introducing the WLC.*
 
@@ -87,7 +87,7 @@ Cisco has a portfolio of several different WLC models that can be used depending
 
 The new Cisco Catalyst 9800 Series controllers also have a virtual appliance for cloud deployments. It is available on the big cloud's marketplaces.
 
-![Cisco Wireless Controllers (WLC)](../images/wireless/13-lightweight-ap-architecture--06.png)
+![Cisco Wireless Controllers (WLC)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--06.png)
 
 *Figure 6. Cisco Wireless Controllers (WLC).*
 
@@ -112,7 +112,7 @@ The answer is that **the wireless controller can be anywhere on the organization
 
 To connect to the controller, the lightweight access points use a tunneling protocol called "**the Control and Provisioning of Wireless Access Points (CAPWAP) protocol**." It makes this connection possible by encapsulating data into new IP/UDP packets, allowing the communication between the LAPs and the WLC to be routed across the network.
 
-![CAPWAP Tunnels](../images/wireless/13-lightweight-ap-architecture--07.svg)
+![CAPWAP Tunnels](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--07.svg)
 
 *Figure 7. CAPWAP Tunnels.*
 
@@ -127,7 +127,7 @@ Each LAP and WLC must authenticate using digital certificates. Every device come
 
 Now, let's see how the CAPWAP tunnel changes the data traffic of the access point. Recall that autonomous access points directly bridge wireless clients's traffic to a wired VLAN at the upstream access switch. However, with the split-MAC architecture, the traffic pattern changes, as shown in the diagram below.
 
-![CAPWAP Traffic Pattern](../images/wireless/13-lightweight-ap-architecture--08.gif)
+![CAPWAP Traffic Pattern](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/13-lightweight-ap-architecture--08.gif)
 
 *Figure 8. CAPWAP Traffic Pattern.*
 

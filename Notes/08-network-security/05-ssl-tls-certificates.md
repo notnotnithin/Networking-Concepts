@@ -14,7 +14,7 @@ Let's imagine for a moment that SSL certificates do not exist as a concept and w
 
 Now, suppose you are at a public place, like an airport, and connect your laptop to the Wi-Fi network. Your laptop receives an IP address, Subnet Mask, Default Gateway, and DNS addresses via DHCP, and you can access the Internet. You immediately open Google.com. How can you be sure that **the page you see in your browser is really coming from Google?** **You can't**.
 
-![Man in the middle attack, faking Google webpage](../images/network-security/05-ssl-tls-certificates--01.svg)
+![Man in the middle attack, faking Google webpage](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--01.svg)
 
 *Figure 1. Man in the middle attack, faking Google webpage.*
 
@@ -33,7 +33,7 @@ Some people assume that if we use HTTPS, the connection is encrypted, and that i
 
 To understand the chain of trust, let's talk about trust in general. There are two main types of trust: direct and third-party trust, as shown in the diagram below.
 
-![Trust models](../images/network-security/05-ssl-tls-certificates--02.svg)
+![Trust models](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--02.svg)
 
 *Figure 2. Trust models.*
 
@@ -44,7 +44,7 @@ Because the Internet is enormous, with billions of devices, websites, and servic
 
 That’s why, on the Internet, **we use the third-party trust model**. One entity (a device, website, or service) trusts another because both of them trust a third party called **a Certificate Authority (CA)**, as shown in the diagram below.
 
-![Third-party trust in digital communication](../images/network-security/05-ssl-tls-certificates--03.svg)
+![Third-party trust in digital communication](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--03.svg)
 
 *Figure 3. Third-party trust in digital communication.*
 
@@ -56,7 +56,7 @@ A Certificate Authority (CA) is a trusted third-party organization that issues d
 
 To understand the concept, let's make an analogous example with the process of issuing passports by the Government, as shown in the diagram below.
 
-![Certificate Authority (CA) as a passport example](../images/network-security/05-ssl-tls-certificates--04.svg)
+![Certificate Authority (CA) as a passport example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--04.svg)
 
 *Figure 4. Certificate Authority (CA) as a passport example.*
 
@@ -70,7 +70,7 @@ An SSL certificate, also called TLS or x.509 certificate, is very similar to a p
 
 Now imagine you are at an airport in a country you are visiting for the first time. At border control, you show your passport to prove who you are. The officers can verify your identity if **they recognize and trust your country’s passports** and have the tools to check that your passport is genuine. If they do not trust your country’s passports or cannot verify them, your passport will not be accepted as proof of identity.
 
-![SSL Certificate as a passport example](../images/network-security/05-ssl-tls-certificates--05.svg)
+![SSL Certificate as a passport example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--05.svg)
 
 *Figure 5. SSL Certificate as a passport example.*
 
@@ -98,7 +98,7 @@ kJHG87sdhFJKS7812kjsdfh8ASDF9sdf=
 
 The private key is the most sensitive piece of information in the whole certificate system. If someone stole it, they could create **fake certificates** that every browser would trust. That's why CAs store their private keys locked in secure vaults in data centers **with extremely strict physical and digital security measures**, as shown in the diagram below.
 
-![Root CA Private Key](../images/network-security/05-ssl-tls-certificates--06.svg)
+![Root CA Private Key](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--06.svg)
 
 *Figure 6. Root CA Private Key.*
 
@@ -111,7 +111,7 @@ Next, let's introduce certificates. A certificate is a digital document that pro
 - **The first part** holds all details about who issued the certificate, the validity period, and the certificate’s serial number, the website name, and its public key.
 - **The second part**is the digital signature **from the Certificate Authority**. This signature proves that the certificate is authentic and has not been changed.
 
-![X.509 certificate structure](../images/network-security/05-ssl-tls-certificates--07.svg)
+![X.509 certificate structure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--07.svg)
 
 *Figure 7. X.509 certificate structure.*
 
@@ -123,7 +123,7 @@ Many people wonder what exactly the "*signature*" is. When a CA signs a certific
 
 Every Certificate Authority (CA) creates **a certificate for itself and signs it with its own private key**, as shown in the diagram below.
 
-![Root Certificate](../images/network-security/05-ssl-tls-certificates--08.svg)
+![Root Certificate](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--08.svg)
 
 *Figure 8. Root Certificate.*
 
@@ -135,7 +135,7 @@ Root CAs don’t send their root certificates to every device in the world one b
 
 Operating systems like Windows, macOS, iOS, Android, and Linux all come with a pre-installed list of trusted root certificates for the most popular CAs, as shown in the diagram below.
 
-![Root Certificate distribution](../images/network-security/05-ssl-tls-certificates--09.svg)
+![Root Certificate distribution](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--09.svg)
 
 *Figure 9. Root Certificate distribution.*
 
@@ -153,7 +153,7 @@ Okay, now let's see what the root certificate's role is when you open a website 
 - **Step 1:**During the TLS handshake, **the website sends its SSL certificate** issued by VeriSign.
 - **Step 2:** The browser has the VeriSign root certificate **pre-installed in its root store**. It uses the public key from that root certificate to check and verify the signature on the website’s certificate.
 
-![Certificate Validation Process (simplified)](../images/network-security/05-ssl-tls-certificates--10.svg)
+![Certificate Validation Process (simplified)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--10.svg)
 
 *Figure 10. Certificate Validation Process (simplified).*
 
@@ -167,7 +167,7 @@ Even though a root certificate is enough to build online trust, all well-known C
 
 We discussed earlier that CAs keep their private keys offline and in extremely secure vaults. But CAs need **to issue millions of certificates every year.** If the root key had to sign all of them, it would have to stay online nonstop and remain at constant risk. To avoid this, Certificate Authorities use intermediate CAs, as shown in the diagram below.
 
-![Intermediate CAs](../images/network-security/05-ssl-tls-certificates--11.svg)
+![Intermediate CAs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--11.svg)
 
 *Figure 11. Intermediate CAs.*
 
@@ -177,7 +177,7 @@ These intermediates CAs **handle the everyday signing work**, while the root key
 
 Now let's see how everything fits together. The Root CA hierarchy consists of more than one CA layer; the chain-of-trust changes, as shown in the diagram below. The websites now send their certificate signing requests (CSR) to an Intermediate CA, which signs them and issues the website certificate.
 
-![The chain of trust](../images/network-security/05-ssl-tls-certificates--12.svg)
+![The chain of trust](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--12.svg)
 
 *Figure 12. The chain of trust.*
 
@@ -192,7 +192,7 @@ So the flow is simple. The OS or browser includes the trusted roots. The website
 
 SSL/TLS certificates **are widely used in modern networking**. They help network devices trust each other without relying on passwords. A device presents its certificate, and the other side verifies it through the chain of trust, **proving the device is genuine**. This trust is then used to build secure tunnels in technologies like IPsec, SSL VPN, and SD-WAN. Once the identity is confirmed, the devices can create encrypted channels and exchange data safely, as shown in the diagram below.
 
-![SSL/TLS Certs in Networking](../images/network-security/05-ssl-tls-certificates--13.svg)
+![SSL/TLS Certs in Networking](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/05-ssl-tls-certificates--13.svg)
 
 *Figure 13. SSL/TLS Certs in Networking.*
 

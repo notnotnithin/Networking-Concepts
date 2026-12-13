@@ -12,7 +12,7 @@ In this lesson, we will walk through the key security concepts that CCNA student
 
 Let's explain what vulnerabilities are with a simple example everyone understands. Imagine**you have a house**, as the one shown below. In the context of your house, **vulnerabilities are the weak spots** that make it easier for someone—like a thief—to break in and steal something.
 
-![What are vulnarabilities?](../images/network-security/04-key-security-concepts--01.svg)
+![What are vulnarabilities?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--01.svg)
 
 *Figure 1. What are vulnarabilities?*
 
@@ -30,7 +30,7 @@ Basically, any place where someone could get in is a vulnerability. **It doesn�
 
 In the same way, in networking, weaknesses that attackers can exploit **are called vulnerabilities**. Every network has some. They can be technical, human, or even physical. The following diagram shows a list of the most common vulnerabilities that can be found in many networks out there (even if the network admins don't want to admit it).
 
-![Example of network vulnarabilities](../images/network-security/04-key-security-concepts--02.svg)
+![Example of network vulnarabilities](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--02.svg)
 
 *Figure 2. Example of network vulnarabilities.*
 
@@ -48,13 +48,13 @@ Let's see how the three terms fit together using our real-world example with you
 
 If the garage door is left unlocked (**vulnerability**) and a thief is walking by (**threat**), the moment he opens the door and walks in—that’s the **exploit**, as shown in the diagram below.
 
-![How o vulnerabilities, treats and exploits fit toghether.](../images/network-security/04-key-security-concepts--03.svg)
+![How o vulnerabilities, treats and exploits fit toghether.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--03.svg)
 
 *Figure 3. vulnerabilities, threats, and exploits example.*
 
 The same logic applies in networking. If a network device's SSH credentials are “admin/admin” and it is accessible over the Internet, the **vulnerability**is weak authentication. The **threat**is a bot scanning the web for open SSH ports. The **exploit**is the bot/hacker guessing the password and logging in, as shown in the diagram below.
 
-![Vulnerability+Treat=Exploit example](../images/network-security/04-key-security-concepts--04.svg)
+![Vulnerability+Treat=Exploit example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--04.svg)
 
 *Figure 4. Vulnerability plus Treat equals Exploit*
 
@@ -62,7 +62,7 @@ The same logic applies in networking. If a network device's SSH credentials are 
 
 Mitigation means reducing risk. You rarely remove a risk completely, but you can make it more complicated, or even not worth it for the attacker, as shown in the diagram below.
 
-![What are Mitigations?](../images/network-security/04-key-security-concepts--05.svg)
+![What are Mitigations?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--05.svg)
 
 *Figure 5. What are Mitigations?*
 
@@ -74,7 +74,7 @@ Mitigations can be technical, like firewalls, ACLs, VPNs, or encryption. They ca
 
 The following diagram shows mitigations in the networking context. The weaknesses and risks shown in Figure 4 above are mitigated by applying the following countermeasures.
 
-![Mitigation - network example](../images/network-security/04-key-security-concepts--06.svg)
+![Mitigation - network example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--06.svg)
 
 *Figure 6. Mitigation - network example.*
 
@@ -90,7 +90,7 @@ The examples that we have seen so far are very simple and straightforward. Howev
 
 Common Vulnerabilities and Exposures (CVE) is a public list that keeps track of known security problems in software and hardware. **Each issue gets a unique ID number**, called a CVE ID, which makes it easy for people and companies to talk about the same problem using the same name.
 
-![CVSS scores](../images/network-security/04-key-security-concepts--07.png)
+![CVSS scores](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/04-key-security-concepts--07.png)
 
 *Figure 7. CVSS scores.*
 

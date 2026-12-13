@@ -32,7 +32,7 @@ The network topology includes several locations. Some network devices are router
 
 The physical topology that we are going to use in this OSPF series is our standard CCNA one, which we have used in all real-world CCNA configuration and troubleshooting labs. If you follow the CCNA courses in order, you should already be familiar with it. However, if you start directly from the OSPF course, you can see the topology in the diagram below.
 
-![CCNA Topology - Physical View](../images/ospf/37-build-single-area-ospf-network--01.svg)
+![CCNA Topology - Physical View](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/37-build-single-area-ospf-network--01.svg)
 
 *Figure 1. CCNA Topology - Physical View.*
 
@@ -44,7 +44,7 @@ Also notice that some links are Layer 2 and some are Layer 3. **You cannot tell 
 
 To make things easier, let's also see the logical diagram. Pay attention to the difference between the physical and the logical topology, especially between R11, R21, R22, SW23, and SW24, as shown in the diagram below.
 
-![CCNA Topology - Logical View](../images/ospf/37-build-single-area-ospf-network--02.svg)
+![CCNA Topology - Logical View](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/37-build-single-area-ospf-network--02.svg)
 
 *Figure 2. CCNA Topology - Logical View.*
 
@@ -54,7 +54,7 @@ Notice that R11, R21, R22, SW23, and SW24 are in a shared segment - **VLAN30**, 
 
 The main task of this lab is **to enable OSPFv2 across the enterprise network**. The following network devices must participate in the OSPF routing. All OSPF-enabled interfaces must belong to Area 0, as highlighted in yellow in the diagram below. In the end, all LAN segments must be able to reach each other.
 
-![OSPFv2 Area 0 Topology View](../images/ospf/37-build-single-area-ospf-network--03.svg)
+![OSPFv2 Area 0 Topology View](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/37-build-single-area-ospf-network--03.svg)
 
 *Figure 3. OSPFv2 Area 0 Topology View.*
 
@@ -106,7 +106,7 @@ Ensure that the new Router IDs actually take effect. When you check the OSPF nei
 
 All internal LANs, highlighted in green, must be advertised into OSPF and be able to reach each other.
 
-![LAN segments view](../images/ospf/37-build-single-area-ospf-network--04.svg)
+![LAN segments view](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/37-build-single-area-ospf-network--04.svg)
 
 *Figure 4. LAN segments view.*
 

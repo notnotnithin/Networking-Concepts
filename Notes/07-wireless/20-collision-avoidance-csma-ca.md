@@ -14,13 +14,13 @@ In this lesson, we will discuss the algorithm that wireless devices use to do th
 
 The answer to this question is actually pretty simple - **because of interference**. All wireless devices inside a BSS **share the same medium** - a single RF channel based on the WiFI standard they use. When multiple devices transmit at the same time, they interfere with each other, and this interference becomes more likely as more wireless devices are added. For example, the following diagram shows two devices transmitting simultaneously on the same channel. What happens is that the two RF signals cancel each other out, and the access point receives corrupted data.
 
-![Simultaneous transmission resulting in a collision](../images/wireless/20-collision-avoidance-csma-ca--01.gif)
+![Simultaneous transmission resulting in a collision](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/20-collision-avoidance-csma-ca--01.gif)
 
 *Figure 1. Simultaneous transmission resulting in a collision.*
 
 It is basically the same effect that happens in an Ethernet LAN that is a single collision domain. Recall that all devices connected to a hub are in the same collision domain. To use the media effectively, all hosts must operate in half-duplex mode, which means **they can't send and receive data at the same time**.
 
-![A hub connecting four hosts.](../images/wireless/11-understanding-wireless-lans--04.svg)
+![A hub connecting four hosts.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--04.svg)
 
 *Figure 2. A hub connecting four hosts.*
 
@@ -28,7 +28,7 @@ A refresher: a hub is a basic network device that operates at Layer 1 (Physical 
 
 The same effect happens when multiple people try to speak at the same time, as shown in the diagram below. Since voice is also a wave, the voice waves of all people collide, creating noise instead of clear speech. Nobody understands what is being said.
 
-![Four people speaking simultaneously.](../images/wireless/11-understanding-wireless-lans--05.svg)
+![Four people speaking simultaneously.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/11-understanding-wireless-lans--05.svg)
 
 *Figure 3. Four people speaking simultaneously.*
 
@@ -71,13 +71,13 @@ Wireless devices use two methods to check if the transmission medium (the wirele
 - **Physical Carrier Sense (Clear Channel Assessment - CCA)** - The first method is physical carrier sense, also known as Clear Channel Assessment (CCA). When a wireless device is not transmitting, it listens to the channel for other transmissions. If it detects a signal, it assumes the channel is busy. High-bandwidth Wi-Fi devices, like those using 802.11n or 802.11ac, must check multiple channels at once. If a frame is overheard and contains the device’s MAC address, it processes the frame. If not, it still recognizes that the channel is in use.
 - **Virtual Carrier Sense (Network Allocation Vector - NAV)** - The second method is virtual carrier sense, which relies on the Network Allocation Vector (NAV). Every transmitted frame **includes a duration** value that tells other devices how long the channel will be occupied. Devices that overhear the frame store this value in their NAV timer and wait until it reaches zero before attempting to transmit.
 
-![802.11 Frame Duration field.](../images/wireless/20-collision-avoidance-csma-ca--04.svg)
+![802.11 Frame Duration field.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/20-collision-avoidance-csma-ca--04.svg)
 
 *Figure 4. 802.11 Frame Duration field.*
 
 Basically, the duration value tells other devices how long it will take to transmit the frame and **reserves the channel** for that amount. When the device detects a frame on the channel, it reads the Duration value and updates its NAV timer. A device can only attempt to send data once its NAV timer reaches zero. However, this process is not as simple as it seems. If multiple devices **detect that the channel is free at the same time**, they may all try to transmit simultaneously, leading to collisions, as shown below.
 
-![Figure 5. Two devices detect that the channel is free at the same time.](../images/wireless/20-collision-avoidance-csma-ca--05.svg)
+![Figure 5. Two devices detect that the channel is free at the same time.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/20-collision-avoidance-csma-ca--05.svg)
 
 *Figure 5. Two devices detect that the channel is free at the same time.*
 
@@ -89,7 +89,7 @@ We have discussed multiple times that wired and wireless networks handle collisi
 
 Mobile clients avoid collisions by using **a back-off timer**. When a client wants to transmit, it selects a random number of timeslots between 0 and 31 as a back-off timer. This helps reduce the chance of multiple clients transmitting at the same time. Only when the NAV and the backoff timers expire to zero, the client can compete for airtime. The following diagram shows an example of this concept with three clients transmitting 802.11 frames on the same channel.
 
-![Avoiding collisions with backoff time](../images/wireless/20-collision-avoidance-csma-ca--06.svg)
+![Avoiding collisions with backoff time](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/20-collision-avoidance-csma-ca--06.svg)
 
 *Figure 6. Avoiding collisions with backoff time (simplified).*
 

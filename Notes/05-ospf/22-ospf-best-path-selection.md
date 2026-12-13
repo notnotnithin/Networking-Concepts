@@ -19,7 +19,7 @@ Let's start with the process of finding the best loop-free paths for all known s
 
 First, for proper context, recall that all routers within an area achieve an identical topology view (identical LSDB) by flooding LSAs Type 1 and 2. These two LSA types are enough for all routers inside the area to construct the area's topology, find all known subnets, and calculate the best path to each subnet.
 
-![The SPF algorithm.](../images/ospf/22-ospf-best-path-selection--01.svg)
+![The SPF algorithm.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--01.svg)
 
 *Figure 1. The SPF algorithm.*
 
@@ -31,7 +31,7 @@ The process of finding and selecting the best route to a subnet inside an area c
 
 For example, the following diagram shows a small area with three routers, their interface numbers, and the OSPF cost. Let's walk through the steps R1's SPF algorithm takes to determine the best path to reach subnet 10.1.1.0/24.
 
-![OSPF IA Route](../images/ospf/22-ospf-best-path-selection--02.svg)
+![OSPF IA Route](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--02.svg)
 
 *Figure 2. OSPF IA Route.*
 
@@ -43,13 +43,13 @@ For example, the following diagram shows a small area with three routers, their 
 
 The following diagram summarizes the process of determining the best route to a subnet inside an area. The process is fairly simple, even from a human perspective. If you know the costs of each interface along the path, you can easily figure out which route is the best.
 
-![Intra-Area Best Route Calculation](../images/ospf/22-ospf-best-path-selection--03.svg)
+![Intra-Area Best Route Calculation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--03.svg)
 
 *Figure 3. Intra-Area Best Route Calculation.*
 
 Notice something important that is confusing for CCNA candidates - the SPF algorithm uses the cost of ****the outgoing interfaces**** toward the destination subnet, including the cost of the interface that connects to the subnet. The logic is illustrated in the following diagram.
 
-![Adding cost logic.](../images/ospf/22-ospf-best-path-selection--04.svg)
+![Adding cost logic.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--04.svg)
 
 *Figure 4. Adding cost logic.*
 
@@ -68,7 +68,7 @@ Recall two essential properties of the multi-area design that we are going to us
 
 The routers in Area 1 don't have any topology information about other areas because the ABRs do not flood LSAs Type 1 and 2 from one area into another, as shown in the diagram below.
 
-![Inter-Area Best Route Calculation.](../images/ospf/22-ospf-best-path-selection--05.svg)
+![Inter-Area Best Route Calculation.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--05.svg)
 
 *Figure 5. Inter-Area Best Route Calculation.*
 
@@ -82,7 +82,7 @@ The process of **calculating the total OSPF cost to a subnet in another area** i
 
 Let's review an example to fully understand this process. The following diagram shows that subnet 10.0.0.0/24 is in Area 0. Let's see how router R1 applies the process of selecting the best path to 10.0.0.0/24.
 
-![Inter Area Cost Calculation Logic](../images/ospf/22-ospf-best-path-selection--06.svg)
+![Inter Area Cost Calculation Logic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--06.svg)
 
 *Figure 6. Inter-Area Cost Calculation Logic.*
 
@@ -194,7 +194,7 @@ Now, let's examine the use case when both intra-area (O) and inter-area (O IA) r
 
 When a router has both O and O IA routes for the same destination subnet, **a special rule takes precedence over the total cost comparison** that it usually does when choosing the best path. Let's examine the following example.
 
-![ABR1 has both O and O IA routes to 10.0.0.0/24](../images/ospf/22-ospf-best-path-selection--07.svg)
+![ABR1 has both O and O IA routes to 10.0.0.0/24](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/22-ospf-best-path-selection--07.svg)
 
 *Figure 7. ABR1 has both O and O IA routes to 10.0.0.0/24.*
 

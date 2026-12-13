@@ -17,7 +17,7 @@ Let's start with the theory behind this concept and then walk through the differ
 
 The following diagram shows the 802.11 frame header. It contains four address fields highlighted in yellow. Notice that **they have generic names**: Address1, Address2, Address3 and Address4. They are not listed as "Source MAC" and "Destination MAC," as in the standard 802.3 Ethernet header. But why do you think the fields don't have pre-defined names and use generic ones instead?
 
-![802.11 frame header format](../images/wireless/19-802-11-frame-addressing--01.svg)
+![802.11 frame header format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/19-802-11-frame-addressing--01.svg)
 
 *Figure 1. 802.11 frame header format.*
 
@@ -42,7 +42,7 @@ Sometimes, frames need to pass through an intermediate wireless device before re
 
 Remembering when and how each of the four address fields is used is not an easy task. If you are not specializing in wireless networks, you don't need to memorize everything. It is enough to simply remember that there is a significant difference between 802.11 and 802.3 frames. However, the wireless 802.11 addressing may sometimes appear on the CCNA/CCNP/CCIE exams.
 
-![802.11 frame header direction and addressing](../images/wireless/19-802-11-frame-addressing--02.svg)
+![802.11 frame header direction and addressing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/19-802-11-frame-addressing--02.svg)
 
 *Table 1. 802.11 frame header direction and addressing.*
 
@@ -54,7 +54,7 @@ Rows 1 and 4 in the table are used relatively rarely. Row 1 is for control/manag
 
 Let's now see some practical examples. The following diagram shows a simple topology where a wireless client sends data to a wired client in the same VLAN.
 
-![802.11 addressing example](../images/wireless/19-802-11-frame-addressing--03.svg)
+![802.11 addressing example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/19-802-11-frame-addressing--03.svg)
 
 *Figure 2. 802.11 addressing example.*
 

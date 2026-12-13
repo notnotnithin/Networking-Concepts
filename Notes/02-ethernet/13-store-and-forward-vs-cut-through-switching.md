@@ -15,7 +15,7 @@ As we learned in the previous lesson, the first step in switches' operational lo
 
 Both switching modes base their forwarding decisions on the destination MAC address of the Ethernet frames. They also learn MAC addresses and build their MAC tables as they examine the source MAC address (SMAC) fields in the Ethernet header as frames are being forwarded. These switching modes differ in how much of the frame must be received and examined by the switch before the frame start being forwarded out the egress port.
 
-![Switching Modes based on Frame Bytes Received](../images/ethernet/13-store-and-forward-vs-cut-through-switching--01.png)
+![Switching Modes based on Frame Bytes Received](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/13-store-and-forward-vs-cut-through-switching--01.png)
 
 *Figure 1. Switching Modes based on Frame Bytes Received*
 
@@ -27,7 +27,7 @@ Historically, the first widely used forwarding method at the Ethernet layer was 
 
 This method creates higher latency than the other three and discards frames smaller than 64 bytes(runts) and larger than 1518 bytes (giants) by default.
 
-![Example of Store-and-Forward Swtiching Mode](../images/ethernet/13-store-and-forward-vs-cut-through-switching--02.gif)
+![Example of Store-and-Forward Swtiching Mode](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/13-store-and-forward-vs-cut-through-switching--02.gif)
 
 *Figure 2. Example of Store-and-Forward Switching Mode*
 
@@ -45,7 +45,7 @@ Switches operating in this mode must receive and examine the first 64 bytes of t
 
 A cut-through switch can**make a forwarding decision as soon as it gets the destination MAC address** of the frame, which means it needs only the first 6 bytes. It does not have to wait for the rest of the Ethernet frame to make its forwarding decision. An example of this behavior is shown in Figure 3.
 
-![Example of Cut-Through Swtiching Mode](../images/ethernet/13-store-and-forward-vs-cut-through-switching--03.gif)
+![Example of Cut-Through Swtiching Mode](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/13-store-and-forward-vs-cut-through-switching--03.gif)
 
 *Figure 3. Example of Cut-Through Switching Mode*
 

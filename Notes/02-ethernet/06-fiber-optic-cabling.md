@@ -8,7 +8,7 @@
 
 Fiber-optic cabling is widely used for high-speed Ethernet links over relatively long distances. It uses glass or plastic fiber as a medium through which light is "guided" to the other end of the link. The fiber-optic cable itself has several layers made from different materials and having different functions. The most important layer is the **core**, which is the very center of the cable. A light source, called transmitter or Tx, shines a light into the core. The core itself is surrounded by optical material called the **cladding**that keeps the light in the core using an optical technique called *total internal reflection*. Together the **cladding**and **core** create the environment to allow transmission of light over the cable.
 
-![Fiber Optic Cable Components](../images/ethernet/06-fiber-optic-cabling--01.png)
+![Fiber Optic Cable Components](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--01.png)
 
 *Figure 1. Fiber Optic Cable Components*
 
@@ -18,7 +18,7 @@ Figure 1 shows a simplified view of typical fiber-optic components. You can see 
 
 Figure 2 shows the difference in the diameter of the core between the two types. Typically, the core of single-mode fiber is up to five times smaller than the core of multimode fiber optic.
 
-![Optical Fiber Core Diameters](../images/ethernet/06-fiber-optic-cabling--02.png)
+![Optical Fiber Core Diameters](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--02.png)
 
 *Figure 2. Optical Fiber Core Diameters*
 
@@ -28,7 +28,7 @@ Of course, there are other differences between the two types, which we are going
 
 Due to its bigger core, some of the light beams may travel a direct route, whereas others bounce off the cladding as shown in Figure 3. These alternate paths cause the different groups of light beams, referred to as modes, to arrive separately at the end of the link. Because of this, the strength of the light is reduced over long distances.
 
-![Multi-Mode Fiber Optics](../images/ethernet/06-fiber-optic-cabling--03.gif)
+![Multi-Mode Fiber Optics](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--03.gif)
 
 *Figure 3. Multi-Mode Fiber Optics*
 
@@ -40,7 +40,7 @@ Due to the large core size of multimode fiber, some low-cost light sources like 
 
 Single-mode fiber cables have up to 5 times smaller diametral core than the multi-mode cables. It allows only one mode of light to propagate through the core as shown in Figure 4. Because of this, the number of light reflections is lower than of multimode fiber, so the signal can travel further.
 
-![Single-Mode Fiber Optics (SMF)](../images/ethernet/06-fiber-optic-cabling--04.gif)
+![Single-Mode Fiber Optics (SMF)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--04.gif)
 
 *Figure 4. Single-Mode Fiber Optics (SMF)*
 
@@ -52,7 +52,7 @@ Single-mode fiber typically uses a laser or laser diodes to emit light into the 
 
 A typical Ethernet link with fiber needs two fiber cables, one for each direction, and two transceiver modules such as SFP or SFP+, as shown in Figure 5. Note that the transmitting end on one device connects to a cable that connects to receiving end on the other device and vice versa with the other cable. This concept is particularly important to know when the connection is not a direct cable between two devices but goes via structured cabling systems such as Optical Distribution Frames (ODF).
 
-![Fiber-optic Ethernet link with Tx connect to Rx on each cable](../images/ethernet/06-fiber-optic-cabling--05.gif)
+![Fiber-optic Ethernet link with Tx connect to Rx on each cable](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--05.gif)
 
 *Figure 5. Ethernet link with two Fiber Cables with Tx Connected to Rx on Each Cable*
 
@@ -66,7 +66,7 @@ Although both types of optics are widely used, the differences between single-mo
 
 Single-mode cables are coated with yellow outer sheath, and multimode cables are coated either with orange or aqua jacket.
 
-![Color sheath of fiber cables](../images/ethernet/06-fiber-optic-cabling--06.png)
+![Color sheath of fiber cables](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--06.png)
 
 *Figure 6. Color sheath of fiber cables*
 

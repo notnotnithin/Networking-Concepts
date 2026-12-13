@@ -12,7 +12,7 @@ In this lesson, we begin our discussion of the Common Spanning Tree algorithm. W
 
 Before we begin our detailed discussion on the spanning-tree algorithm, let's first clear something that might confuse some people. You will very often find the term "Bridge" when you read about the Spanning Tree Protocol (STP). That's because the protocol was created before Ethernet switches existed. Back then, networks used bridges instead of switches. That’s why terms like Bridge-Priority and Bridge-ID are used instead of Switch-Priority and Switch-ID. In the context of STP, **Bridge and Switch mean the same thing** and can be used interchangeably.
 
-![STP and the term bridge](../images/spanning-tree/07-the-spanning-tree-algorithm--01.svg)
+![STP and the term bridge](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--01.svg)
 
 *Figure 1. STP and the term bridge.*
 
@@ -24,7 +24,7 @@ Let's start with the very basic question that will provide us with context on ho
 
 The name basically explains the protocol's logic. A tree's branches naturally grow in a way that they do not form loops; **each branch extends outward from the root** and then further divides into smaller branches, creating a clear, hierarchical structure. This loop-free nature ensures that water flows efficiently from the roots to the leaves without looping backward.
 
-![STP and a Tree](../images/spanning-tree/07-the-spanning-tree-algorithm--02.svg)
+![STP and a Tree](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--02.svg)
 
 *Figure 2. STP and a Tree.*
 
@@ -46,7 +46,7 @@ The STP algorithm starts by electing a Root Bridge—the switch that will be the
 
 To understand the STP election process, you must first understand the STP messages and the information being exchanged. Within the STP process, each switch has **a unique **Bridge ID** (BID)**, which is an 8-byte value. The BID is made of a 2-byte priority value, which is 32768 by default, and the switch's MAC address, as shown in the diagram below.
 
-![Spanning-Tree Bridge ID](../images/spanning-tree/07-the-spanning-tree-algorithm--03.svg)
+![Spanning-Tree Bridge ID](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--03.svg)
 
 *Figure 3. Spanning-Tree Bridge ID.*
 
@@ -79,7 +79,7 @@ When two switches have the same bridge priority, the one with the lower MAC addr
 
 Before we move on, let's clear up something important. In this part of the STP course, we discuss the original IEEE 802.1d spanning-tree protocol that was developed back in the 1990s, referred to as the Common Spanning Tree (CST). However, modern Cisco switches don't support CST anymore. If you check the BID of a switch now, the BID will look slightly different. Modern Cisco switches support only Per-VLAN STP (PVST). That's why when you log on a modern switch, the BID is made up of three components: **Priority Value + Extended System ID + MAC address**, as shown in the diagram below.
 
-![The BID component of PVST](../images/spanning-tree/07-the-spanning-tree-algorithm--04.svg)
+![The BID component of PVST](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--04.svg)
 
 *Figure 4. The BID component of PVST.*
 
@@ -98,7 +98,7 @@ Notice that the VLAN number is added to the configured priority value: VLAN 1 (3
 
 The STP process uses special messages called **bridge protocol data units (BPDUs)** to share information between switches. The most common type is the "Hello" BPDU, which contains important details, including the BID of the switch that was sent. Technically, the BPDU type is Configuration, but since switches send it to discover each other, it is referred to as "Hello." This helps switches identify the sender and determine the network's structure.
 
-![STP IEEE BPDU](../images/spanning-tree/07-the-spanning-tree-algorithm--05.svg)
+![STP IEEE BPDU](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--05.svg)
 
 *Figure 5. STP IEEE BPDU.*
 
@@ -111,7 +111,7 @@ The BPDU includes essential information used in the Root Bridge election process
 
 The following screenshot shows a traffic capture of a BPDU sent between two Cisco switches in Vlan 1. Notice the information highlighted in red and compare it to the diagram above.
 
-![BPDU example](../images/spanning-tree/07-the-spanning-tree-algorithm--06.png)
+![BPDU example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--06.png)
 
 *Figure 6. BPDU example.*
 
@@ -121,7 +121,7 @@ Now, let's see how this information is used by the switches to elect which one w
 
 When a switch is first powered on, **it assumes that it is the root bridge**and sets its own BID as the Root BID. It sends Hello BPDUs advertising itself as the root bridge, as shown in the diagram below.
 
-![Root Bridge Election](../images/spanning-tree/07-the-spanning-tree-algorithm--07.svg)
+![Root Bridge Election](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--07.svg)
 
 *Figure 7. Root Bridge Election.*
 
@@ -138,7 +138,7 @@ As switches receive BPDUs from other switches, they compare the root ID in the B
 
 Notice that once a switch updates its Root BID to reflect a new root bridge, **all BPDU frames it sends will include the new root BID**. This allows downstream switches to learn the Root Bridge ID. For instance, our example topology has only three switches. But if more switches were connected to SW2 or SW3, they would have learned the Root BID from the BPDUs of SW2 and SW3.
 
-![Root Bridge Election, step 2](../images/spanning-tree/07-the-spanning-tree-algorithm--08.svg)
+![Root Bridge Election, step 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/07-the-spanning-tree-algorithm--08.svg)
 
 *Figure 8. Root Bridge Election, step 2.*
 

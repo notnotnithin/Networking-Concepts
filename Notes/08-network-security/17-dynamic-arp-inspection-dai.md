@@ -18,7 +18,7 @@ ARP is a fundamental protocol in Ethernet networks, and **every network engineer
 
 In short, ARP maps a network layer address (IPv4 address) to a data link layer hardware address (MAC address), as shown in the diagram below.
 
-![An ARP request for 10.1.1.2](../images/network-security/17-dynamic-arp-inspection-dai--01.svg)
+![An ARP request for 10.1.1.2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--01.svg)
 
 *Figure 1. An ARP request for 10.1.1.2.*
 
@@ -29,7 +29,7 @@ In the example, a user has instructed PC1 to ping PC2 by typing the command show
 
 That's where ARP comes in. PC1 uses ARP to send a request "*Who has 10.1.1.2?*" as shown in the diagram above. The request is a broadcast and is sent **to all devices on the local network**. When PC2 gets the ARP request, it replies, “*Me, here is my MAC address*”, as shown in the diagram below.
 
-![An ARP reply to 10.1.1.1](../images/network-security/17-dynamic-arp-inspection-dai--02.svg)
+![An ARP reply to 10.1.1.1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--02.svg)
 
 *Figure 2. An ARP reply to 10.1.1.1.*
 
@@ -43,7 +43,7 @@ A host broadcasts “*Who has 10.1.1.2?*” **and any device can reply**. The ho
 
 Attackers can **easily abuse the fact that ARP has no built-in security** using a technique called ARP poisoning. Here’s how it works:
 
-![What is ARP poisoning?](../images/network-security/17-dynamic-arp-inspection-dai--03.gif)
+![What is ARP poisoning?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--03.gif)
 
 *Figure 3. What is ARP poisoning?*
 
@@ -54,7 +54,7 @@ Attackers can **easily abuse the fact that ARP has no built-in security** using 
 
 **None of this requires any deep cybersecurity skills**—just the right tool and Layer 2 access. Traditional Layer 3 security features, such as ACLs and firewalls, won’t stop this because the attack happens before routing, inside the local network. In the end, PC1's traffic destined for the Internet goes to the attacker, as shown in the diagram below.
 
-![ARP Man In the Middle (MitM) attack](../images/network-security/17-dynamic-arp-inspection-dai--04.gif)
+![ARP Man In the Middle (MitM) attack](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--04.gif)
 
 *Figure 4. ARP Man In the Middle (MitM) attack.*
 
@@ -66,7 +66,7 @@ DAI is a Layer 2 security feature on switches that inspects ARP packets and perm
 
 DAI operates **together with DHCP snooping**. For example, let's look at the diagram below. The DHCP server assigns IPs to hosts in the 10.1.1.0/24 network. Switch SW1 has DHCP snooping enabled, so it monitors DHCP messages and builds its own table that records which hosts received which IP addresses on which port. **This is the source of truth that DAI uses**.
 
-![DHCP Snooping](../images/network-security/17-dynamic-arp-inspection-dai--05.svg)
+![DHCP Snooping](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--05.svg)
 
 *Figure 5. DHCP Snooping.*
 
@@ -74,7 +74,7 @@ Having the DHCP snooping table, the switch can cross-check if an ARP reply comes
 
 PC1 asks, "Who has 10.1.1.2?". The attacker replies with "Me, 10.1.1.2 is at EEE.". However, SW1 cross-checks according to its DHCP Snooping table, 10.1.1.2 is connected to Gi1/0/5 and has MAC address BBB. Therefore, SW1 knows that the ARP reply on Gi1/0/3 is fake and drops it, as shown in the diagram below.
 
-![Figure 5. How does Dynamic ARP Inspection (DAI) work?](../images/network-security/17-dynamic-arp-inspection-dai--06.svg)
+![Figure 5. How does Dynamic ARP Inspection (DAI) work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--06.svg)
 
 *Figure 6. How does Dynamic ARP Inspection (DAI) work?*
 
@@ -89,7 +89,7 @@ Let's start with the most fundamental part of the feature:
 
 Therefore, it is essential to understand that Dynamic ARP inspection makes sense only in environments where IP addresses are assigned dynamically using DHCP and DHCP snooping is enabled throughout, as shown in the dependency graph below.
 
-![DAI dependencies](../images/network-security/17-dynamic-arp-inspection-dai--07.svg)
+![DAI dependencies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--07.svg)
 
 *Figure 7. DAI dependencies.*
 
@@ -108,7 +108,7 @@ DAI also does some additional work. It checks for sanity, including invalid ARP 
 
 Now, let's go through a configuration example to see how we configure and verify the feature on Cisco Catalyst switches. We are going to use the topology shown in the diagram below.
 
-![DAI lab configuration topology](../images/network-security/17-dynamic-arp-inspection-dai--08.svg)
+![DAI lab configuration topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/17-dynamic-arp-inspection-dai--08.svg)
 
 *Figure 8. DAI lab configuration topology.*
 

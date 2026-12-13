@@ -12,7 +12,7 @@ In this lesson, we will learn about *modulation*, a technique used to send data 
 
 So far, in this section, we've only talked about the basic characteristics of wireless signals. These RF signals are simple waves called sine waves. **A sine wave does not carry any data**because its frequency, amplitude, and phase are steady and predictable, as shown in the diagram below.
 
-![Why do we need modulation?](../images/wireless/05-sending-data-over-rf-signals--01.svg)
+![Why do we need modulation?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--01.svg)
 
 *Figure 1. Why do we need modulation?*
 
@@ -22,7 +22,7 @@ To send any data over an RF signal, we must use a technique called *modulation*.
 - **Frequency**is how often the signal repeats.
 - **Phase**is the point in the signal's cycle at a given time.
 
-![What is modulation?](../images/wireless/05-sending-data-over-rf-signals--02.svg)
+![What is modulation?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--02.svg)
 
 *Figure 2. What is modulation?*
 
@@ -36,13 +36,13 @@ Analog modulation is a technique for sending a continuous signal with informatio
 
 Amplitude modulation (AM) is a technique for transmitting information by varying the strength (amplitude) of a carrier signal in proportion to the information signal, such as audio, as shown in the diagram below.
 
-![Amplitude modulation (AM)](../images/wireless/05-sending-data-over-rf-signals--03.svg)
+![Amplitude modulation (AM)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--03.svg)
 
 *Figure 3. Amplitude modulation (AM).*
 
 Essentially, the carrier signal's amplitude changes to match the peaks and troughs of the audio signal, allowing the audio to be sent over long distances via radio waves. Then, at the receiving end, the incoming carrier signal can be demodulated using the same logic, and the original audio signal can be decoded, as shown in the diagram below.
 
-![Figure 2. Amplitude demodulation (AM).](../images/wireless/05-sending-data-over-rf-signals--04.svg)
+![Figure 2. Amplitude demodulation (AM).](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--04.svg)
 
 *Figure 4. Amplitude demodulation (AM).*
 
@@ -60,19 +60,19 @@ Although amplitude (AM) modulation is not as widely used anymore, it is still ut
 
 Frequency modulation (FM) is another technique for imposing data on a carrier frequency, as shown in the diagram below. An oscillator creates a carrier signal, which is then sent to the frequency modulator along with the audio signal. The modulator creates a frequency-modulated signal by changing the frequency of the carrier signal up or down based on the strength of the audio signal at any given moment.
 
-![Frequency Modulation (FM)](../images/wireless/05-sending-data-over-rf-signals--05.svg)
+![Frequency Modulation (FM)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--05.svg)
 
 *Figure 5. Frequency Modulation (FM).*
 
 When an FM carrier wave is modulated by an information signal, its frequency changes based on the amplitude of the information signal at that moment. This change in frequency is called **frequency deviation** and is shown in the diagram below.
 
-![Frequency deviation](../images/wireless/05-sending-data-over-rf-signals--06.svg)
+![Frequency deviation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--06.svg)
 
 *Figure 6. Frequency deviation.*
 
 At the receiving end, the incoming RF signal is demodulated using the same logic, and the original audio signal is extracted, as shown in the diagram below.
 
-![Frequency Demodulation](../images/wireless/05-sending-data-over-rf-signals--07.svg)
+![Frequency Demodulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--07.svg)
 
 *Figure 7. Frequency Demodulation.*
 
@@ -94,13 +94,13 @@ Binary Phase Shift Keying (BPSK) is a digital modulation technique where **the p
 
 An oscillator creates a carrier signal, which is then sent to the PSK modulator along with the binary sequence. The modulator creates a phase-modulated signal by changing the phase of the carrier wave by 180o every time the binary sequence changes from 0->1 or 1->0, as shown in the diagram below.
 
-![BPSK modulation](../images/wireless/05-sending-data-over-rf-signals--08.svg)
+![BPSK modulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--08.svg)
 
 *Figure 8. BPSK modulation.*
 
 When the data switches between 0 and 1, the phase of the carrier signal flips. This helps the receiver understand the transmitted message by detecting phase changes. Using this logic, the receiver can demodulate the binary sequence, as shown in the diagram below.
 
-![BPSK demodulation](../images/wireless/05-sending-data-over-rf-signals--09.svg)
+![BPSK demodulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--09.svg)
 
 *Figure 9. BPSK demodulation.*
 
@@ -112,7 +112,7 @@ BPSK encodes and interprets one bit per one-phase shift. However, there is no re
 
 In QPSK, the signal can shift **to one of four different phase angles** (0°, 90°, 180°, or 270°), meaning each change represents **two bits of data**, as shown in the diagram below. This is referred to as "*two bits per symbol*."
 
-![DQPSK modulation](../images/wireless/05-sending-data-over-rf-signals--10.svg)
+![DQPSK modulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/05-sending-data-over-rf-signals--10.svg)
 
 *Figure 10. DQPSK modulation.*
 

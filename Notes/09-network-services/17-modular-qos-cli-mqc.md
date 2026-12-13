@@ -14,7 +14,7 @@ QoS is not a single tool or feature. It is a set of tools and capabilities that 
 
 Over time, the number of QoS commands grew to the point that **managing QoS configurations became increasingly complex** and unpractical. To address this issue, Cisco developed the Modular QoS CLI (MQC) framework, standardizing the QoS configuration commands on routers and switches.
 
-![Cisco Modular QoS CLI (MQC)](../images/network-services/17-modular-qos-cli-mqc--01.svg)
+![Cisco Modular QoS CLI (MQC)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/17-modular-qos-cli-mqc--01.svg)
 
 *Figure 1. Cisco Modular QoS CLI (MQC).*
 
@@ -30,7 +30,7 @@ Now, let's zoom into each step and examine it in more detail.
 
 The class-map command **matches traffic into a traffic class**. A class-map has three elements: a human-defined name, a series of one or more match statements, and a parameter (match-all or match-any) that tells the class-map how to evaluate the match statements. The following diagram shows examples of traffic classes.
 
-![Two class-maps](../images/network-services/17-modular-qos-cli-mqc--02.svg)
+![Two class-maps](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/17-modular-qos-cli-mqc--02.svg)
 
 *Figure 2. Two class-maps.*
 
@@ -67,7 +67,7 @@ The difference between match-any and match-all lies in how conditions are evalua
 
 For example, a packet must match all three statements to match the class map named VOIP-TRAFFIC shown below. It must come via interface Gi0/0/1 in Vlan 50 and match access-list RTP to match the class. A packet that matches only one or two statements won't match the class.
 
-![Match-all vs Match-any](../images/network-services/17-modular-qos-cli-mqc--03.svg)
+![Match-all vs Match-any](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/17-modular-qos-cli-mqc--03.svg)
 
 *Figure 3. Match-all vs Match-any.*
 
@@ -107,7 +107,7 @@ Remember that if you don’t specify either match-any or match-all when creating
 
 The policy-map command**associates class maps with specific actions**, like marking, policing, shaping, queuing, or dropping traffic, as shown in the diagram below.
 
-![Policy-map](../images/network-services/17-modular-qos-cli-mqc--04.svg)
+![Policy-map](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/17-modular-qos-cli-mqc--04.svg)
 
 *Figure 4. Policy-map.*
 

@@ -14,7 +14,7 @@ This lesson provides a step-by-step lab guide on how to manually calculate a spa
 
 For this lab example, we are going to use the network topology shown in the diagram below. It has five switches interconnected with multiple redundant links. Notice that some of the links are FastEthernet, while others are GigabitEthernet (hence the speeds 100Mbps and 1Gbps).
 
-![Lab topology](../images/spanning-tree/11-lab-manual-stp-computation--01.svg)
+![Lab topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--01.svg)
 
 *Figure 1. Lab initial topology.*
 
@@ -42,7 +42,7 @@ The Bridge ID is made of two parts: the bridge priority and the MAC address. Low
 
 In our instance, let's first compare the priorities of all switches. It is obvious that SW2 and SW4 have lower priorities than the other switches: 28673. However, only one can become the root, so let's compare the second part of their bridge IDs. It is obvious that SW4's MAC address is lower than SW2's. Therefore, SW4 becomes the Root Bridge, as shown in the diagram below.
 
-![Step 1. Identifying the root switch](../images/spanning-tree/11-lab-manual-stp-computation--02.svg)
+![Step 1. Identifying the root switch](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--02.svg)
 
 *Figure 2. dentifying the root switch.*
 
@@ -52,7 +52,7 @@ Some people find it hard to compare MAC addresses. However, it is pretty simple.
 
 The next step in the process is identifying the cost of each link in the topology. This is required because the STP process uses the link costs to calculate the best paths to the root from each switch's perspective.
 
-![Step 2. Identifying port costs](../images/spanning-tree/11-lab-manual-stp-computation--03.svg)
+![Step 2. Identifying port costs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--03.svg)
 
 *Figure 3. Identifying port costs.*
 
@@ -81,7 +81,7 @@ Since 8 is less than 19, the switch chooses the two 1 Gbps links as the best pat
 
 The next step in the STP process is selecting the root ports. Each switch has **only one root port** at any given time—the port with the lowest cost to the root bridge. Let's walk through the process from each switch's perspective.
 
-![Selecing root ports](../images/spanning-tree/11-lab-manual-stp-computation--04.svg)
+![Selecing root ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--04.svg)
 
 *Figure 4. Selecing root ports.*
 
@@ -97,13 +97,13 @@ On the diagram above, you can see each root port labeled with "RP".
 
 Once each switch has selected a root port, it initially assumes **all other ports are designated ports**, as shown in the diagram below. A designated port is allowed to forward BPDUs and send/receive traffic.
 
-![Step 4. Selecting Designated ports](../images/spanning-tree/11-lab-manual-stp-computation--05.svg)
+![Step 4. Selecting Designated ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--05.svg)
 
 *Figure 5. Selecting Designated ports.*
 
 However, the spanning tree process allows **only one designated port per segment** (per link). If two switches are connected on their designated ports, one of those ports must be set to a blocking state to prevent a forwarding loop, as shown in the diagram below.
 
-![Designated port combinations](../images/spanning-tree/11-lab-manual-stp-computation--06.svg)
+![Designated port combinations](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--06.svg)
 
 *Figure 6. Designated port combinations.*
 
@@ -114,7 +114,7 @@ When deciding which ports to block between two switches connected on their DP po
 - First, the switch with the lower path cost to the root bridge gets to forward traffic and becomes the designated port (DP). The other side of the link is blocked.
 - If both switches have the same path cost to the root, STP compares other values to break the tie, as shown below.
 
-![STP port selection algorithm](../images/spanning-tree/08-spanning-tree-port-roles--06.svg)
+![STP port selection algorithm](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--06.svg)
 
 *Figure 7. STP port selection algorithm.*
 
@@ -128,13 +128,13 @@ Okay, let's see how the final topology will look after the STP selects all DP po
 
 The last step that STP performs is to block all ports that are not selected as either root or designated role. The following diagram shows how the STP topology looks like after the protocol fully converges.
 
-![Identifying blocking ports](../images/spanning-tree/11-lab-manual-stp-computation--08.svg)
+![Identifying blocking ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--08.svg)
 
 *Figure 8. Identifying blocking ports.*
 
 Notice that every switch has only one root port and that there is only one designated port per link. The following diagram shows the loop-free topology that the STP protocol computed (and you as well).
 
-![Converged STP loop-free toology](../images/spanning-tree/11-lab-manual-stp-computation--09.svg)
+![Converged STP loop-free toology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/11-lab-manual-stp-computation--09.svg)
 
 *Figure 9. Converged STP loop-free toology.*
 

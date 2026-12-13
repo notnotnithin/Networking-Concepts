@@ -8,7 +8,7 @@
 
 This lesson explains what IP subnetting is through a visual example. Suppose a company has a block of 256 public IP addresses provided by the local service provider.
 
-![A block of 256 addresses](../images/ip-subnetting/05-what-is-subnetting--01.svg)
+![A block of 256 addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/05-what-is-subnetting--01.svg)
 
 *Figure 1. Company's block of 256 addresses*
 
@@ -16,7 +16,7 @@ The IP address block is 37.1.1.0 255.255.255.0, written in slash notation as 37.
 
 The company has four offices with 50 users each. As a network engineer, you are tasked to divide the company's public IP address block 37.1.1.0/24 into four subnets with at least 50 usable IP addresses and assign a subnet to each office. Figure 2 illustrates the requirements.
 
-![Figure 1. Subnetting based on the number of hosts - Example 1](../images/ip-subnetting/05-what-is-subnetting--02.svg)
+![Figure 1. Subnetting based on the number of hosts - Example 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/05-what-is-subnetting--02.svg)
 
 *Figure 2. Subnetting based on the number of hosts - Example 1*
 
@@ -30,7 +30,7 @@ IP subnetting is **the process of dividing a single IP network into smaller sub-
 
 Figure 3 illustrates the purpose of IP subnetting - we divide a network into smaller subnets so that we can use the IP address space more efficiently, which is crucial given the limited number of available IPv4 addresses. For example, instead of assigning the entire 37.1.1.0/24 to office-1 and telling the management to buy more addresses, we divide the network 37.1.1.0/24 into four smaller subnets and assign a subnet to each office.
 
-![Figure 3. What is Subnetting?](../images/ip-subnetting/05-what-is-subnetting--03.svg)
+![Figure 3. What is Subnetting?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/05-what-is-subnetting--03.svg)
 
 *Figure 3. What is Subnetting?*
 
@@ -55,7 +55,7 @@ For example, with a single subnet bit, we can create 21 or 2 subnets. With 2 bit
 
 Figure 4 below illustrates the subnetting process.
 
-![The Subnetting Process](../images/ip-subnetting/05-what-is-subnetting--04.svg)
+![The Subnetting Process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/05-what-is-subnetting--04.svg)
 
 *Figure 4. The Subnetting Process*
 
@@ -69,7 +69,7 @@ Ok, so we have 8 original host bits. For subnets with at least 50 usable host ad
 
 To calculate the new subnet mask of the sub-networks, we add the subnet bits to the original mask - 24+2 = /26. Figure 5 illustrates this example.
 
-![Subnetting Example](../images/ip-subnetting/05-what-is-subnetting--05.svg)
+![Subnetting Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/05-what-is-subnetting--05.svg)
 
 *Figure 5. Subnetting Example*
 
@@ -99,7 +99,7 @@ Subnet 4's Network ID is 00100101.0000001.00000001.11000000 (37.1.1.0), and the 
 
 Now we can assign each of the four /26 subnets to the four offices, providing enough IP addresses for 50 users per office, as shown in figure 6 below.
 
-![Assigning an IP network to each office.](../images/ip-subnetting/05-what-is-subnetting--06.svg)
+![Assigning an IP network to each office.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/05-what-is-subnetting--06.svg)
 
 *Figure 6. Assigning an IP network to each office.*
 

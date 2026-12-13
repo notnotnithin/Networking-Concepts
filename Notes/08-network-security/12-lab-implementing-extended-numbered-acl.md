@@ -14,7 +14,7 @@ At the end of the lesson, you can download the EVE-NG file that we used to creat
 
 We will use the following topology, which consists of several end hosts, a switch, a router, and a web server. The hosts connect to Vlan 10 (10.1.1.0/24) and use R1's eth0/0 as their default gateway (10.1.1.254). Everything else is by default.
 
-![Initial Topology](../images/network-security/12-lab-implementing-extended-numbered-acl--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/12-lab-implementing-extended-numbered-acl--01.svg)
 
 *Figure 1. Initial Topology.*
 
@@ -194,7 +194,7 @@ There is an invisible **'deny ip any any'** at the end of every access list.
 
 This means that if you don't explicitly allow some traffic, **everything will be blocked** once you apply the access list on an interface, as shown in the diagram below.
 
-![Traffic dropped by the implicit deny statement.](../images/network-security/12-lab-implementing-extended-numbered-acl--02.svg)
+![Traffic dropped by the implicit deny statement.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/12-lab-implementing-extended-numbered-acl--02.svg)
 
 *Figure 2. Traffic dropped by the implicit deny statement.*
 
@@ -218,7 +218,7 @@ ip access-list extended 100
 
 Now the task objectives are satisfied. Both Telnet and SSH from vlan 10 to the web server are denied, but all other traffic is permitted at the same time, as shown in the diagram below.
 
-![Task 1 - Correct ACL](../images/network-security/12-lab-implementing-extended-numbered-acl--03.svg)
+![Task 1 - Correct ACL](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/12-lab-implementing-extended-numbered-acl--03.svg)
 
 *Figure 3. Task 1 - Correct ACL.*
 
@@ -240,7 +240,7 @@ It gives flexibility. It defines how much of an IP address must match to apply t
 
 In our instance, we must match IPs 10.1.1.1, 10.1.1.2, and 10.1.1.3 with one network/wildcard mask statement. We won't go into great detail on how to find the wildcard mask. The process is covered in detail in our free [IP subnetting](https://www.networkacademy.io/ccna/ip-subnetting) course. However, the following diagram shows a summary of the process.
 
-![Finding the Wildcard Mask](../images/network-security/12-lab-implementing-extended-numbered-acl--04.svg)
+![Finding the Wildcard Mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/12-lab-implementing-extended-numbered-acl--04.svg)
 
 *Figure 4. Finding the Wildcard Mask.*
 
@@ -310,7 +310,7 @@ You can see that PC1 can SSH while PC5 can't, which is the expected behavior.
 
 The following diagram shows the access control list that we have configured and summarizes the effect it has.
 
-![Task 2 - Correct access list](../images/network-security/12-lab-implementing-extended-numbered-acl--05.svg)
+![Task 2 - Correct access list](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/12-lab-implementing-extended-numbered-acl--05.svg)
 
 *Figure 5. Task 2 - Correct access list.*
 
@@ -365,7 +365,7 @@ Note the following things:
 
 The following diagram illustrates the access control list that we have configured and summarizes its effect.
 
-![Task 3 - Correct ACL](../images/network-security/12-lab-implementing-extended-numbered-acl--06.svg)
+![Task 3 - Correct ACL](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/12-lab-implementing-extended-numbered-acl--06.svg)
 
 *Figure 6. Task 3 - Correct ACL.*
 

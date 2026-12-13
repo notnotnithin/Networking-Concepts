@@ -14,7 +14,7 @@ In the previous section, we have learned that VLANs are locally significant for 
 
 The protocol has been designed around the centralized management idea. One or more switches are assigned the role of **VTP Server**. Any updates made on these switches are sent through VTP to the other switches, which are **VTP Clients**.
 
-![How VTP works?](../images/ethernet/23-vlan-trunking-protocol-vtp-0--01.gif)
+![How VTP works?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/23-vlan-trunking-protocol-vtp-0--01.gif)
 
 *Figure 1. Example of how VTP works*
 
@@ -79,13 +79,13 @@ When using VTP, all switches have all VLANs, because VTP synchronizes the VLAN d
 
 VTP Pruning restricts flooded BUM traffic on trunk links that lead to switches with no clients in particular VLAN. Figure 2 shows a network topology without VTP Pruning enabled. PC1 is sending a broadcast frame in VLAN 20. Note that there are only three end clients connected in this VLAN (PC1, PC2, and PC3) but the broadcast frame floods to every switch in the network, even though SW2, SW3, SW4, and SW6 have no clients in this VLAN.
 
-![Flooding of BUM frames without VTP Pruning](../images/ethernet/23-vlan-trunking-protocol-vtp-0--02.gif)
+![Flooding of BUM frames without VTP Pruning](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/23-vlan-trunking-protocol-vtp-0--02.gif)
 
 *Figure 2. Flooding of BUM frames without VTP Pruning*
 
 Figure 3 shows a network topology using VTP and VTP Pruning enabled. PC1 is sending a broadcast frame in VLAN 20. Note that the broadcast frame floods only to those switches that have clients in this VLAN - SW1, SW5, and SW7. VTP Pruning has removed this VLAN from the trunk links towards the switches with no end clients.
 
-![Flooding of BUM frames with VTP Pruning](../images/ethernet/23-vlan-trunking-protocol-vtp-0--03.gif)
+![Flooding of BUM frames with VTP Pruning](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/23-vlan-trunking-protocol-vtp-0--03.gif)
 
 *Figure 3. Flooding of BUM frames with VTP Pruning*
 

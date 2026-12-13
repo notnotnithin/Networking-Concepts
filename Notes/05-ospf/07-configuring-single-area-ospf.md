@@ -14,7 +14,7 @@ At the end of the lesson, you will find the Download section, where you can down
 
 We use the topology shown in the diagram below. Seven network devices are located at three locations: the data center, large, and small branches.
 
-![Initial Topology](../images/ospf/07-configuring-single-area-ospf--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--01.svg)
 
 *Figure 1. Initial Topology*
 
@@ -39,7 +39,7 @@ Although designing an OSPF network can be a complex task that requires extensive
 
 The following diagram outlines the steps required to enable the OSPFv2 process on a router.
 
-![Configuration Workflow](../images/ospf/07-configuring-single-area-ospf--02.svg)
+![Configuration Workflow](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--02.svg)
 
 *Figure 2. Configuration Workflow*
 
@@ -90,7 +90,7 @@ OSPF uses the following three steps to choose a RID:
 
 Let's walk through the example shown in the diagram below.
 
-![Steps in choosing an OSPF RID](../images/ospf/07-configuring-single-area-ospf--03.svg)
+![Steps in choosing an OSPF RID](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--03.svg)
 
 *Figure 3. Steps when choosing an OSPF RID*
 
@@ -143,7 +143,7 @@ Using the network command under the OSPF process indirectly enables the routing 
 
 The network command **determines which interfaces will participate in the routing process**. It has the following syntaxis:
 
-![The network command syntaxis](../images/ospf/07-configuring-single-area-ospf--04.svg)
+![The network command syntaxis](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--04.svg)
 
 *Figure 4. The network command syntaxis*
 
@@ -157,7 +157,7 @@ The network command is all about the wildcard mask. Let's zoom into it a bit mor
 
 In short, the wildcard mask is the inverse of the subnet mask. The OSPFv2 process uses it to determine which bits/octets of the IP address portion to examine for a match.
 
-![The Wildcard Mask](../images/ospf/07-configuring-single-area-ospf--05.svg)
+![The Wildcard Mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--05.svg)
 
 *Figure 5. The Wildcard Mask*
 
@@ -169,25 +169,25 @@ Let's walk through several examples of matching interfaces with different networ
 
 **Example 1:**We have the command **network 10.0.0.0 0.255.255.255 area 0**. It matches all interfaces with IP addresses starting with 10.x.x.x, as shown below.
 
-![The network command - Example 1](../images/ospf/07-configuring-single-area-ospf--06.svg)
+![The network command - Example 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--06.svg)
 
 *Figure 6. The network command - Example 1*
 
 **Example 2:**We have the command **network 10.1.0.0 0.0.255.255 area 0**. It matches all interfaces with IP addresses starting with 10.1.x.x, as shown below.
 
-![The network command - Example 2](../images/ospf/07-configuring-single-area-ospf--07.svg)
+![The network command - Example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--07.svg)
 
 *Figure 7. The network command - Example 2*
 
 **Example 3:**We have the command **network 10.1.80.0 0.0.0.255 area 0**. It matches all interfaces with IP addresses starting with 10.1.80.x, as shown below.
 
-![The network command - Example 3](../images/ospf/07-configuring-single-area-ospf--08.svg)
+![The network command - Example 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--08.svg)
 
 *Figure 8. The network command - Example 3*
 
 **Example 4:**We have the command **network 10.1.80.155 0.0.0.0 area 0**. It matches exactly the interface with IP address 10.1.80.155, as shown below.
 
-![The network command - Example 4](../images/ospf/07-configuring-single-area-ospf--09.svg)
+![The network command - Example 4](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--09.svg)
 
 *Figure 9. The network command - Example 5*
 
@@ -208,7 +208,7 @@ Every network command enables one particular interface. We have many network com
 
 **Example 5:**We have the command **network 0.0.0.0 255.255.255.255 area 0**. It matches all interfaces regardless of IP address because every IP matches that wildcard mask, as shown below.
 
-![The network command - Example 5](../images/ospf/07-configuring-single-area-ospf--10.svg)
+![The network command - Example 5](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/07-configuring-single-area-ospf--10.svg)
 
 *Figure 10. The network command - Example 5*
 

@@ -12,7 +12,7 @@ In this lesson, we discuss what DHCP snooping is and how it protects the network
 
 When you plug your laptop into a switch or connect it to the Wi-Fi, your device **doesn’t know what IP address to use**, as shown in the diagram below.
 
-![Client just connects to the network](../images/network-security/15-dhcp-snooping--01.svg)
+![Client just connects to the network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--01.svg)
 
 *Figure 1. Client just connects to the network.*
 
@@ -22,7 +22,7 @@ That's where the Dynamic Host Configuration Protocol comes in, automatically pro
 
 DHCP is the service that automatically gives IP addresses and network settings to devices. It is very simple and works using a quick four-step process, as shown in the diagram below.
 
-![How does DHCP work - example.](../images/network-security/15-dhcp-snooping--02.svg)
+![How does DHCP work - example.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--02.svg)
 
 *Figure 2. How does DHCP work?*
 
@@ -39,7 +39,7 @@ Now let's look at the same example but from another perspective. Imagine this is
 
 Now imagine an attacker who wants to steal sensitive corporate data. They connect a laptop to the office network and run a fake DHCP server tool, as shown in the diagram below.
 
-![Rogue DHCP server example](../images/network-security/15-dhcp-snooping--03.svg)
+![Rogue DHCP server example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--03.svg)
 
 *Figure 3. Rogue DHCP server example.*
 
@@ -47,7 +47,7 @@ In that case, the hacker's DHCP tool responds to clients’ DHCPDISCOVER message
 
 The result is that the client connects to the Internet through them. All your traffic flows through the attacker’s machine, as shown in the diagram below. That’s called **a man-in-the-middle attack**.
 
-![DHCP Man in the Middle Attack](../images/network-security/15-dhcp-snooping--04.gif)
+![DHCP Man in the Middle Attack](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--04.gif)
 
 *Figure 4. DHCP Man in the Middle Attack.*
 
@@ -57,7 +57,7 @@ This is why we need DHCP snooping—a feature that controls who’s allowed to h
 
 DHCP snooping is a feature that prevents unauthorized servers from providing IP settings to the host. Although DHCP is a Layer 3 service, **DHCP snooping works at Layer 2** — on switches. It is best understood via an example, so let's look at the simplest possible topology with only one switch.
 
-![DHCP at layer 2 without Snooping](../images/network-security/15-dhcp-snooping--05.svg)
+![DHCP at layer 2 without Snooping](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--05.svg)
 
 *Figure 5. DHCP at layer 2 without Snooping.*
 
@@ -72,7 +72,7 @@ By default, all ports are untrusted until the network admin marks them as truste
 
 Let's see how our example differs when the snooping feature is enabled and the port toward the legitimate server is marked as trusted. Now, when PC1 sends the DHCPOFFER message, the switch only sends it out the port that connects to the real server. The attacker doesn't receive the message at all, as shown in the diagram below.
 
-![DHCP at layer 2 with Snooping enabled.](../images/network-security/15-dhcp-snooping--06.svg)
+![DHCP at layer 2 with Snooping enabled.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--06.svg)
 
 *Figure 6. DHCP at layer 2 with Snooping enabled.*
 
@@ -84,7 +84,7 @@ In short, DHCP snooping separates trusted (known) servers from unknown servers a
 
 Now let's shift the focus to the configuration side of things. Configuring DHCP Snooping is pretty straightforward. The following diagram summarizes how we enable the feature on the simple topology we use as an example.
 
-![DHCP Snooping configuration example](../images/network-security/15-dhcp-snooping--07.svg)
+![DHCP Snooping configuration example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/15-dhcp-snooping--07.svg)
 
 *Figure 7. DHCP Snooping configuration example.*
 

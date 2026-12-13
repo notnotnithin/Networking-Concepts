@@ -16,7 +16,7 @@ To understand why we need specialized network devices such as the load balancer,
 
 Now, imagine that the web app runs on a single, very large and powerful server, as shown in the diagram below.
 
-![Why do we need a network load balancer?](../images/network-fundamentals/15-load-balancer--01.svg)
+![Why do we need a network load balancer?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/15-load-balancer--01.svg)
 
 *Figure 1. Why do we need a network load balancer?*
 
@@ -33,7 +33,7 @@ So if you have 100 servers, **where do you place the IP address 37.3.2.1** that 
 
 A load balancer is a network device that is designed to solve this problem, as shown in the diagram below.
 
-![What is a network load balancer?](../images/network-fundamentals/15-load-balancer--02.svg)
+![What is a network load balancer?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/15-load-balancer--02.svg)
 
 *Figure 2. What is a network load balancer?*
 
@@ -49,7 +49,7 @@ However, nowadays, a load balancer does many more functions than just spreading 
 
 - **Health checking:** It monitors the status of servers and only sends traffic to healthy ones. If a server goes down, the load balancer automatically removes it from rotation, as shown in the diagram below.
 
-![Load Balancer High Availability](../images/network-fundamentals/15-load-balancer--03.svg)
+![Load Balancer High Availability](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/15-load-balancer--03.svg)
 
 *Figure 3. Load Balancer High Availability.*
 
@@ -70,7 +70,7 @@ In the early days, load balancers were hardware, tangible devices installed in a
 
 The most popular and widespread vendor of hardware load balancers is F5. F5 appliances have been widely used in data centers for many years to handle large volumes of traffic and provide advanced features like SSL offloading, application firewall, and traffic shaping.
 
-![Popular Hardware Load Balancers](../images/network-fundamentals/15-load-balancer--04.png)
+![Popular Hardware Load Balancers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/15-load-balancer--04.png)
 
 *Figure 4. Popular Hardware Load Balancers.*
 
@@ -82,7 +82,7 @@ Most modern load balancers are no longer physical hardware devices. In the past,
 
 Today, **most load balancers are virtual**. They run as software in the cloud or on virtual machines. For example, AWS Elastic Load Balancer (ELB) is not a physical device — it’s a managed service. You don’t see or touch the hardware. AWS automatically creates and scales it in the background.
 
-![AWS Elastic Load Balancer](../images/network-fundamentals/15-load-balancer--05.svg)
+![AWS Elastic Load Balancer](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/15-load-balancer--05.svg)
 
 *Figure 5. AWS Elastic Load Balancer.*
 

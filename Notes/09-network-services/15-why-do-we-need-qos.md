@@ -8,7 +8,7 @@
 
 In a typical IP network, the LAN operates at higher speeds (in the Gigabits range), while WAN interfaces run at slower speeds (in the Megabits range). This creates an interesting problem for the routers that sit on the WAN edge connecting the LAN to the WAN - thousands of packets arrive through the LAN interface, but the WAN interface does not have the capacity to transmit them all.
 
-![Why do we need QoS?](../images/network-services/15-why-do-we-need-qos--01.svg)
+![Why do we need QoS?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/15-why-do-we-need-qos--01.svg)
 
 *Figure 1. Why do we need QoS?*
 
@@ -24,7 +24,7 @@ Let's compare a venue managing crowd congestion to a router managing packet cong
 
 Imagine you are managing a venue with thousands of people wanting to enter. You would like to treat different groups of people differently. For example, you want backstage and security staff to enter without waiting, right? You want VIPs to enter with priority. You want members and fast-lane ticket holders to enter with priority over regular ticket holders. You want to prevent overcrowding and ensure safety. What would be the process? How do you do it?
 
-![Managing crowd congestion](../images/network-services/15-why-do-we-need-qos--02.svg)
+![Managing crowd congestion](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/15-why-do-we-need-qos--02.svg)
 
 *Figure 2. Managing crowd congestion.*
 
@@ -40,7 +40,7 @@ The venue treats different people differently based on their importance. Hence, 
 
 A router using QoS to manage packet flows during congestion is like a venue’s crowd management system. It is important to understand from the beginning that **QoS is not a single tool or feature**. It is a toolkit of different features and capabilities working together to achieve the common goal - ensuring business-critical packet flows arrive on time without packet loss.
 
-![The QoS frameworkt](../images/network-services/15-why-do-we-need-qos--03.svg)
+![The QoS frameworkt](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/15-why-do-we-need-qos--03.svg)
 
 *Figure 3. The QoS toolkit.*
 

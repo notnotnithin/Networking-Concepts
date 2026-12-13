@@ -14,7 +14,7 @@ TCP windowing is a mechanism the protocol uses to manage the data flow between a
 
 As the sender transmits data as TCP segments, it waits for acknowledgments. Each acknowledgment indicates that the receiver has successfully received the data and is ready for more. Let's explain the process in a simplified way using the diagram below.
 
-![TCP Windowing Slow Start](../images/network-services/21-congestion-avoidance--01.svg)
+![TCP Windowing Slow Start](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--01.svg)
 
 *Figure 1. TCP Windowing Slow Start.*
 
@@ -24,7 +24,7 @@ Every time the sender sends data and receives an acknowledgment, it tries to sen
 
 Eventually, this data transmission process reaches the point where the sender sends more data than the network can handle or the receiver can process. In both cases, the sender detects that the TCP segments were lost, as shown in the diagram below.
 
-![TCP detects packet loss](../images/network-services/21-congestion-avoidance--02.svg)
+![TCP detects packet loss](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--02.svg)
 
 *Figure 2. TCP detects packet loss.*
 
@@ -32,7 +32,7 @@ When TCP detects that a segment has been lost, the sender reduces the amount of 
 
 Keep in mind this is a simplified explanation of the process. It is much more complex at a low level and involves additional parameters. Also, there are multiple different implementations of the TCP protocol. However, the main point to remember is that a TCP data transmission between a sender and a receiver is not a straight line. It is a dynamic process of trying to utilize all the available bandwidth and the receiver's capacity, as shown in the diagram below.
 
-![TCP Phases Simplified](../images/network-services/21-congestion-avoidance--03.svg)
+![TCP Phases Simplified](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--03.svg)
 
 *Figure 3. TCP Phases Simplified.*
 
@@ -48,7 +48,7 @@ Queue drops occur when packets are discarded because a queue is unable to accomm
 
 Packets arrive at the tail of a queue. If the queue has space for new packets, they enter the queue and stay until they are scheduled for transmission. However, if the queue becomes full, **new packets cannot be added and are dropped**. This is called a "tail drop" because the packets arriving last, at the "tail" of the queue, are the ones that are dropped.
 
-![Tail Drops](../images/network-services/21-congestion-avoidance--04.svg)
+![Tail Drops](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--04.svg)
 
 *Figure 4. Tail Drops.*
 
@@ -58,7 +58,7 @@ The diagram above illustrates the tail drop process. Notice that within an indiv
 
 Once a packet enters a queue doesn't automatically mean it will be transmitted. A queue can also drop packets at the head. If the queue does not receive a scheduling slot for some time, **packets age out and are dropped out of the queue** from the head, as shown in the diagram below.
 
-![Queue Head Drops](../images/network-services/21-congestion-avoidance--05.svg)
+![Queue Head Drops](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--05.svg)
 
 *Figure 5. Queue Head Drops.*
 
@@ -66,7 +66,7 @@ This can happen to a low-priority queue at times of congestion, depending on the
 
 The queue can be drained entirely in extreme congestion situations to prevent traffic stalling and other resource overutilization problems.
 
-![Queue completely drained](../images/network-services/21-congestion-avoidance--06.svg)
+![Queue completely drained](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--06.svg)
 
 *Figure 6. Queue completely drained.*
 
@@ -78,7 +78,7 @@ Knowing how TCP works at a high level and how a queue manages traffic in times o
 
 The following diagram shows a graphical representation of the tail drop behavior of queues. The vertical axis represents the probability of a packet getting dropped. The horizontal axis shows the queue fill level in the context of arriving packets.
 
-![Tail Drop](../images/network-services/21-congestion-avoidance--07.svg)
+![Tail Drop](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/21-congestion-avoidance--07.svg)
 
 *Figure 7. Tail Drop.*
 

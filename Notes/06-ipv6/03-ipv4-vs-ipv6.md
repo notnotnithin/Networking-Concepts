@@ -12,7 +12,7 @@ In this lesson, we are going to examine the differences in how IPv6 operates com
 
 IPv6 is using two main types of headers: Main IPv6 Header and the new IPv6 Extension Headers. The main IPv6 header is equivalent to the IPv4 one with some field differences introduced for better efficiency. Figure 1 compares both headers.
 
-![Comparing IPv4 and IPv6 headers](../images/ipv6/03-ipv4-vs-ipv6--01.png)
+![Comparing IPv4 and IPv6 headers](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--01.png)
 
 *Figure 1. Comparing IPv4 and IPv6 headers*
 
@@ -22,13 +22,13 @@ Note that the IPv6 header has fewer fields which makes it more efficient and fas
 
 The Version field is a 4-bit long identifier of the IP protocol version. Needles to say, it is set to 4 in IPv4 and 6 in IPv6.
 
-![IPv6 Version field](../images/ipv6/03-ipv4-vs-ipv6--02.png)
+![IPv6 Version field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--02.png)
 
 *Figure 2. IPv6 Version field*
 
 However, in the most common case where IP is encapsulated in Ethernet, identification of the IP protocol happens at the data-link layer through a 16-bit field in the frames called EtherType. Each frame has an EtherType field that identifies the upper-layer protocol in the payload portion. When IPv6 is encapsulated in Ethernet II, the value used is 0x86dd, where 0x means that the digits are hexadecimal values. When IPv4 is encapsulated in Ethernet II, the value used is 0x800.
 
-![IPv6 Packet in Ethernet Frame](../images/ipv6/03-ipv4-vs-ipv6--03.png)
+![IPv6 Packet in Ethernet Frame](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--03.png)
 
 *Figure 3. IPv6 Packet in Ethernet Frame*
 
@@ -36,7 +36,7 @@ However, in the most common case where IP is encapsulated in Ethernet, identific
 
 The Traffic Class field is an 8-bit long identifier of the packet’s class or priority. It is the same concept as the Type of Service field in the IPv4 header. The first 6 bits of the Traffic Class field represents the DSCP field as defined in [RFC 2474](https://tools.ietf.org/html/rfc2474), and the last 2 bits are used for ECN as defined in [RFC 3168](https://tools.ietf.org/html/rfc3168).
 
-![IPv6 Traffic Class Field](../images/ipv6/03-ipv4-vs-ipv6--04.png)
+![IPv6 Traffic Class Field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--04.png)
 
 *Figure 4. IPv6 Traffic Class Field*
 
@@ -46,7 +46,7 @@ Originally, in IPv4 only the first 3 bits were used as QoS value called IP Prece
 
 The Flow Label is a 20-bit long field that indicates to intermediate devices that a packet belongs to a specific sequence of packets between a source and a destination. IPv6 routers use this field to distinguish different traffic flow between the same source and destination, for example, different TCP sessions between the same endpoints. When the Flow label value is set to 0 means that the packet is not associated with any specific flow.
 
-![IPv6 Flow Label field](../images/ipv6/03-ipv4-vs-ipv6--05.png)
+![IPv6 Flow Label field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--05.png)
 
 *Figure 5. IPv6 Flow Label field*
 
@@ -54,7 +54,7 @@ The Flow Label is a 20-bit long field that indicates to intermediate devices tha
 
 The IPv6 Payload field is a 16-bit identifier of the length in bytes of the data portion of a packet including any IPv6 Extension headers. The length does not include the main IPv6 header. As you can see in Figure 3, any extension headers are considered part of the payload portion. In contrast, the IPv4 Total Length field measures the length of the entire IP packet including the IPv4 header.
 
-![IPv6 Payload-Length Field](../images/ipv6/03-ipv4-vs-ipv6--06.png)
+![IPv6 Payload-Length Field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--06.png)
 
 *Figure 6. IPv6 Payload-Length Field*
 
@@ -64,7 +64,7 @@ Both the IPv4 Total-Length and IPv6 Payload-length fields are 16-bit long, there
 
 The Next Header is an 8-bit field that specifies either the type of the first extension header (if any) or the upper-layer protocol in the payload such as TCP, UDP, or ICMPv6. The field is similar to the IPv4 Protocol field but with some additional options. When indicating an upper-layer protocol, the IPv6 Next Header field uses the same values that are used in the IPv4 Protocol.
 
-![IPv6 Next Header Field](../images/ipv6/03-ipv4-vs-ipv6--07.png)
+![IPv6 Next Header Field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--07.png)
 
 *Figure 7. IPv6 Next Header Field*
 
@@ -88,7 +88,7 @@ In the IPv4 header, there is a **Checksum field** that is used to verify and dis
 
 In IPv6, there is no **Checksum field**. To make the header more efficient and easier to process, the protocol creators decided to not include this CRC check in the Layer 3 header. At this point, you may be wondering whether this makes IPv6 less reliable than IPv4? The answer is no because upper-layer protocols such as TCP and UDP have their own checksum fields as shown in Figure 5. Also, there is a CRC validation at the Ethernet layer and therefore in the IPv6, the checksum is unnecessary.
 
-![TCP and UDP Checksum field](../images/ipv6/03-ipv4-vs-ipv6--08.png)
+![TCP and UDP Checksum field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--08.png)
 
 *Figure 8. TCP and UDP Checksum field*
 
@@ -98,7 +98,7 @@ In UDP, the checksum field is optional, but since there is no checksum field in 
 
 In IPv4, the TTL field ensures a packet won't circulate the network indefinitely in case of a routing loop. Each time a packet passes through a layer 3 device, the TTL value is decremented by one. When the value becomes 0, the packet is discarded. By default, the TTL value is set to 255.
 
-![IPv6 Hop Limit Field](../images/ipv6/03-ipv4-vs-ipv6--09.png)
+![IPv6 Hop Limit Field](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--09.png)
 
 *Figure 9. IPv6 Hop Limit Field*
 
@@ -110,7 +110,7 @@ If you look closely at the IPv4 header fields, you will note three fields that a
 
 In IPv4, all network layer devices are allowed to fragment packets if the DF-bit (don't fragment) is not set. For example, if a router receives a packet that is larger than the MTU of the outgoing interface, the router divides the packet into multiple packets and send them out. The final destination is then responsible to reassemble the fragments into the original IP packet. Such an example is shown in figure 9.
 
-![IPv4 Fragmentation example](../images/ipv6/03-ipv4-vs-ipv6--10.gif)
+![IPv4 Fragmentation example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--10.gif)
 
 *Figure 10. IPv4 Fragmentation is done by a router*
 
@@ -123,7 +123,7 @@ There are two important points to clarify:
 - Typically, when a source starts sending packets to a destination, it is not a single packet but a series of multiple ones. This process of adjusting the MTU is happening only with the first packet and after that, the entire flow is being transmitted with the proper packet size.
 - Obviously, IMCPv6 messages have to be able to reach the sender for PMTU to work. Oftentimes, ICMPv6 is filtered out on firewalls or other security devices, and the PMTU process breaks.
 
-![IPv6 Fragmentation example](../images/ipv6/03-ipv4-vs-ipv6--11.gif)
+![IPv6 Fragmentation example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/03-ipv4-vs-ipv6--11.gif)
 
 *Figure 11. IPv6 Fragmentation is done by the source*
 

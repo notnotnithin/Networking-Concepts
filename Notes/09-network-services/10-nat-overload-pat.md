@@ -33,7 +33,7 @@ C:\> netstat -a -n | find /I "ESTABLISHED"
 
 **Notice that a pair of one local and one remote socket uniquely describes a TCP/UDP connection**. For example, one unique TCP session is (10.1.1.1:43000-65.3.2.1:443). If host 10.1.1.1 wants to establish a new TCP connection to the same server, it must use another TCP port like this: (10.1.1.1:43001-65.3.2.1:443). The logic is visualized in the diagram below. Notice that PC has established three TCP sessions with the same server. Pay attention to the IP addresses and ports (sockets).
 
-![TCP sessions between a host and a server](../images/network-services/10-nat-overload-pat--01.svg)
+![TCP sessions between a host and a server](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--01.svg)
 
 *Figure 1. TCP sessions between a host and a server.*
 
@@ -41,7 +41,7 @@ Notice another important aspect. In client-server communications, the server soc
 
 Every TCP session is between a pair of sockets. The combination of local and remote sockets is unique because **the host uses a different TCP port for each connection**. Let's see a slightly different example - three different hosts establishing a single connection to the same server.
 
-![TCP sessions between three hosts and a server](../images/network-services/10-nat-overload-pat--02.svg)
+![TCP sessions between three hosts and a server](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--02.svg)
 
 *Figure 2. TCP sessions between three hosts and a server.*
 
@@ -49,7 +49,7 @@ Notice that each host uses the same TCP port. So, how does the server differenti
 
 Now, let's compare the two scenarios from the webserver's perspective. **Do you see any difference** in the context of sockets and TCP sessions?
 
-![Comparing examples 1 and 2](../images/network-services/10-nat-overload-pat--03.svg)
+![Comparing examples 1 and 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--03.svg)
 
 *Figure 3. Comparing examples 1 and 2.*
 
@@ -59,7 +59,7 @@ No, from the server's point of view, there is no difference. In client-server co
 
 People soon realize they can use this to their advantage and translate multiple clients' private IP addresses to one public IPv4 address **by changing the entire socket (IP:port)**, not only the IP address. For example, we can change the sockets (IP:port) of the three hosts with different sockets with the same public IPv4 address but different ports. This wouldn't change anything on the server side.
 
-![Port Address Translation from server's point of view](../images/network-services/10-nat-overload-pat--04.svg)
+![Port Address Translation from server's point of view](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--04.svg)
 
 *Figyure 4. Port Address Translation from server's point of view.*
 
@@ -71,7 +71,7 @@ Port Address Translation (PAT), also known as NAT Overload, translates many clie
 
 For example, the three TCP sessions from PC1, PC2, and PC3 look like three TCP sessions coming from the same host, 37.3.1.1, at the server end, as shown in the diagram below.
 
-![How does PAT work?](../images/network-services/10-nat-overload-pat--05.svg)
+![How does PAT work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--05.svg)
 
 *Figure 5. How does PAT work?*
 
@@ -83,7 +83,7 @@ On the other hand, PAT has some disadvantages as well. **It only works for clien
 
 Next, let's move on to the configuration example. We will use the topology shown in the diagram below. There are three clients that must be able to access the Internet. However, the organization has only one public IPv4 address assigned to the router's Eth0/1 interface.
 
-![Configuration topology](../images/network-services/10-nat-overload-pat--06.svg)
+![Configuration topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--06.svg)
 
 *Figure 6. Configuration topology.*
 
@@ -91,7 +91,7 @@ The only way to allow all hosts on the inside to communicate with the outside us
 
 The configuration process can be broken down into three steps, as shown in the diagram below.
 
-![Configuration steps](../images/network-services/10-nat-overload-pat--07.svg)
+![Configuration steps](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/10-nat-overload-pat--07.svg)
 
 *Figure 7. Configuration steps.*
 

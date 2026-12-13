@@ -12,7 +12,7 @@ In the previous lesson, we saw why resilient networks need a first-hop redundanc
 
 Hot Standby Router Protocol (HSRP) is a Cisco proprietary FHRP protocol that enables two or more routers to work together, **acting as a highly available default gateway to local hosts**. HSRP operates in an active/standby model and implements the concept of a Virtual IP address (VIP), as shown in the diagram below.
 
-![What is Cisco HSRP?](../images/network-services/24-hot-standby-router-protocol-hsrp--01.svg)
+![What is Cisco HSRP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--01.svg)
 
 *Figure 1. What is Cisco HSRP?*
 
@@ -26,7 +26,7 @@ This was the protocol's high-level overview. Now, let's examine the protocol's m
 
 HSRP creates a virtual IP address (VIP) and a virtual MAC address (VMAC) that hosts in the network use as their gateway. The active router acts as **if the virtual IP address is configured on its physical interface** that connects to the local subnet, as shown in the diagram below.
 
-![HSRP's virtual IP and MAC](../images/network-services/24-hot-standby-router-protocol-hsrp--02.svg)
+![HSRP's virtual IP and MAC](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--02.svg)
 
 *Figure 2. HSRP's virtual IP and MAC.*
 
@@ -34,7 +34,7 @@ For example, a host is configured with the default gateway 10.1.1.1 (the VIP). W
 
 The other router remains in standby mode and is ready to take over. When the active router fails, the standby router becomes active. What does that mean, though? This means it starts acting as if the virtual IP address is configured on its physical interface, as shown in the diagram below.
 
-![HSRP standby becomes active router](../images/network-services/24-hot-standby-router-protocol-hsrp--03.svg)
+![HSRP standby becomes active router](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--03.svg)
 
 *Figure 3. HSRP standby becomes active router.*
 
@@ -48,7 +48,7 @@ Now, let's examine the protocol's control plane that manages the exchange of mes
 
 HSRP is configured per router interface. When we configure an interface as part of an HSRP group, it starts sending periodic HSRP Hello messages to multicast address 224.0.0.2 (all routers link-local multicast). These packets use UDP port 1985.
 
-![HSRP Control Plane](../images/network-services/24-hot-standby-router-protocol-hsrp--04.svg)
+![HSRP Control Plane](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--04.svg)
 
 *Figure 4. HSRP Control Plane.*
 
@@ -86,7 +86,7 @@ Once an active router has been elected, the router with the second-highest prior
 
 A router interface that runs HSRP does not immediately become an Active or Standby router. It first goes through **the protocol's state machine** to determine how many routers participate in the HSRP group and what its state should be. The following diagram explains the purpose of each state.
 
-![Figure 5. Protocol states.](../images/network-services/24-hot-standby-router-protocol-hsrp--05.svg)
+![Figure 5. Protocol states.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--05.svg)
 
 *Figure 5. Protocol States.*
 
@@ -112,7 +112,7 @@ Version 2 offers several advantages over version 1. It introduced support for IP
 
 The HSRPv1 virtual MAC address is a Layer 2 address associated with the virtual IP address (VIP) configured for the HSRP group. It has the following format:
 
-![HSRP Virtual MAC address](../images/network-services/24-hot-standby-router-protocol-hsrp--06.svg)
+![HSRP Virtual MAC address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--06.svg)
 
 *Figure 6. HSRPv1 Virtual MAC address.*
 
@@ -152,7 +152,7 @@ The HSRPv2 uses a different MAC address 0000.0C9F.F**xxx**, where **xxx**is the 
 
 Once the protocol state machine has gone through the states, the protocol is converged and ready to forward traffic. Let's quickly examine how traffic forwarding happens in the data plane. **How does host traffic end up on the Active router?** The following diagram explains how the data plane works.
 
-![HSRP Data Plane](../images/network-services/24-hot-standby-router-protocol-hsrp--07.svg)
+![HSRP Data Plane](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--07.svg)
 
 *Figure 7. HSRP Data Plane.*
 
@@ -178,13 +178,13 @@ Preemption is a feature in the Hot Standby Router Protocol (HSRP) that allows a 
 
 Typically, the device with the highest priority becomes the active router. If it fails, the device with the next highest priority takes over. Without preemption, the original active router will not regain its role when it returns online, even if it has a higher priority. Instead, the current active router will continue in that role until it fails, as shown in the diagram below.
 
-![HSRP without preemption (by default)](../images/network-services/24-hot-standby-router-protocol-hsrp--08.svg)
+![HSRP without preemption (by default)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--08.svg)
 
 *Figure 8. HSRP without preemption (by default).*
 
 With preemption enabled, **the higher-priority router can automatically take back the active role once it recovers and rejoins the network**, as shown in the diagram below. This feature ensures that the router with the best resources or configuration is always the active one, maintaining optimal performance.
 
-![HSRP with preemption configured](../images/network-services/24-hot-standby-router-protocol-hsrp--09.svg)
+![HSRP with preemption configured](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--09.svg)
 
 *Figure 9. HSRP with preemption configured.*
 
@@ -219,13 +219,13 @@ We have said that the protocol is configured per interface, which is effectively
 
 A better design is distributing traffic across the two routers by making one device active for some subnets and the other active for others, as shown in the diagram below.
 
-![HSRP Load Balancing](../images/network-services/24-hot-standby-router-protocol-hsrp--10.svg)
+![HSRP Load Balancing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--10.svg)
 
 *Figure 10. HSRP Load Balancing.*
 
 We can go even further and configure two HSRP groups in the same subnet with different VIP addresses. Then, we can configure some of the hosts to use one of the VIPs as the default gateway and the other half to use the second VIP. The diagram below illustrates this idea.
 
-![Load Balancing in a single subnet](../images/network-services/24-hot-standby-router-protocol-hsrp--11.svg)
+![Load Balancing in a single subnet](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--11.svg)
 
 *Figure 11. Load Balancing in a single subnet.*
 
@@ -240,7 +240,7 @@ Although this design is not very common, it can be useful in scenarios where lar
 
 Another common use case is using HSRP VIP as the next-hop IP address in static routing. A static route can point to a virtual IP instead of a physical router IP, ensuring continuity in routing even if a next-hop device fails.
 
-![VIP as IP next hop](../images/network-services/24-hot-standby-router-protocol-hsrp--12.svg)
+![VIP as IP next hop](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--12.svg)
 
 *Figure 12. VIP as IP next hop.*
 
@@ -252,13 +252,13 @@ Another capability available in all FHRPs monitors the status of other IOS funct
 
 The example below shows the most common use case of this capability. We have a dual-homed network with two WAN routers. The routers run HSRP to provide a resilient default gateway to hosts.
 
-![Dual-homed network](../images/network-services/24-hot-standby-router-protocol-hsrp--13.svg)
+![Dual-homed network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--13.svg)
 
 *Figure 13. Dual-homed network.*
 
 Notice that R1 is the active router, while R2 is the standby one. Therefore, all host traffic goes to R1 in normal circumstances. So far, so good; there is no problem here. However, let's see what happens if one of the WAN links goes down. For example, R1's uplink goes down, as shown in the diagram below.
 
-![WAN failure](../images/network-services/24-hot-standby-router-protocol-hsrp--14.svg)
+![WAN failure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--14.svg)
 
 *Figure 14. WAN failure.*
 
@@ -266,7 +266,7 @@ At this point, traffic from hosts still goes to R1 (because it is still the acti
 
 HSRP interface tracking monitors the status of a specific interface and dynamically adjusts the HSRP priority based on the operational state of the tracked interface. For example, R1 is the active device, and its tracked interface fails. The protocol immediately decreases the HSRP priority of the router with the configured value (50). At this point, **the standby router's priority becomes higher than R1's current priority of 60 (110-50)**. Hence, R2 preempts the active role for the time being until R1's uplink goes up again.
 
-![Interface tracking](../images/network-services/24-hot-standby-router-protocol-hsrp--15.svg)
+![Interface tracking](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/24-hot-standby-router-protocol-hsrp--15.svg)
 
 *Figure 15. Interface tracking.*
 

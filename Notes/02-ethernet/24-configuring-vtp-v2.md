@@ -16,7 +16,7 @@ Before you start configuring VLAN Trunking Protocol on Cisco switches, it is ver
 
 In this configuration example, we will use the topology shown in Figure 1. Before we start configuring the VTP, let's verify the trunks and how many VLANs are configured.
 
-![VTP Configuration Topology](../images/ethernet/24-configuring-vtp-v2--01.png)
+![VTP Configuration Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/24-configuring-vtp-v2--01.png)
 
 *Figure 1. VTP Configuration Topology*
 

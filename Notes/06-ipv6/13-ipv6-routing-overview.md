@@ -41,7 +41,7 @@ Router1(config-if)#ipv6 address 2001:1234:A:3::1/64
 
 Routers do not create entries in the routing table when an interface is configured with a Link-local address.
 
-![IPv6 routing using conencted routes](../images/ipv6/13-ipv6-routing-overview--01.svg)
+![IPv6 routing using conencted routes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/13-ipv6-routing-overview--01.svg)
 
 *Figure 1. IPv6 routing using conencted routes*
 
@@ -110,7 +110,7 @@ In IPv6, links between routers, called Infrastructure links, do not require uniq
 - **Better address management** - Only one GUA loopback address per router is required to have all IPv6 services up and running. This means simpler and more efficient address management comparing to IPv4.
 - **More secure links** - Every global unicast address on a router is a potential attack point for DDOS and other attacks. Using only link-local addresses on infrastructure links means that the links are not reachable remotely and do not need to be protected from outside the network.
 
-![IPv6 Routing using only Link-Local addresses](../images/ipv6/13-ipv6-routing-overview--02.svg)
+![IPv6 Routing using only Link-Local addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/13-ipv6-routing-overview--02.svg)
 
 *Figure 2. IPv6 Routing using only Link-Local addresses*
 

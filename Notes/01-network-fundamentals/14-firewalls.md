@@ -8,7 +8,7 @@
 
 In this lesson, we examine the network firewall - a security device that operates **at Layer 4 of the OSI model** and guards the perimeter of the network. The following diagram shows the most common icons used to visualize a Cisco firewall in the network topology.
 
-![Cisco Firewall icons](../images/network-fundamentals/14-firewalls--01.svg)
+![Cisco Firewall icons](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--01.svg)
 
 *Figure 1. Cisco Firewall icons.*
 
@@ -18,7 +18,7 @@ The Internet **is not a friendly place**. Every device connected to it is expose
 
 The following diagram shows a small internal network connected directly to the Internet **without any protection**. Switches and routers are designed to move network traffic, not to stop attacks. Anyone from the outside can access internal resources and attempt to steal sensitive data or disrupt essential services.
 
-![Why do we need a firewall?](../images/network-fundamentals/14-firewalls--02.svg)
+![Why do we need a firewall?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--02.svg)
 
 *Figure 2. Why do we need a firewall?*
 
@@ -26,7 +26,7 @@ A firewall acts as the first line of defense, most commonly at the perimeter of 
 
 The most common function of the firewall is to block unwanted traffic from the outside from accessing resources on the internal network, as shown in the diagram below.
 
-![Firewall blocks unwanted traffic.](../images/network-fundamentals/14-firewalls--03.svg)
+![Firewall blocks unwanted traffic.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--03.svg)
 
 *Figure 3. Firewall blocks unwanted traffic.*
 
@@ -36,7 +36,7 @@ It checks network packets against the configured security rules to determine whe
 
 A firewall works at Layer 4 of the OSI model. This means it reads the headers from Layer 2, Layer 3, and Layer 4, as shown in yellow in the diagram below. It has all the information at its disposal, such as MAC addresses, IP addresses, and port numbers, and the transport protocol used (TCP or UDP).
 
-![How does a firewall work.](../images/network-fundamentals/14-firewalls--04.svg)
+![How does a firewall work.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--04.svg)
 
 *Figure 4. How does a firewall work.*
 
@@ -56,7 +56,7 @@ Another essential aspect is that a firewall works by separating the network into
 - ****The inside**** is the trusted side. This is usually the organization's internal network, where company computers, servers, and internal resources live. Traffic on the inside is assumed to be safe, and the firewall’s job is to protect it from dangerous access.
 - ****The outside**** is the untrusted side. This typically refers to the Internet or any network that the organization doesn’t control. Traffic from this side can be risky because it comes from potentially malicious sources.
 
-![Firewall zones](../images/network-fundamentals/14-firewalls--05.svg)
+![Firewall zones](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--05.svg)
 
 *Figure 5. Firewall zones.*
 
@@ -81,7 +81,7 @@ The firewall zoning with security levels is combined with another technique call
 - When the traffic goes out, the firewall creates an entry in a state table with details like source/destination IP, ports, and protocol.
 - Return traffic that matches this entry is automatically allowed, even if there’s no explicit rule for it.
 
-![Stateful Firewall](../images/network-fundamentals/14-firewalls--06.svg)
+![Stateful Firewall](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--06.svg)
 
 *Figure 6. Stateful Firewall.*
 
@@ -97,7 +97,7 @@ If you want, I can show you a simple diagram of a state table and how packets fl
 
 Lastly, let's discuss the design side of things. The most common place to deploy a firewall is **at the network perimeter**—between the organization’s internal network (trusted) and the internet (untrusted). This allows it to filter inbound and outbound traffic, blocking threats before they reach internal network.
 
-![Firewall placement](../images/network-fundamentals/14-firewalls--07.svg)
+![Firewall placement](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/14-firewalls--07.svg)
 
 *Figure 7. Firewall placement.*
 

@@ -33,7 +33,7 @@ When an IPv6 node is connected to an IPv6 enabled network, the first thing it ty
 
 Figure 1 shows a step by step example of how a local address is generated from MAC address 7007.1234.5678.
 
-![Generating a link-local address from interface's MAC address](../images/ipv6/08-stateless-address-autoconfiguration-slaac--01.png)
+![Generating a link-local address from interface's MAC address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/08-stateless-address-autoconfiguration-slaac--01.png)
 
 *Figure 1. Generating a link-local address from interface's MAC address*
 
@@ -82,7 +82,7 @@ Scope       References  Last  Address
 
 Having this logic in mind, we know that if another host has the same exact link-local address, it will also be listening for messages on the solicited-node multicast group auto-generated from this address - FF02::1:FF34:5678. In order for PC1 to check that, it sends an ICMPv6 message with a destination address set to this group, and the source address set to the IPv6 unspecified address. In the ICMPv6 portion of the packet, PC1 puts the whole address in the Target Address field. Figure 2 illustrates that process. PC1 then sends the packet on the network. Only nodes that are listening to this exact auto-generated multicast group will open the packet, all other nodes will discard it. If any node has an IPv6 address that has the same last 6 hex digits, will look in the ICMPv6 portion and check if the target address matches any of its own addresses. If there is a match, the host will reply back that this IPv6 address is already in use. If nobody replies back, PC1 will conclude that this address is unique and available to be used, and will assign it.
 
-![PC1 performs IPv6 DAD for its link-local address](../images/ipv6/08-stateless-address-autoconfiguration-slaac--02.png)
+![PC1 performs IPv6 DAD for its link-local address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/08-stateless-address-autoconfiguration-slaac--02.png)
 
 *Figure 2. PC1 performs IPv6 DAD for its link-local address*
 
@@ -96,7 +96,7 @@ After PC1 has a link-local address, it can now start the process of auto-configu
 
 After Router 1 gets the Router Solicitation message, it responds back with an ICMPv6 message called **Router Advertisement** (RA). The RA message includes the global IPv6 prefix on the link and the prefix length. In our example, these would be the prefix 2001:1234:A:b:: and the prefix length of /64. For the source of this RA packet, Router 1 uses its own link-local address and destination is the all-nodes multicast address FF02::1. The process is illustrated in figure 3.
 
-![IPv6 Stateless Address Autoconfiguration example](../images/ipv6/08-stateless-address-autoconfiguration-slaac--03.gif)
+![IPv6 Stateless Address Autoconfiguration example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/08-stateless-address-autoconfiguration-slaac--03.gif)
 
 *Figure 3. IPv6 Stateless Address Autoconfiguration example*
 
@@ -110,7 +110,7 @@ Now PC1 has a global unicast address and a default gateway. But the SLAAC proces
 
 We have already explained the DAD process in detail in step 2. When PC1 auto-generate its global unicast address, it immediately joins the auto-generated **solicited-node multicast group** FF02::1:FF34:5678. To be sure that nobody else is using this address, PC1 then sends an ICMPv6 message called **Neighbor Solicitation** to the solicited-node address FF02::1:FF34:5678 and waits to see if a node replies back. If no reply is received back, PC1 knows that this address is unique and can start using it for communication outside its local segment including on the Internet.
 
-![IPv6 Duplicate Address Detection](../images/ipv6/08-stateless-address-autoconfiguration-slaac--04.gif)
+![IPv6 Duplicate Address Detection](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/08-stateless-address-autoconfiguration-slaac--04.gif)
 
 *Figure 4. IPv6 Duplicate Address Detection*
 
@@ -126,7 +126,7 @@ There is a field in the Router Advertisement header, that is designed to solve t
 
 As we said above, by default, SLAAC does not provide DNS. And without DNS, many services that require resolution from URL addresses to IP won't work. There is a field in the RA message that helps nodes understand where to get an IPv6 address and DNS information from.
 
-![Examining the Router Advertisement Flags](../images/ipv6/08-stateless-address-autoconfiguration-slaac--05.png)
+![Examining the Router Advertisement Flags](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/08-stateless-address-autoconfiguration-slaac--05.png)
 
 *Figure 5. Examining the Router Advertisement Flags*
 
@@ -138,7 +138,7 @@ If neither M nor O flags are set, this indicates that no DHCPv6 server is availa
 
 The**Prf-flag** (Default Router Preference) can be set to Low (1), Medium (0), or High(3). When a node receives Router Advertisement messages from multiple routers, the Default Router Preference (DRP) is used to determine which router to prefer as a default gateway.
 
-![Examining the Router Advertisement Flags with Wireshark](../images/ipv6/08-stateless-address-autoconfiguration-slaac--06.png)
+![Examining the Router Advertisement Flags with Wireshark](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/08-stateless-address-autoconfiguration-slaac--06.png)
 
 *Figure 6. Examining the Router Advertisement Flags with Wireshark*
 

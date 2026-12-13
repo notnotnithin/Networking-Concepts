@@ -8,7 +8,7 @@
 
 When an autonomous system border router (ASBR) redistributes an external route into the OSPF domain, **it creates and floods a Type 5 LSA** into the area it connects to. The LSA is forwarded unchanged by area border routers and reaches all routers in normal OSPF areas.
 
-![External LSA Type 5](../images/ospf/29-external-route-types-e1-and-e2--01.svg)
+![External LSA Type 5](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--01.svg)
 
 *Figure 1. LSA Type 5.*
 
@@ -69,7 +69,7 @@ The default metric type is 2 (E2) on all Cisco IOS and IOS-XE routers, when redi
 
 When a router compares multiple LSAs Type 5 for the same destination and the metric type inside the LSA is set to 2, the router compares ONLY the metric value in the LSA. It does not consider the OSPF cost to reach the ASBR that advertised the LSA. For example, both ASBRs 1.1.1.1 and 2.2.2.2 redistribute external subnet 172.16.1.0/24 into the OSPF domain. The metric type is, by default, type 2. Every router in the OSPF domain compares ONLY the metric in the LSAs and selects the path via ASBR 1.1.1.1 as best because it has a lower metric (10) than ASBR 2.2.2.2 (20). The router does not consider the total OSPF cost to reach each of the ASBRs.
 
-![External Metric Type 2 (E2)](../images/ospf/29-external-route-types-e1-and-e2--02.svg)
+![External Metric Type 2 (E2)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--02.svg)
 
 *Figure 2. External Metric Type 2 (E2).*
 
@@ -85,7 +85,7 @@ the E1 cost in the LSA Type 5 + the cost of reaching the ASBR
 
 In other words, the total cost to reach the external network is the sum of the E1 metric plus the cost to reach the ASBR. Let's consider the following example. Both ASBRs 1.1.1.1 and 2.2.2.2 redistribute external subnet 172.16.1.0/24 into the OSPF domain. The metric type is set to type 1. The router in the OSPF domain calculates the best path to 172.16.1.0/24 based on its cost to reach the ASBR plus the cost inside the LSA Type 5. Hence, the best path to the external network is via ASBR 2.2.2.2.
 
-![External Metric Type 1 (E1)](../images/ospf/29-external-route-types-e1-and-e2--03.svg)
+![External Metric Type 1 (E1)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--03.svg)
 
 *Figure 3. External Metric Type 1 (E1).*
 
@@ -95,7 +95,7 @@ Notice that if you change the metric type to E2, the best path will be via ASBR 
 
 When both E1 and E2 routes to the same destination exist, **the E1 route is preferred over the E2 route**, regardless of the cost (metric) of the E2 route. That's because E1 external routes provide a more comprehensive metric by considering internal and external costs, while E2 only considers external costs.
 
-![Both E1 and E2 routes exist for the same destination](../images/ospf/29-external-route-types-e1-and-e2--04.svg)
+![Both E1 and E2 routes exist for the same destination](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--04.svg)
 
 *Figure 4. Both E1 and E2 routes exist for the same destination.*
 
@@ -119,7 +119,7 @@ From an OSPF design perspective, choosing between E1 and E2 routes depends on th
 
 Consider the following example. It can be slightly exaggerated, but it is designed to emphasize the decision point. Two ASBR routers (1.1.1.1 and 2.2.2.2) redistribute the external network 172.16.0.0/16 from EIGRP into the OSPF domain using the E2 metric type. **The two ASBR routes are at the exact location in the network**— in the same data center, the same cabinet.
 
-![Metric Type 2 (E2) Usecase](../images/ospf/29-external-route-types-e1-and-e2--05.svg)
+![Metric Type 2 (E2) Usecase](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--05.svg)
 
 *Figure 5. Metric Type 2 (E2) Usecase.*
 
@@ -131,7 +131,7 @@ Therefore, using E1 will make no significant difference because internal paths w
 
 However, let's look at the same example, with the only difference being that **the ASBRs are no longer at the same location** but at the opposite ends of the network, as shown in the diagram below.
 
-![E2 inefficiency](../images/ospf/29-external-route-types-e1-and-e2--06.svg)
+![E2 inefficiency](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--06.svg)
 
 *Figure 6. E2 inefficiency.*
 
@@ -143,7 +143,7 @@ Now, if we analyze the traffic paths from different network parts, we can see ma
 
 In scenarios with multiple ASBR routers located at different places in the OSPF network, it is much more optimal from a traffic path point of view to use the metric-type E1. E1 is beneficial because it lets OSPF account for the full cost across different internal paths. The total cost (internal+external) is evaluated, which ensures the most efficient exit point is chosen.
 
-![Metric Type 1 (E1) Usecase](../images/ospf/29-external-route-types-e1-and-e2--07.svg)
+![Metric Type 1 (E1) Usecase](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/29-external-route-types-e1-and-e2--07.svg)
 
 *Figure 7. Metric Type 1 (E1) Usecase.*
 

@@ -45,7 +45,7 @@ This means each subnet spans 16 values in the third octet. If we imagine a line 
 
 Now we check where 42 (the third octet of our IP) fits on that line. 42 sits between 32 and 48. The closest lower multiple is 32, so that is the subnet ID value for the third octet, as shown in the diagram below.
 
-![Find the Subnet ID of 172.16.42.5/20](../images/ip-subnetting/15-find-subnet-id-class-b--01.svg)
+![Find the Subnet ID of 172.16.42.5/20](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/15-find-subnet-id-class-b--01.svg)
 
 *Figure 1. Find the Subnet ID of 172.16.42.5/20.*
 
@@ -54,7 +54,7 @@ Next, we need to see where the IP address's decimal value in the third octet lie
 - If the mask octet is 255, we copy the IP's octet decimal value. These apply to octets 1 and 2, where the mask is 255.
 - If the mask octet is 0, we change the IP's octet decimal value to 0. This applies to octet 4, where the 0.
 
-![Applying the rules.](../images/ip-subnetting/15-find-subnet-id-class-b--02.svg)
+![Applying the rules.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/15-find-subnet-id-class-b--02.svg)
 
 *Figure 2. Applying the rules.*
 
@@ -80,7 +80,7 @@ This means each subnet spans 64 values in the third octet. If we imagine a line 
 
 Now we check where 144 (the third octet of our IP) fits on that line. 144 sits between 128 and 192. The closest lower multiple is 128, so that is the subnet ID value for the third octet, as shown in the diagram below.
 
-![Find the Subnet ID of 172.16.144.115/18](../images/ip-subnetting/15-find-subnet-id-class-b--03.svg)
+![Find the Subnet ID of 172.16.144.115/18](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/15-find-subnet-id-class-b--03.svg)
 
 *Figure 3. Find the Subnet ID of 172.16.144.115/18.*
 
@@ -90,7 +90,7 @@ Next, we apply the mask rules.
 - The third octet becomes 128 because that is the block start.
 - The fourth octet becomes 0 because the mask is 0 there.
 
-![Applying the rules for example 2.](../images/ip-subnetting/15-find-subnet-id-class-b--04.svg)
+![Applying the rules for example 2.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/15-find-subnet-id-class-b--04.svg)
 
 *Figure 4. Applying the rules for example 2.*
 
@@ -113,7 +113,7 @@ Now you know how to find the subnet ID, the broadcast address, and the number of
 
 Try solving the five examples in the table below using the same method you learned.
 
-![Class B examples](../images/ip-subnetting/15-find-subnet-id-class-b--05.svg)
+![Class B examples](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/15-find-subnet-id-class-b--05.svg)
 
 *Table 1. Class B examples for practicing.*
 

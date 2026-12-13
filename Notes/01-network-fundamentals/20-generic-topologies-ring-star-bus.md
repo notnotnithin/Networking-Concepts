@@ -21,7 +21,7 @@ Before we dive in, let's first clear the term "topology" for those who may not b
 
 In networking, especially in modern days, we separate the networking topology into physical and logical ones, as shown in the diagram below.
 
-![Physical vs. Logical Topology](../images/network-fundamentals/20-generic-topologies-ring-star-bus--01.svg)
+![Physical vs. Logical Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--01.svg)
 
 *Figure 1. Physical vs. Logical Topology.*
 
@@ -38,13 +38,13 @@ When you read “*topology*” in the Cisco exam environment, always ask yoursel
 
 Now let's walk through the most fundamental topology types with an example. Let's say we have six nodes numbered 1 through 6, as shown in the diagram below. How many different ways of interconnecting them can you come up with?
 
-![Six nodes to interconnect.](../images/network-fundamentals/20-generic-topologies-ring-star-bus--02.svg)
+![Six nodes to interconnect.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--02.svg)
 
 *Figure 2. Six nodes to interconnect.*
 
 Well, you can probably come up with a lot of different variants of interconnecting the nodes. However, the terms: Ring, Star, and Bus refer to the most fundamental ones, as shown in the diagram below.
 
-![Ring, Start and Bus topologies.](../images/network-fundamentals/20-generic-topologies-ring-star-bus--03.svg)
+![Ring, Start and Bus topologies.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--03.svg)
 
 *Figure 3. Ring, Start and Bus topologies.*
 
@@ -54,7 +54,7 @@ Let's dive into each one in more detail and see what its properties are and wher
 
 In a ring topology, each device connects **to exactly two others** — forming a closed loop or ring. Data travels in both directions from one device to the next until it reaches its destination. For example, if node 3 wants to reach node 6, it must pass through nodes 4 and 5, as shown in the diagram below.
 
-![Ring Topology Path](../images/network-fundamentals/20-generic-topologies-ring-star-bus--04.svg)
+![Ring Topology Path](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--04.svg)
 
 *Figure 4. Ring topology traffic path.*
 
@@ -66,13 +66,13 @@ At this point, you may be wondering - where can I encounter a ring topology in t
 
 Well, there are a few use cases that still use physical ring topology - **Oil and Gas pipes** over vast distances and underground tunnels of mines. For example, when oil and gas pipelines are built across long distances, **a fiber-optic cable is usually installed along with the pipeline**. This is done during construction because it’s cheaper to lay the cable at the same time. The fiber cable is used for monitoring and control of pipeline operations, such as leak detection and pressure monitoring.
 
-![Oil Pipe](../images/network-fundamentals/20-generic-topologies-ring-star-bus--05.svg)
+![Oil Pipe](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--05.svg)
 
 *Figure 5. Oil Pipe.*
 
 Because of the availability of only a single fiber cable, **you cannot really connect the routers in any other way** other than a ring topology, as shown in the diagram below.
 
-![Real Ring Topology](../images/network-fundamentals/20-generic-topologies-ring-star-bus--06.svg)
+![Real Ring Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--06.svg)
 
 *Figure 6. Ring - real world example.*
 
@@ -82,7 +82,7 @@ However, this ring topology has some significant challenges. For example, it is 
 
 The star topology is **by far the most common in modern LANs**. Every device connects to a central device, like an aggregation switch. The central device acts as the connection point for all communications, as shown in the diagram below. For example, to go from node 3 to node, the traffic always goes via node 1.
 
-![Star Topology Path](../images/network-fundamentals/20-generic-topologies-ring-star-bus--07.svg)
+![Star Topology Path](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--07.svg)
 
 *Figure 7. A start topology example.*
 
@@ -90,7 +90,7 @@ If one device fails, it doesn’t affect others. However, if the central switch 
 
 Ethernet switched networks today are essentially star topologies. Each computer has a dedicated link to a switch, and the switch handles forwarding traffic intelligently, as shown in the diagram below.
 
-![Star Topology Example](../images/network-fundamentals/20-generic-topologies-ring-star-bus--08.svg)
+![Star Topology Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--08.svg)
 
 *Figure 8. Example of a start topology.*
 
@@ -104,7 +104,7 @@ In a bus network, all devices share a single communication line — the “bus.�
 
 The main property of the bus is that every node can communicate with every other "*directly*", without passing through any intermediate node, as shown in the diagram below.
 
-![Bus Topology Path](../images/network-fundamentals/20-generic-topologies-ring-star-bus--09.svg)
+![Bus Topology Path](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--09.svg)
 
 *Figure 9. Bus.*
 
@@ -112,7 +112,7 @@ Today, we don’t use bus topology in modern LANs. Switches have replaced that s
 
 Bus topology nowadays refers to what we call the shared segment. It is used to describe logical topologies where every host can communicate with every other directly.
 
-![Example of a real bus topology](../images/network-fundamentals/20-generic-topologies-ring-star-bus--10.svg)
+![Example of a real bus topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--10.svg)
 
 *Figure 10. Bus example.*
 
@@ -126,7 +126,7 @@ We cannot finish the topic of topologies without quickly going through a few mor
 
 The tree topology (also called a hierarchical topology) combines characteristics of multiple stars. Think of it like an upside-down tree: there’s a “root” device (maybe a core switch), branches, and leaves.
 
-![Tree topology](../images/network-fundamentals/20-generic-topologies-ring-star-bus--11.svg)
+![Tree topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--11.svg)
 
 *Figure 11. Tree topology.*
 
@@ -138,7 +138,7 @@ The tree topology is found everywhere in today's networks - from spanning-tree l
 
 The mesh topology takes reliability to the next level. In a mesh network, every device is connected to every other device, providing several possible paths for data to travel.
 
-![Full-mesh](../images/network-fundamentals/20-generic-topologies-ring-star-bus--12.svg)
+![Full-mesh](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/20-generic-topologies-ring-star-bus--12.svg)
 
 *Figure 12. Full-mesh.*
 

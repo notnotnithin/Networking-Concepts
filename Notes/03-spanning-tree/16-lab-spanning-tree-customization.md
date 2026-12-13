@@ -14,13 +14,13 @@ At the end of the lesson, in the download section, you can get both the EVE-NG a
 
 We will use the topology shown in the diagram below. We have four switches, allowing the topology to be run in the Cisco CML Free edition, which supports up to five devices.
 
-![Lab Initial Topology](../images/spanning-tree/16-lab-spanning-tree-customization--01.svg)
+![Lab Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--01.svg)
 
 *Figure 1. Lab Initial Topology.*
 
 Notice that we have two VLANs, 10 and 20, in addition to the default VLAN 1. SW1 is configured as the root bridge for VLAN 10, while SW2 is configured as the root for VLAN 20. All links are 10 Mbps Ethernet with a default STP cost of 100. The following diagram shows the loop-free paths for each VLAN.
 
-![Lab Initial Topology](../images/spanning-tree/16-lab-spanning-tree-customization--02.svg)
+![Lab Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--02.svg)
 
 *Figure 2. Lab Loop-free Topologies.*
 
@@ -50,7 +50,7 @@ Let's recall that the Spanning-Tree Algorithm (STA) uses four steps to calculate
 3. The lowest sender bridge ID
 4. The lowest sender port ID
 
-![STA for selecting the root port](../images/spanning-tree/16-lab-spanning-tree-customization--03.svg)
+![STA for selecting the root port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--03.svg)
 
 *Figure 3. STA for selecting the root port.*
 
@@ -60,7 +60,7 @@ In the previous lessons, we saw how we could change a switch’s bridge ID to ma
 
 Now, let's see how we can reconfigure the spanning-tree topology for vlan 10 in such a way that the traffic from SW4 to SW1 goes via SW2, as shown below.
 
-![Changing SW4's root port](../images/spanning-tree/16-lab-spanning-tree-customization--04.svg)
+![Changing SW4's root port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--04.svg)
 
 *Figure 4. Changing SW4's root port.*
 
@@ -70,7 +70,7 @@ Notice that in the current topology on the left, SW4's root port is 0/2, which d
 
 Each active switch port has a root path cost. This cost is **the total cost**a BPDU collects as it moves through the network. When a switch receives a BPDU, it adds the port cost of the receiving port to the BPDU’s root path cost.
 
-![STP port cost](../images/spanning-tree/08-spanning-tree-port-roles--03.svg)
+![STP port cost](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--03.svg)
 
 *Figure 5. STP port cost.*
 
@@ -169,7 +169,7 @@ VLAN0010         24586 aabb.cc00.1100       200    2   20  15  Et0/3
 
 The following diagram shows illustrates the state of VLAN10's topology before and after the change. Before the change, SW4's interface Eth0/2 was the lowest cost path to the root, with a total cost of 100.
 
-![Vlan 10's topology after the change](../images/spanning-tree/16-lab-spanning-tree-customization--06.svg)
+![Vlan 10's topology after the change](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--06.svg)
 
 *Figure 6. Vlan 10's topology after the change.*
 
@@ -183,7 +183,7 @@ Now, let's see how we can reconfigure the spanning-tree topology for vlan 20 in 
 - VLAN20's root bridge must generate configuration BPDUs every second. Currently, it does so every 2 seconds.
 - Switches must wait 10 seconds before invalidating the best BPDU. Currently, they wait 20 seconds.
 
-![Changing SW1's root port](../images/spanning-tree/16-lab-spanning-tree-customization--07.svg)
+![Changing SW1's root port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--07.svg)
 
 *Figure 7. Changing SW1's root port.*
 
@@ -191,7 +191,7 @@ Now, let's see how we can reconfigure the spanning-tree topology for vlan 20 in 
 
 The fourth factor in an STP algorithm is the port ID. The port ID is a 16-bit value that has two components: 8 bits for port priority and 8 bits for the port number.
 
-![STP port ID](../images/spanning-tree/16-lab-spanning-tree-customization--08.svg)
+![STP port ID](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/16-lab-spanning-tree-customization--08.svg)
 
 *Figure 8. STP port ID.*
 

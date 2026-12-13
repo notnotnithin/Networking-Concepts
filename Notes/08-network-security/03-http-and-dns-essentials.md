@@ -10,7 +10,7 @@ This lesson continues our exploration of TCP/IP protocols that are important in 
 
 Web browsing relies on the network to transport data between a client and a server. Hence, it uses the client-server model. In the example that happens right now, the client is your device, and the server is networkcademy.io, hosted on Amazon AWS, as shown in the diagram below.
 
-![Web Browsing, Client-Server model](../images/network-security/03-http-and-dns-essentials--01.svg)
+![Web Browsing, Client-Server model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--01.svg)
 
 *Figure 1. Web Browsing, Client-Server model.*
 
@@ -23,7 +23,7 @@ The process is pretty well known to everyone and doesn't need any special explan
 
 The most important aspect of the client side is that the user is an actual human being. **Humans are not good at remembering numbers**, especially IP addresses. That's why web browsing is designed to use web addresses in human-readable text instead of IP addresses, as shown below.
 
-![Why do we need DNS?](../images/network-security/03-http-and-dns-essentials--02.svg)
+![Why do we need DNS?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--02.svg)
 
 *Figure 2. Why do we need DNS?*
 
@@ -36,7 +36,7 @@ First, the user provides the browser with the name of the web page they want to 
 - Now the browser can send **a TCP connection request (SYN)** to that IP address. It sends the request using port 80, the standard port for HTTP.
 - After **the TCP three-way handshake (SYN, SYN-ACK, ACK)** completes successfully, the browser then starts downloading the requested web page.
 
-![DNS Resolution](../images/network-security/03-http-and-dns-essentials--03.svg)
+![DNS Resolution](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--03.svg)
 
 *Figure 3. DNS Resolution.*
 
@@ -48,7 +48,7 @@ Now, let's focus on the following statement: "*The browser opens the requested w
 
 URI stands for Uniform Resource Identifier (URI). A URI tells the browser which server to connect to and what page to load. The following diagram shows the structure of a URI.
 
-![Structure of URI](../images/network-security/03-http-and-dns-essentials--04.svg)
+![Structure of URI](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--04.svg)
 
 *Figure 4. Structure of URI.*
 
@@ -64,7 +64,7 @@ In the URI example http://www.networkacademy.io/ccna, the browser knows to use H
 
 Most websites have many pages. When you click links on a site like networkacademy.io, you’re going from one page to another. Each link leads to a different URI behind the scenes. For example, the website's root or **default home page** is at the web page **/** (forward slash), as shown in the diagram below.
 
-![URI Examples](../images/network-security/03-http-and-dns-essentials--05.svg)
+![URI Examples](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--05.svg)
 
 *Figure 5. URI Examples.*
 
@@ -74,7 +74,7 @@ Then, each internal web page has a URI, as you can see in the examples above.
 
 Sometimes the local DNS server doesn’t already know the answer to the DNS Request. When that happens, it uses a process called ****recursive DNS lookup****, where it asks other DNS servers for help. The diagram below breaks down the process into five steps:
 
-![Recursive DNS lookup](../images/network-security/03-http-and-dns-essentials--06.svg)
+![Recursive DNS lookup](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--06.svg)
 
 *Figure 6. Recursive DNS lookup.*
 
@@ -92,7 +92,7 @@ Once a client (like a web browser) makes a three-way handshake and establishes a
 
 HTTP has several commands, but the most common is the GET request. When the browser wants a file, it sends an HTTP GET request with the file’s name. If the server has the file and chooses to send it, it replies with a GET response, return code 200 OK, and the file’s content. If the file doesn’t exist, the server sends back code 404, meaning file not found. Most browsers simply display a “page not found” message instead of showing the 404 error.
 
-![HTTP Request/Response](../images/network-security/03-http-and-dns-essentials--07.svg)
+![HTTP Request/Response](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--07.svg)
 
 *Figure 7. HTTP Request/Response.*
 
@@ -120,7 +120,7 @@ Web browsers and servers started showing up in the early 1990s. The IETF eventua
 - No connection reuse, so it creates many TCP connections. This is slow and inefficient.
 - No support for pipelining or multiplexing.
 
-![HTTP 1.0](../images/network-security/03-http-and-dns-essentials--08.svg)
+![HTTP 1.0](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--08.svg)
 
 *Figure 8. HTTP 1.0.*
 
@@ -130,7 +130,7 @@ Web browsers and servers started showing up in the early 1990s. The IETF eventua
 - Supports multiple requests on the same TCP connection, but only one at a time (no pipelining).
 - Still suffers from head-of-line (HOL) blocking — next request must wait for the previous one to finish.
 
-![HTTP 1.1](../images/network-security/03-http-and-dns-essentials--09.svg)
+![HTTP 1.1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--09.svg)
 
 *Figure 9. HTTP 1.1.*
 
@@ -149,7 +149,7 @@ A secure connection starts the same way—with a TCP connection—but before sen
 - Uses binary format (not text like HTTP/1.x), which is more efficient.
 - Still uses TCP, so it still has HOL blocking at the transport layer.
 
-![HTTP 2.0](../images/network-security/03-http-and-dns-essentials--10.svg)
+![HTTP 2.0](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--10.svg)
 
 *Figure 10. HTTP 2.0.*
 
@@ -166,7 +166,7 @@ HTTP/3 became official in 2022 through several RFCs, especially [RFC 9114](https
 - Faster connection setup using 0-RTT (zero round-trip time).
 - Better performance over unreliable networks (mobile, Wi-Fi).
 
-![HTTP 3.0](../images/network-security/03-http-and-dns-essentials--11.svg)
+![HTTP 3.0](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--11.svg)
 
 *Figure 11. HTTP 3.0.*
 
@@ -191,7 +191,7 @@ Now, let's examine why understanding Layer 7 protocols is crucial in the context
 
 Let's start with domain name resolution. If the local router has an ACL that blocks UDP destination port 53, then DNS will not work for all name resolution queries. Practically, this completely stops the Internet access of the local network, as shown in the diagram below.
 
-![ACL blocking DNS requests](../images/network-security/03-http-and-dns-essentials--12.svg)
+![ACL blocking DNS requests](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/03-http-and-dns-essentials--12.svg)
 
 *Figure 12. ACL blocking DNS requests.*
 

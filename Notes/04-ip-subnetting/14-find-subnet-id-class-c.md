@@ -18,7 +18,7 @@ In decimal, this means that an IP address is made of four decimal values between
 
 The ****interesting octet**** is the only octet in the subnet mask that is not 255 or 0, as shown in the diagram below.
 
-![What is the interesting octet?](../images/ip-subnetting/14-find-subnet-id-class-c--01.svg)
+![What is the interesting octet?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--01.svg)
 
 *Figure 1. What is the interesting octet?*
 
@@ -32,7 +32,7 @@ To understand the concept even further, let's walk through several examples:
 
 The ****pattern value**** comes from the formula 256 minus the value of the interesting octet, as shown in the diagram below.
 
-![What is the pattern value?](../images/ip-subnetting/14-find-subnet-id-class-c--02.svg)
+![What is the pattern value?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--02.svg)
 
 *Figure 2. What is the pattern value?*
 
@@ -63,7 +63,7 @@ In this example, we want to find the subnet ID, the broadcast address, and the n
 
 Next, we divide a line from 0 to 256 into multiples of the pattern value (128). Then we find where the IP's fourth octet value is located on the line, as shown in the diagram below.
 
-![Find the Subnet ID of 10.2.2.163/25.](../images/ip-subnetting/14-find-subnet-id-class-c--03.svg)
+![Find the Subnet ID of 10.2.2.163/25.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--03.svg)
 
 *Figure 3. Find the Subnet ID of 10.2.2.163/25.*
 
@@ -98,7 +98,7 @@ Let's see another example. Let's find the subnet ID, the broadcast address, and 
 
 Next, we divide a line from 0 to 256 into multiples of the pattern value (32). Then we find where the IP's fourth octet value is located on the line, as shown in the diagram below.
 
-![Finding the Subnet ID, example 2](../images/ip-subnetting/14-find-subnet-id-class-c--04.svg)
+![Finding the Subnet ID, example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--04.svg)
 
 *Figure 4. Finding the Subnet ID, example 2.*
 
@@ -133,7 +133,7 @@ In this example, we want to find the subnet ID, the broadcast address, and the n
 
 Next, we divide a line from 0 to 256 into multiples of the pattern value (8). Then we find where the IP's fourth octet value is located on the line, as shown in the diagram below.
 
-![Figure x. Find the Subnet ID of 192.168.1.188/29.](../images/ip-subnetting/14-find-subnet-id-class-c--05.svg)
+![Figure x. Find the Subnet ID of 192.168.1.188/29.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--05.svg)
 
 *Figure 5. Find the Subnet ID of 192.168.1.188/29.*
 
@@ -163,7 +163,7 @@ Again, we didn't use any binary math.
 
 In this example, we will summarize everything into a single diagram. You should have a pretty good idea how this process works.
 
-![Find the Subnet ID of 192.168.1.5/28.](../images/ip-subnetting/14-find-subnet-id-class-c--06.svg)
+![Find the Subnet ID of 192.168.1.5/28.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--06.svg)
 
 *Figure 6. Find the Subnet ID of 192.168.1.5/28.*
 
@@ -173,7 +173,7 @@ At this point, you have seen how to calculate the subnet ID, broadcast address, 
 
 Try to solve the following five examples, shown in the table below, using the method we have shown.
 
-![Find the subnet ID, examples table](../images/ip-subnetting/14-find-subnet-id-class-c--07.svg)
+![Find the subnet ID, examples table](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/14-find-subnet-id-class-c--07.svg)
 
 *Table 1. Find the subnet ID, examples table.*
 

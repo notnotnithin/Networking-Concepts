@@ -18,7 +18,7 @@ In a typical three-tier network design, end devices connect to the access layer 
 
 Since edge ports are always in the designated state, **they send BPDUs every two seconds**, as shown in the diagram below. This is part of the spanning tree protocol (STP) 's normal behavior, which helps prevent loops by allowing switches to share topology information.
 
-![Use case #1: Edge ports sending BPDUs (animation)..)](../images/spanning-tree/24-bpdu-filter--01.gif)
+![Use case #1: Edge ports sending BPDUs (animation)..)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/24-bpdu-filter--01.gif)
 
 *Figure 1. Use case #1: Edge ports sending BPDUs (animation).*
 
@@ -34,7 +34,7 @@ To reduce this risk, highly secure organizations need a mechanism to disable STP
 
 Let's look at another use case. Imagine two different organizations needing to interconnect their Layer 2 networks. Each organization's network has a different STP domain with **its own designated root bridge**. What will happen if the organizations interconnect their networks via an Ethernet connection, as shown in the diagram below?
 
-![BPDU Filter Scenario two](../images/spanning-tree/24-bpdu-filter--02.svg)
+![BPDU Filter Scenario two](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/24-bpdu-filter--02.svg)
 
 *Figure 2. Use case #2: Inter-organization link.*
 
@@ -54,7 +54,7 @@ ACC1(config)# spanning-tree portfast bpdufilter default
 
 As the command itself implies, it enables bpdufilter on PortFast-enabled ports (called edge ports), as shown in the diagram below.
 
-![BPDU Filter Default](../images/spanning-tree/24-bpdu-filter--03.svg)
+![BPDU Filter Default](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/24-bpdu-filter--03.svg)
 
 *Figure 3. BPDU Filter Default.*
 
@@ -114,7 +114,7 @@ Now, let's quickly discuss and compare the two features configured globally.
 - With **bpduguard default**, an edge port is put in an error-disable state if it receives a BPDU. This means the port goes down and must be re-enabled manually or with err-disable recovery. The feature is designed to protect the network by stopping a potential loop immediately.
 - With **bpdufilter default**, an edge port stops transmitting BPDUs out (20 sec after initialization). If it receives a BPDU, it disables PortFast and becomes a regular STP port.
 
-![BPDUFilter vs BPDUGuard](../images/spanning-tree/24-bpdu-filter--04.svg)
+![BPDUFilter vs BPDUGuard](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/24-bpdu-filter--04.svg)
 
 *Figure 2. BPDUFilter vs BPDUGuard.*
 
@@ -136,7 +136,7 @@ This form of BPDU Filter **drops all BPDUs in both directions on a port**, effec
 
 This setup is often used **to create separate STP domains**. But keep in mind, if you have redundant links between these domains, STP won't protect against loops on these ports. It's up to the network administrator to ensure no physical loops exist, as shown in the example below.
 
-![Disabling STP on a port.](../images/spanning-tree/24-bpdu-filter--05.svg)
+![Disabling STP on a port.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/24-bpdu-filter--05.svg)
 
 *Figure x. Disabling STP on a port.*
 

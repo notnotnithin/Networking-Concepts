@@ -12,13 +12,13 @@ This lesson begins our discussions on the fundamentals of Layer 4 (Transport Lay
 
 Let's start discussing the layer 4 protocols with the Transmission Control Protocol (TCP). The following diagram shows the TCP header format. Pay special attention to the source and destination port fields, which are 16 bits long. This gives 216 (65,536) possible port numbers.
 
-![TCP Header Format](../images/network-security/02-tcp-and-udp-essentials--01.svg)
+![TCP Header Format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--01.svg)
 
 *Figure 1. TCP Header Format.*
 
 In the context of ACLs, the most important fields in a packet are the source and destination MAC addresses, source and destination IP addresses, and source and destination port numbers, as shown in the diagram below.
 
-![Important fields in context of ACLs](../images/network-security/02-tcp-and-udp-essentials--02.svg)
+![Important fields in context of ACLs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--02.svg)
 
 *Figure 2. Important fields in context of ACLs.*
 
@@ -31,7 +31,7 @@ ACLs use these fields to decide whether to allow or block traffic. For example, 
 
 To understand the layer 4 protocols, let's first discuss why we need to have TCP/UDP ports in the layer 4 header. Let's look at the example shown in the diagram below. We have a server that runs many applications at the same time. For example, it runs a Web server, a Minecraft server, and an FTP server ****all at once****.
 
-![Why do we need TCP ports?](../images/network-security/02-tcp-and-udp-essentials--03.svg)
+![Why do we need TCP ports?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--03.svg)
 
 *Figure 3. Why do we need TCP ports?*
 
@@ -47,7 +47,7 @@ Without port numbers, the device wouldn’t know where to deliver the data once 
 
 Multiplexing using port numbers allows devices to handle many connections at the same time. When packets arrive at a device, the port number helps the device determine which application should receive the data, as shown in the diagram below.
 
-![Multiplexing using TCP ports](../images/network-security/02-tcp-and-udp-essentials--04.svg)
+![Multiplexing using TCP ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--04.svg)
 
 *Figure 4. Multiplexing using TCP ports.*
 
@@ -85,7 +85,7 @@ Now that we have seen what the port number is, let's take a closer look at anoth
 
 Sockets allow devices to know where to send and receive the actual data in the packet's payload. A pair of sockets defines a unique TCP connection called **a TCP session**, as shown in the diagram below.
 
-![What is a socket?](../images/network-security/02-tcp-and-udp-essentials--05.svg)
+![What is a socket?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--05.svg)
 
 *Figure 5. What is a socket?*
 
@@ -115,7 +115,7 @@ Now let's shift our focus to the connection establishment process. During this s
 
 The setup process is called ****the three-way handshake****. The following diagram visualizes how it works:
 
-![What is a TCP session?](../images/network-security/02-tcp-and-udp-essentials--06.svg)
+![What is a TCP session?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--06.svg)
 
 *Figure 6. What is a TCP session?*
 
@@ -127,7 +127,7 @@ Once this handshake is done, data can start flowing between the client and serve
 
 When it’s time to end the connection, TCP uses a four-step process called termination, as shown in the diagram below:
 
-![TCP Session Termination](../images/network-security/02-tcp-and-udp-essentials--07.svg)
+![TCP Session Termination](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--07.svg)
 
 *Figure 7. TCP Session Termination.*
 
@@ -147,7 +147,7 @@ Now, let's shift our focus to UDP by first comparing the two protocols. UDP does
 
 The following diagram compares the two protocols. Note the header size of each one. It is one of the primary differences.
 
-![TCP vs. UDP](../images/network-security/02-tcp-and-udp-essentials--08.svg)
+![TCP vs. UDP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--08.svg)
 
 *Figure 8. TCP vs. UDP.*
 
@@ -157,7 +157,7 @@ You can clearly see that TCP offers more services to applications. UDP does not 
 
 Unlike TCP, UDP is connectionless. It does not provide reliability, error recovery, data reordering, or breaking large data into smaller parts for transmission. It is faster and more efficient due to the smaller header size, as shown in the diagram below.
 
-![UDP Header Format](../images/network-security/02-tcp-and-udp-essentials--09.svg)
+![UDP Header Format](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-security/02-tcp-and-udp-essentials--09.svg)
 
 *Figure 9. UDP Header Format.*
 

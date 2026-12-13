@@ -34,7 +34,7 @@ This ICMPv6 message is then encapsulated in an IPv6 packet. For source address a
 
 In our example, PC1 wants to send the NS message to the node with IP address FE80::20C:CFF:FECC: CCCC. Having the above logic in mind, the node that has that IPv6 address must have joint the solicited-node group generated from that address - FF02::1:FFCC:CCCC.
 
-![IPv6 Neighbor Solicitation Message](../images/ipv6/07-neighbor-discovery-protocol--01.png)
+![IPv6 Neighbor Solicitation Message](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/07-neighbor-discovery-protocol--01.png)
 
 *Figure 1. IPv6 Neighbor Solicitation Message*
 
@@ -51,7 +51,7 @@ When PC3 gets the Neighbor Solicitation message from PC1, it will look at the Ta
 
 Let's examine in detail all values in the message. In the ICMPv6 header, PC3 sets the Type field to 136, which means that this is a NA message. In the *Target*field, P3 sets the IPv6 address and in the *Link-local Address* field, it sets the physical address of the interface configured with this IPv6.
 
-![IPv6 Neighbor Advertisement Message](../images/ipv6/07-neighbor-discovery-protocol--02.png)
+![IPv6 Neighbor Advertisement Message](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/07-neighbor-discovery-protocol--02.png)
 
 *Figure 2. IPv6 Neighbor Advertisement Message*
 
@@ -63,7 +63,7 @@ In the Ethernet header, PC3 sets its own physical address as source MAC and the 
 
 IPv6 routers attached to a local segment advertise their presence periodically via an ICMPv6 message called **Router Advertisement (RA)**. The message is destined to the ***all-nodes*** multicast address FF02::1 which means that every node on the segment receives and processes it. RA messages contain the *prefix*and the *prefix length* used on this segment as well as other parameters such as MTU. Cisco routers advertise their presence on a segment every 200 seconds by default.
 
-![IPv6 Router Advertisement Message](../images/ipv6/07-neighbor-discovery-protocol--03.png)
+![IPv6 Router Advertisement Message](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/07-neighbor-discovery-protocol--03.png)
 
 *Figure 3. IPv6 Router Advertisement Message*
 
@@ -73,7 +73,7 @@ Nodes use these messages for services such as Stateless Autoconfiguring (SLAAC) 
 
 As we said above, Cisco routers send Router Advertisement messages every 200 seconds by default. However, when a node is connected to a local segment, it sends out a message called Neighbor Solicitation that requests that routers generate Router Advertisements (RA) immediately rather than at their next scheduled time.
 
-![IPv6 Router Solicitation Message](../images/ipv6/07-neighbor-discovery-protocol--04.png)
+![IPv6 Router Solicitation Message](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/07-neighbor-discovery-protocol--04.png)
 
 *Figure 4. IPv6 Router Solicitation Message*
 

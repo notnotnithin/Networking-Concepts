@@ -14,7 +14,7 @@ At the end of the lesson, in the *Download*section, you can find the EVE-NG file
 
 Let's look at the basic topology shown in the diagram below, which we are going to use as a context in the upcoming LSA examples. What are the two building blocks of the topology that you can clearly distinguish?
 
-![Main building blocks of an OSPF Area](../images/ospf/12-lsa-types-1-2-3--01.svg)
+![Main building blocks of an OSPF Area](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--01.svg)
 
 *Figure 1. Main building blocks of an OSPF Area*
 
@@ -29,7 +29,7 @@ Let's walk through each link-state advertisement type in more detail and see how
 
 Every OSPF device creates a Router LSA for itself and sends it to all neighbors inside the area, as shown in the diagram below. The LSA is flooded until every device in the area has a copy.
 
-![LSA Type 1 - Router LSA](../images/ospf/12-lsa-types-1-2-3--02.svg)
+![LSA Type 1 - Router LSA](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--02.svg)
 
 *Figure 2. LSA Type 1 - Router LSA*
 
@@ -43,7 +43,7 @@ The Router LSA i**s uniquely identified by the RID** of the originating device a
 
 Every OSPF device creates and floods its own Router LSA inside the area, ensuring that all devices know the same LSAs. In other words, the process ensures that everyone inside an area knows about every OSPF device and its links, as shown in the diagram below.
 
-![All routers inside an area have all Router LSAs](../images/ospf/12-lsa-types-1-2-3--03.svg)
+![All routers inside an area have all Router LSAs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--03.svg)
 
 *Figure 3. All routers inside an area have all Router LSAs*
 
@@ -109,7 +109,7 @@ R1# show ip ospf database router 1.1.1.1
 
 We can learn that R1 has two interfaces that connect to two "Transit Networks." We can also see the IP addresses of each interface and the OSPF cost. Therefore, we can reconstruct the following topology from the information we have just learned.
 
-![R1's Type1 LSA](../images/ospf/12-lsa-types-1-2-3--04.svg)
+![R1's Type1 LSA](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--04.svg)
 
 *Figure 4. R1's Type1 LSA*
 
@@ -145,7 +145,7 @@ R1# show ip ospf database router 2.2.2.2
 
 We learned that R2 also has two interfaces connected to the same two transit networks. We learned the IP addresses and cost of each interface. Therefore, we can draw the following diagram from the information we've got so far.
 
-![R1 and R2's Type 1 LSAs](../images/ospf/12-lsa-types-1-2-3--05.svg)
+![R1 and R2's Type 1 LSAs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--05.svg)
 
 *Figure 5. R1 and R2's Type 1 LSAs*
 
@@ -190,7 +190,7 @@ From the first link section, we can learn that this is a point-to-point connecti
 
 Therefore, we can draw the following diagram from the information we have collected so far.
 
-![R1, R2 and R3's Type 1 LSAs](../images/ospf/12-lsa-types-1-2-3--06.svg)
+![R1, R2 and R3's Type 1 LSAs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--06.svg)
 
 *Figure 6. R1, R2 and R3's Type 1 LSAs*
 
@@ -231,7 +231,7 @@ R1# show ip ospf database router 4.4.4.4
 
 Notice that R4 has a point-to-point link connecting to R3. The second link represents the P2P subnet, and the third link is a different connection to a "*Stub Network*" 10.30.1.0/24.
 
-![R1, R2, R3 and R4's Type 1 LSAs](../images/ospf/12-lsa-types-1-2-3--07.svg)
+![R1, R2, R3 and R4's Type 1 LSAs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--07.svg)
 
 *Figure 7. R1, R2, R3 and R4's Type 1 LSAs*
 
@@ -270,7 +270,7 @@ When a multi-access segment is represented as a Transit Network, **it means that
 
 Using the Router LSAs, we figured out that R1, R2, and R3 connect to a "Transit Network", as shown in the diagram below. But **how can we be 100% sure that the three routers really connect to the same multiaccess segment** - for example, to the same VLAN? Looking at the information available in the Router LSAs, can you be 100% sure? **No, you can't be**.
 
-![Why do OSPF need Network LSA?](../images/ospf/12-lsa-types-1-2-3--08.svg)
+![Why do OSPF need Network LSA?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--08.svg)
 
 *Figure 8. Why does OSPF need a Network LSA?*
 
@@ -278,7 +278,7 @@ We concluded that all three routers connect to the same segment because they hav
 
 No, it is not. The routers may be connected, as shown in the diagram below. Purely based on the IP addresses, you can't be sure whether they connect to the same multi-access network.
 
-![Router may connect to different segments](../images/ospf/12-lsa-types-1-2-3--09.svg)
+![Router may connect to different segments](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--09.svg)
 
 *Figure 9. The routers may connect to different segments*
 
@@ -290,7 +290,7 @@ First, recall that on multiaccess networks such as a traditional Ethernet VLAN, 
 
 The DR on any multiaccess segment **can undeniably tell which routers connect to that segment** because it establishes a full OSPF adjacency with them (which implies they have connectivity and exchange packets). Using this logic, the DR advertises an LSA Type 2, which lists all connected routers, as shown in the diagram below.
 
-![How does the Network LSA solve the problem?](../images/ospf/12-lsa-types-1-2-3--10.svg)
+![How does the Network LSA solve the problem?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--10.svg)
 
 *Figure 10. How does the Network LSA solve the problem?*
 
@@ -331,7 +331,7 @@ Neighbor ID     Pri   State           Dead Time   Address         Interface
 
 We can make the same check for the other transit network, 10.5.1.0/24, using the link-state database of any of the devices. In the end, we can construct the actual topology as shown in the diagram below.
 
-![Reconstructed topology using the link-state database](../images/ospf/12-lsa-types-1-2-3--11.svg)
+![Reconstructed topology using the link-state database](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--11.svg)
 
 *Figure 11. Reconstructed topology using the link-state database*
 
@@ -351,7 +351,7 @@ You have seen by now that OSPF uses the area concept to break down a large netwo
 
 **LSAs Type 1 and 2 are local to an OSPF area**. Area Border Routers (ABRs) do not forward LSAs Type 1 and 2 between areas, as shown in the diagram below.
 
-![How Areas reduce the size of the LSDB](../images/ospf/12-lsa-types-1-2-3--12.svg)
+![How Areas reduce the size of the LSDB](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/12-lsa-types-1-2-3--12.svg)
 
 *Figure 12. How Areas reduce the size of the LSDB*
 

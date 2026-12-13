@@ -12,7 +12,7 @@ In this lesson, we explain **what the OSI model is** in an easy and understandab
 
 To understand the OSI model, you must first understand what data encapsulation is. Let's explore the following example. Imagine you want **to send a letter to a friend** who lives in another city to invite him to your wedding. What if you send the letter without an envelope, with any information, such as the sender's and recipient's names, addresses, and postcodes? What if you simply write the letter and drop it in the mailbox at the post office?
 
-![Data encapsulation example with a letter](../images/network-fundamentals/02-understanding-the-osi-model--01.svg)
+![Data encapsulation example with a letter](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--01.svg)
 
 *Figure 1. Data encapsulation example with a letter.*
 
@@ -20,7 +20,7 @@ Most readers of this CCNA course are so young that **they've never sent a physic
 
 Let's examine the following two examples: a letter without an envelope (on the left) and one placed inside an envelope with all required information written on top (on the right). If you put those two into your mailbox, **which one will reach its intended recipient** and which one won't?
 
-![Two letters, with and without an envelope](../images/network-fundamentals/02-understanding-the-osi-model--02.svg)
+![Two letters, with and without an envelope](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--02.svg)
 
 *Figure 2. Two letters, with and without an envelope.*
 
@@ -28,7 +28,7 @@ It is pretty obvious, right? If you send a letter with no envelope and no additi
 
 To ensure that the information (the letter) is delivered to the correct recipient, we must **include additional information alongside the letter**, so that the postal service knows how to handle it (we encapsulate the data).
 
-![Data encapsulation example, a letter with an envelope.](../images/network-fundamentals/02-understanding-the-osi-model--03.svg)
+![Data encapsulation example, a letter with an envelope.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--03.svg)
 
 *Figure 3. Data encapsulation example, a letter with an envelope.*
 
@@ -54,7 +54,7 @@ The main idea is that sending letters equals sending information **by utilizing 
 
 Computer networks function similarly to the postal service. The difference is that they move digital information instead of paper letters. However, **you can’t just send raw data onto the network** and expect it to reach the destination, just like you can’t drop a plain letter into a mailbox and expect it to be delivered. The data **must be encapsulated with additional information** first, as shown in the diagram below.
 
-![Data encapsulated before send over the network](../images/network-fundamentals/02-understanding-the-osi-model--04.svg)
+![Data encapsulated before send over the network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--04.svg)
 
 *Figure 4. Data encapsulated before send over the network.*
 
@@ -67,7 +67,7 @@ Imagine a device (like your laptop) wants to send data onto the network. Let's s
 
 In the end, the simple Facebook message "Hey! What's up?" looks like a network packet **encapsulated with multiple headers**, as shown in the diagram below.
 
-![Data Encapsulation of a simple message](../images/network-fundamentals/02-understanding-the-osi-model--05.svg)
+![Data Encapsulation of a simple message](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--05.svg)
 
 *Figure 5. Data Encapsulation of a simple message.*
 
@@ -85,7 +85,7 @@ In the early days of networking, **different companies built their own systems**
 
 Additionally, to achieve the ultra-high speeds of today's networks, network devices **must precisely locate the information they need**, without examining headers that are irrelevant, as shown in the diagram below.
 
-![Why do we need the OSI model?](../images/network-fundamentals/02-understanding-the-osi-model--06.svg)
+![Why do we need the OSI model?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--06.svg)
 
 *Figure 6. Why do we need the OSI model?*
 
@@ -107,7 +107,7 @@ The OSI model, or Open Systems Interconnection model, is **a framework that brea
 
 The following example shows how data moves through the OSI layers and gets wrapped at each step before being sent over the network to the next device. Notice that each layer adds its own specific header with relevant information for the network function.
 
-![What is the OSI model?](../images/network-fundamentals/02-understanding-the-osi-model--07.svg)
+![What is the OSI model?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--07.svg)
 
 *Figure 7. What is the OSI model?*
 
@@ -115,7 +115,7 @@ The primary goal of the OSI model is to establish a standard and vendor-agnostic
 
 The following diagram illustrates each layer, with a brief description and the protocols that operate at that layer. Notice that in general, different network devices operate at different layers of the OSI model. This means that a network device **cares only for the headers up to a particular layer** and doesn't care about the rest of the headers in the message. For example, a switch only cares about the data link (layer 2) header, which consists of the source and destination MAC addresses. A router cares only about the layer 2 and layer 3 headers, and so on.
 
-![The 7 layers of the OSI model](../images/network-fundamentals/02-understanding-the-osi-model--08.svg)
+![The 7 layers of the OSI model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--08.svg)
 
 *Figure 8. The 7 layers of the OSI model.*
 
@@ -129,7 +129,7 @@ As a result, network professionals, through practice and real-world experience, 
 
 The following diagram shows a comparison of the OSI model (with 7 layers), the first version of TCP/IP (which had 4 layers), and the modern version of the TCP/IP model (with 5 layers).
 
-![OSI vs. TCP/IP models](../images/network-fundamentals/02-understanding-the-osi-model--09.svg)
+![OSI vs. TCP/IP models](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/02-understanding-the-osi-model--09.svg)
 
 *Figure 9. OSI vs. TCP/IP models.*
 

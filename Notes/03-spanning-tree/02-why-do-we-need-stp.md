@@ -23,7 +23,7 @@ Switches also flood two other types of frames:
 
 Figure 1 shows an example in which PC1 sends out a single broadcast frame. Based on the destination MAC address, switch 1 knows that this is broadcast and therefore, sends a copy out all its ports except the incoming one. So a copy of the frame goes to SW2 and SW3, which perform the same logic. Ultimately, every node in this broadcast domain gets a copy of this packet.
 
-![LAN with no redundant links](../images/spanning-tree/02-why-do-we-need-stp--01.gif)
+![LAN with no redundant links](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/02-why-do-we-need-stp--01.gif)
 
 *Figure 1. LAN with no redundant links*
 
@@ -37,7 +37,7 @@ If there is a looped switching topology like the one shown in figure 2 and there
 
 This happens when a BUM (broadcast, unknown-unicast, and multicast) frame loops around the switches **indefinitely**. A broadcast storm keeps going until a link is oversaturated and fails or a switch crashes because of a high CPU usage. To help you visualize this concept, we have created the animation shown in figure 2. Note that all port LEDs are blinking very rapidly, typically simultaneously and the switches are running at a very high CPU. The process will go on until something fails and break the loop. Let's look at why this happens?
 
-![Redundant LAN without Spanning-Tree](../images/spanning-tree/02-why-do-we-need-stp--02.gif)
+![Redundant LAN without Spanning-Tree](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/02-why-do-we-need-stp--02.gif)
 
 *Figure 1. Redundant LAN without Spanning-Tree*
 

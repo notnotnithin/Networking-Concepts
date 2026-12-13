@@ -10,7 +10,7 @@
 
 One of the most common local-area deployments is the ***Small-Office / Home-Office*** LAN (SOHO). It is a small computer network usually built of one Ethernet switch, one router, and one wireless access point. The LAN uses Ethernet cables to connect different end-devices to one of the switch ports.
 
-![Typical SOHO LAN](../images/ethernet/03-type-of-lans--01.gif)
+![Typical SOHO LAN](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/03-type-of-lans--01.gif)
 
 *Figure 1. Typical SOHO LAN*
 
@@ -18,7 +18,7 @@ Figure 1 shows a diagram of a SOHO Ethernet LAN with one switch, one router, and
 
 Although in figure 1, the switch, router, and AP are shown as separate devices, many networking vendors combine them in one integrated network device specifically built for the SOHO LAN market.
 
-![SOHO with a network single device](../images/ethernet/03-type-of-lans--02.png)
+![SOHO with a network single device](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/03-type-of-lans--02.png)
 
 *Figure 2. SOHO with a single integrated network device*
 
@@ -28,7 +28,7 @@ These types of devices, shown in figure 2, are typically referred to as a "wirel
 
 Enterprise networks are much larger in scale than a typical SOHO LAN. The network devices used are enterprise-grade, usually racked in wiring closets. Clients typically connect the access switches through the building's structure cabling and there is wireless access as well.
 
-![Enterprise Wired and Wireless LAN](../images/ethernet/03-type-of-lans--03.png)
+![Enterprise Wired and Wireless LAN](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/03-type-of-lans--03.png)
 
 *Figure 3. Enterprise Wired and Wireless LAN*
 

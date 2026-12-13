@@ -14,13 +14,13 @@ Ethernet Hub is a network device that is used for connecting multiple nodes and 
 
 A Hub makes all connected devices to be part of one single network segment because every electrical signal on every cable is replicated to all other cables. This creates a single shared medium and **a network collision** occurs when more than one device attempts to send a frame on the segment at the same time.
 
-![Example of one collision domain](../images/ethernet/07-collision-domains--01.gif)
+![Example of one collision domain](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/07-collision-domains--01.gif)
 
 *Figure 1. Example of one collision domain*
 
 Figure 1 shows an example of two PCs trying to send an Ethernet frame simultaneously. Because they are connected to a shared network segment, they are part of **one collision domain**. It is also visible in Figure 2 that only one the PCs in the collision domain may transmit at any one time otherwise collision occurs.
 
-![Two devices trying to transmit data simultaneously via Ethernet Hub](../images/ethernet/07-collision-domains--02.gif)
+![Two devices trying to transmit data simultaneously via Ethernet Hub](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/07-collision-domains--02.gif)
 
 *Figure 2. Two devices trying to transmit data simultaneously via Ethernet Hub*
 
@@ -36,7 +36,7 @@ To understand what is behind Carrier Sense Multiple Access with Collision Avoida
 
 The concept of collision domains also applies in wireless networks because the radio signals traverse a shared medium, which is the wi-fi radio spectrum. So all things we have said by now apply to Wireless networks as well - only one node in a wireless LAN may transmit at any one time, otherwise collision occurs as shown in Figure 3.
 
-![Two devices trying to transmit data simultaneously via radio](../images/ethernet/07-collision-domains--03.gif)
+![Two devices trying to transmit data simultaneously via radio](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/07-collision-domains--03.gif)
 
 *Figure 3. Two devices trying to transmit data simultaneously via radio*
 
@@ -46,7 +46,7 @@ Several techniques were introduced over the years to resolve this scaling proble
 
 Ethernet Bridges are the predecessor of modern LAN switches. They were introduced to resolve the scaling problem with shared segments and collisions. Bridges are layer 2 devices, which means they can read the Ethernet Header of the frames they forward and make decisions based on the information in the headers. This eliminated the need to send all frames out all ports, which practically means to repeat all electrical signals out to all ports. Therefore, Ethernet bridges split a network segment into two collision domains as shown in Figure 4.
 
-![Ethernet LAN with Hubs and a Bridge](../images/ethernet/07-collision-domains--04.png)
+![Ethernet LAN with Hubs and a Bridge](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/07-collision-domains--04.png)
 
 *Figure 4. Ethernet LAN with Hubs and a Bridge*
 
@@ -56,7 +56,7 @@ At the time, that was a huge scaling improvement and enabled the creation of lar
 
 LAN switches completely resolve the problem with collisions. They operate at layer 2 of the OSI model, meaning that they look at the ethernet header and trailer. Their main advantage is that **all their ports can operate in **full-duplex****, meaning they can simultaneously transmit and receive frames on any given port at any given time. Because of this, the media access algorithm for collision detection (CSMA/CD) is no longer required and is disabled by default. Another big advantage of switches is that they forward frames based on MAC addresses, so any given frame doesn't need to be sent to all ports as hubs do.
 
-![Ethernet LAN with a Switch](../images/ethernet/07-collision-domains--05.gif)
+![Ethernet LAN with a Switch](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/07-collision-domains--05.gif)
 
 *Figure 5. Ethernet LAN with a Switch*
 

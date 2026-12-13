@@ -16,13 +16,13 @@ A single point of failure (SPOF) is a component in the infrastructure that, if i
 
 Imagine a LAN network with multiple servers and switches. Everything inside the LAN is redundant. However, take a look at the components with red arrows. If any of these components (1-5) fail, the servers lose connectivity to the outside world.
 
-![Single Point of Failure (SPOF)](../images/network-services/23-why-do-we-need-a-fhrp--01.svg)
+![Single Point of Failure (SPOF)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/23-why-do-we-need-a-fhrp--01.svg)
 
 *Figure 1. Single Point of Failure (SPOF).*
 
 The network must have redundancy at every component to be highly available and resilient. The following diagram shows a fully redundant network. There are no single points of failure (SPOFs). Any element in the network, such as a power supply, cable, or optical module, might break, or even an entire device might lose power, and the network still works fine.
 
-![Fully redundant network](../images/network-services/23-why-do-we-need-a-fhrp--02.svg)
+![Fully redundant network](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/23-why-do-we-need-a-fhrp--02.svg)
 
 *Figure 2. Fully redundant network.*
 
@@ -34,7 +34,7 @@ However, physical redundancy alone is not enough. ****The network needs protocol
 
 The first hop in an IP routing path is the first device that receives a packet as it leaves the sender's device. Usually, this is**the default gateway**, such as a router, which is responsible for forwarding the packet to its destination. It acts as the initial step in the packets' journey through the network. The first hop decides the next step based on its routing table.
 
-![What is the First Hop?](../images/network-services/23-why-do-we-need-a-fhrp--03.svg)
+![What is the First Hop?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/23-why-do-we-need-a-fhrp--03.svg)
 
 *Figure 3. What is the First Hop?*
 
@@ -52,7 +52,7 @@ Ethernet adapter Ethernet 2:
 
 The host's default gateway is 10.1.1.1, which will never change until an administrator reconfigures it. This is pretty straightforward if there is only one router (10.1.1.1) in the local LAN. But what if there are two routers in the LAN? Router 1 has 10.1.1.2, and router 2 has 10.1.1.3, as shown in the diagram below.
 
-![Which default gateway to use?](../images/network-services/23-why-do-we-need-a-fhrp--04.svg)
+![Which default gateway to use?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/23-why-do-we-need-a-fhrp--04.svg)
 
 *Figure 4. Which default gateway to use?*
 
@@ -63,7 +63,7 @@ This raises an interesting question: Which IP address should a host use for the 
 
 The following diagram visualizes what happens if the server uses R2 as the default gateway and R2 goes down.
 
-![The default gateway is a SPOF](../images/network-services/23-why-do-we-need-a-fhrp--05.svg)
+![The default gateway is a SPOF](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/23-why-do-we-need-a-fhrp--05.svg)
 
 *Figure 5. The default gateway is a SPOF.*
 
@@ -75,7 +75,7 @@ A default gateway is the local router hosts use to send traffic outside their co
 
 First Hop Redundancy Protocol (FHRP) is a protocol that ensures high availability for hosts' default gateway. It allows multiple routers to appear as a single gateway address to hosts, as shown in the diagram below.
 
-![What is a First-Hop Redundancy Protocol (FHRP)](../images/network-services/23-why-do-we-need-a-fhrp--06.svg)
+![What is a First-Hop Redundancy Protocol (FHRP)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/23-why-do-we-need-a-fhrp--06.svg)
 
 *Figure 6. What is a First-Hop Redundancy Protocol (FHRP)?*
 

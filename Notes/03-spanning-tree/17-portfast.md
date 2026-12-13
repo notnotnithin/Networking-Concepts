@@ -19,7 +19,7 @@ However, if a switchport connects only to one end-user device (like a server, co
 
 Let's use the topology shown in the diagram below to demonstrate this STP behavior. We will power up the server and observe how STP reacts.
 
-![Why do we need STP Portfast?](../images/spanning-tree/17-portfast--01.svg)
+![Why do we need STP Portfast?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/17-portfast--01.svg)
 
 *Figure 1. Why do we need STP Portfast?*
 
@@ -50,7 +50,7 @@ PortFast is a spanning-tree feature that **optimizes the handling of edge ports*
 - When the port becomes up, STP puts it into a **Forwarding**state right away, skipping the **Listening**and **Learning**states.
 - When the port status changes, STP does not generate a **Topology Change Notifications (TCNs)**.
 
-![What is Spanning-Tree Portfast?](../images/spanning-tree/17-portfast--02.svg)
+![What is Spanning-Tree Portfast?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/17-portfast--02.svg)
 
 *Figure 2. What is Spanning-Tree Portfast?*
 
@@ -141,7 +141,7 @@ Since we have repeatedly stated that the feature should only be used on ports th
 
 It’s essential to understand the distinction between PortFast's administrative and operational states. The administrative state is what you’ve configured, while the operational state shows whether the feature is actually active on a given port. Let's see what happens when we connect a switch to the interface Eth0/3, as shown in the diagram below.
 
-![Connecting a switch to an edge port](../images/spanning-tree/17-portfast--03.svg)
+![Connecting a switch to an edge port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/17-portfast--03.svg)
 
 *Figure 3. Connecting a switch to an edge port.*
 
@@ -205,7 +205,7 @@ Note: Portfast **only works on access ports**. If an interface becomes an 802.1Q
 
 There’s a lot of confusion online about how the feature works in the context of BPDUs. A common misunderstanding is that it disables STP and stops sending or receiving BPDUs. **That’s not true**. A PortFast-enabled port still sends and receives BPDUs as every designated STP port does. In fact, if a PortFast port receives a BPDU, **it acts as a normal STP port**. It goes through the Spanning-Tree Algorithm (STA) steps and chooses a role (Root, Desg, or Altn) depending on the BID, the root path cost, and the port ID of the remote switch.
 
-![Portfast and BPDUs](../images/spanning-tree/17-portfast--04.svg)
+![Portfast and BPDUs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/17-portfast--04.svg)
 
 *Figure 4. Portfast and BPDUs.*
 
@@ -240,7 +240,7 @@ The Portfast feature **is disabled by default** on all switchports. There are tw
 
 You can set PortFast **as the default for all switch ports** with one global command, as shown in the diagram below.
 
-![Spanning-tree Portfast Default](../images/spanning-tree/17-portfast--05.svg)
+![Spanning-tree Portfast Default](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/17-portfast--05.svg)
 
 *Figure 5. Spanning-tree Portfast Default.*
 

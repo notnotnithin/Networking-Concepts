@@ -12,7 +12,7 @@ The last lesson became larger than expected, so we continued exploring the funda
 
 The amplitude of an RF (Radio Frequency) signal refers to the strength of the oscillating wave that carries the signal. It is essentially the maximum height of the wave from its central baseline (zero point) to its peak (positive or negative), as shown in the diagram below.
 
-![RF Amplitude](../images/wireless/03-understanding-amplitude-power-and-db--01.svg)
+![RF Amplitude](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--01.svg)
 
 *Figure 1. RF Amplitude.*
 
@@ -30,13 +30,13 @@ In radio communications, engineers must compare very large or very small numbers
 
 **Scenario 1:**An antenna transmits with a power level of 35 mW, and a receiver receives a power level of 0.0001393375 mW. But there is a problem. The receiver complains of a bad-quality signal.
 
-![Compare power levels - Scenario 1](../images/wireless/03-understanding-amplitude-power-and-db--02.svg)
+![Compare power levels - Scenario 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--02.svg)
 
 *Figure 2. Compare power levels - Scenario 1.*
 
 **Scenario 2:** You decide to raise the power level to see if it fixes the problem. The antenna now transmits with a power level of 65 mW, and a receiver receives 0.0002055480 mW.
 
-![Figure 3. Compare power levels - Scenario 2.](../images/wireless/03-understanding-amplitude-power-and-db--03.svg)
+![Figure 3. Compare power levels - Scenario 2.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--03.svg)
 
 *Figure 3. Compare power levels - Scenario 2.*
 
@@ -136,7 +136,7 @@ Using those three common dB values, you can easily calculate some more complex r
 
 The access point on the left side in the following diagram transmits with 16mW, and the receivers get 8mW. Using traditional math, we can clearly see that the receiver gets half the signal strength, so the signal strength is -3dB of the original power level.
 
-![Calculating power level ratio using common dB values](../images/wireless/03-understanding-amplitude-power-and-db--04.svg)
+![Calculating power level ratio using common dB values](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--04.svg)
 
 *Figure 4. Calculating power level ratio using common dB values.*
 
@@ -144,7 +144,7 @@ What about on the right side of the diagram? Tx is 16mW, and Rx is 4mW. One-half
 
 Let's look at another example. The access point on the left side of the following diagram transmits with 16mW, and the receivers receive 1.6mW. The received signal is 1/10th of the original Tx level, or -10dB.
 
-![Figure 5. Calculating power level ratio using common dB values - example 2.](../images/wireless/03-understanding-amplitude-power-and-db--05.svg)
+![Figure 5. Calculating power level ratio using common dB values - example 2.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--05.svg)
 
 *Figure 5. Calculating power level ratio using common dB values - example 2.*
 
@@ -158,7 +158,7 @@ Consider the following example: What if I tell you, "*The Rx signal level is -45
 
 That's why telecommunication engineers introduced the decibel-milliwatt (dBm). dBm is a unit of measurement that expresses the power level in decibels **relative to one milliwatt**,as shown in the diagram below.
 
-![Understanding dBm (decibel-milliwat)](../images/wireless/03-understanding-amplitude-power-and-db--06.svg)
+![Understanding dBm (decibel-milliwat)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--06.svg)
 
 *Figure 6. Understanding dBm (decibel-milliwat).*
 
@@ -168,7 +168,7 @@ This small adjustment makes all the difference. Now, if I tell you: "*The access
 
 Most people falsely assume the transmitter and the antenna are one piece. That's because all modern wireless devices have built-in antennas that are inside the device and are not visible. In reality, a transmitter, its antenna, and the cable connecting them are separate parts, as shown in the diagram below.
 
-![Tx power components](../images/wireless/03-understanding-amplitude-power-and-db--07.svg)
+![Tx power components](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--07.svg)
 
 *Figure 7. Tx power components.*
 
@@ -186,7 +186,7 @@ An isotropic antenna is **an ideal theoretical antenna** and doesn’t exist in 
 
 EIRP (Effective Isotropic Radiated Power) is the total power a wireless antenna effectively radiates in a specific direction, considering both the transmitter power and the antenna gain. It helps measure how strong the transmitted signal appears at a distance.
 
-![EIRP (Effective Isotropic Radiated Power)](../images/wireless/03-understanding-amplitude-power-and-db--08.svg)
+![EIRP (Effective Isotropic Radiated Power)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--08.svg)
 
 *Figure 8. EIRP (Effective Isotropic Radiated Power).*
 
@@ -217,7 +217,7 @@ Keep in mind that the table is very simplified just to provide context for under
 
 When considering power levels, we don't stop at EIRP. We also need to think about the entire path of the signal to ensure it has enough power to reach and be understood by the receiver. This is called the*link budget*. The following diagram shows the components that make up the link budget.
 
-![Rx signal components](../images/wireless/03-understanding-amplitude-power-and-db--09.svg)
+![Rx signal components](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/03-understanding-amplitude-power-and-db--09.svg)
 
 *Figure 9. Rx signal components.*
 

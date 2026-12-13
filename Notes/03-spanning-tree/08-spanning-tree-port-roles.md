@@ -20,7 +20,7 @@ We have already discussed the first step. In this lesson, we are going to zoom i
 
 In step 1, switches elect the root bridge. In our instance, this was SW1, as shown in the diagram below. Something important to remember about this step is that after the root bridge is elected, **only the root bridge continues to generate configuration BPDUs** every 2 seconds by default.
 
-![Example switching topology](../images/spanning-tree/08-spanning-tree-port-roles--01.svg)
+![Example switching topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--01.svg)
 
 *Figure 1. Example switching topology.*
 
@@ -30,7 +30,7 @@ In step 1, switches elect the root bridge. In our instance, this was SW1, as sho
 
 The second step in the STP process happens immediately after the Root Bridge has been elected. Every switch that is not the Root Bridge must figure out which port is best for reaching the root, as shown in the diagram below.
 
-![Selecting best path to the Root Bridge](../images/spanning-tree/08-spanning-tree-port-roles--02.svg)
+![Selecting best path to the Root Bridge](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--02.svg)
 
 *Figure 2. Selecting best path to the Root Bridge.*
 
@@ -42,7 +42,7 @@ Once the root bridge is selected, the STP algorithm starts calculating the best 
 
 Switches exchange BPDUs, which include a value called the **root path cost**. This value shows how far the switch is from the root bridge, based on the cost of each port in the path. When a switch receives a BPDU, it adds the cost of the port where the BPDU arrived. This helps the switch calculate its own total cost to reach the root. Then, it sends out BPDUs with the new total cost downstream to its neighboring switches. The process is illustrated in the diagram below.
 
-![Root cost calculation](../images/spanning-tree/08-spanning-tree-port-roles--03.svg)
+![Root cost calculation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--03.svg)
 
 *Figure 3. Root cost calculation.*
 
@@ -63,7 +63,7 @@ Port cost depends on the speed of the port. **Faster ports have lower costs**. F
 
 Using this process, each switch calculates the cost to reach the root bridge via each available interface. To understand the process, let's walk through a real-world example. Let's take the topology shown in the diagram below. SW1 is the root switch. Let's see how SW2 can reach the root.
 
-![Root Path Cost Calculation of SW2.](../images/spanning-tree/08-spanning-tree-port-roles--04.svg)
+![Root Path Cost Calculation of SW2.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--04.svg)
 
 *Figure 4. Root Path Cost Calculation of SW2.*
 
@@ -92,7 +92,7 @@ Et0/1               Desg FWD 100       128.2    P2p
 
 Let's now see which port SW3 chooses as its root port. SW3 can also reach SW1 in two ways: directly through Ethernet 0/0 or indirectly through SW2, as shown in the diagram below.
 
-![Root Path Cost Calculation of SW3](../images/spanning-tree/08-spanning-tree-port-roles--05.svg)
+![Root Path Cost Calculation of SW3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--05.svg)
 
 *Figure 5. Root Path Cost Calculation of SW3.*
 
@@ -131,7 +131,7 @@ The root bridge keeps sending configuration BPDUs on all its interfaces. Each sw
 - If multiple ports go to the same switch, choose the one with **the lowest port priority**.
 - If the port priority is also the same, pick the one with **the lowest port number**.
 
-![Root Port Selection Logic](../images/spanning-tree/08-spanning-tree-port-roles--06.svg)
+![Root Port Selection Logic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--06.svg)
 
 *Figure 6. Root Port Selection Logic.*
 
@@ -154,7 +154,7 @@ Okay, let's summarize what we have discussed so far and how the Spanning Tree Pr
 
 At this point, the process has built the tree-like structure. Now, the Root Bridge starts sending configuration BPDUs every two seconds. Each switch receives those BPDUs on its root port and forwards them out all other ports, as shown in the diagram below.
 
-![STP Root Port Animation](../images/spanning-tree/08-spanning-tree-port-roles--07.gif)
+![STP Root Port Animation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--07.gif)
 
 *Figure 7. STP Root Port Animation.*
 
@@ -166,7 +166,7 @@ A designated port (DP) is a port that **is allowed to send and receive traffic a
 
 Every other non-root switch initially assumes that all its ports that are not the Root Port (RP) are designated ports (DPs). A switch doesn't know what kind of device is connected on each interface, whether it is an end device (server, PC, phone, etc.) or another switch that can cause a loop. However, **if the switch receives a BPDU on a designated port**, it means it comes from another switch, and it is not coming from the loop-free path, as shown on the highlighted link in the diagram below.
 
-![Selecting one designated port per link](../images/spanning-tree/08-spanning-tree-port-roles--08.svg)
+![Selecting one designated port per link](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--08.svg)
 
 *Figure 8. Selecting one designated port per link.*
 
@@ -185,13 +185,13 @@ Sometimes, two or more switches have the same path cost. STP uses a tiebreaker s
 - Lowest sender port priority
 - Lowest sender port ID
 
-![Root Port Selection Logic](../images/spanning-tree/08-spanning-tree-port-roles--06.svg)
+![Root Port Selection Logic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--06.svg)
 
 *Figure 9. Root Port Selection Logic.*
 
 Let’s look at our example again. SW2 and SW3 receive BPDUs on non-root ports (Eth0/1). They understand that this is a redundant link between them and that this link is not part of the loop-free path. They must select a designated port for that link and block the other port to prevent loops. Using the selection algorithm shown above, they select SW2's port as the DP port and SW3's port as the alternate port, which is in a blocking state. The following diagram visualizes the end result.
 
-![Selecting Blocking ports](../images/spanning-tree/08-spanning-tree-port-roles--10.svg)
+![Selecting Blocking ports](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--10.svg)
 
 *Figure 10. Selecting Blocking ports.*
 
@@ -222,7 +222,7 @@ Et0/2               Desg FWD 100       128.3    P2p
 
 Note that in the end result, even though all three switches are still physically connected in a triangle, STP has temporarily blocked the link between SW2 and SW3. This prevents a loop while keeping the network fully connected. Switches 2 and 3 can still send traffic to each other, **but only through Switch A**. For example, the two servers communicate with each other over the SW1, as shown in the diagram below.
 
-![Converged STP topology](../images/spanning-tree/08-spanning-tree-port-roles--11.gif)
+![Converged STP topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/08-spanning-tree-port-roles--11.gif)
 
 *Figure 11.Converged STP topology.*
 

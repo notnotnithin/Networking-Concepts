@@ -41,7 +41,7 @@ In short, the leaf-spine architecture was introduced**because the three-tier des
 
 In the past, before the advent of virtualization, cloud computing, ML, and AI, **most business applications were monolithic**. One set of servers handled the whole workload. **This was the client-server era**. A client sent a request to the server in the data center. The server responded back. Almost all traffic went in and out of the data center (not between servers). This is the North–South traffic pattern, as shown in the diagram below.
 
-![Three-Tier acrchitecture typical traffic](../images/network-fundamentals/23-leaf-spine-architecture--01.svg)
+![Three-Tier acrchitecture typical traffic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--01.svg)
 
 *Figure 1. Three-Tier architecture typical traffic.*
 
@@ -49,7 +49,7 @@ Because most traffic passed between end users and servers, **the three-tier mode
 
 Then, **cloud and microservices arrived**. Business applications have evolved from a single, monolithic block of code to a set of microservices, each hosted on a separate server. These microservices **began communicating with each other** within the data center. This shift altered the traffic pattern **from mostly****North–South****to mostly****East–West**, as illustrated in the diagram below.
 
-![Three-Tier acrchitecture inefficiencies](../images/network-fundamentals/23-leaf-spine-architecture--02.svg)
+![Three-Tier acrchitecture inefficiencies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--02.svg)
 
 *Figure 2. Three-Tier architecture inefficiencies.*
 
@@ -63,7 +63,7 @@ Three-tier was built for North–South flows (client to server), not high-volume
 
 Another problem of the three-tier design is **its inability to use all available bandwidth**. The access tier connects to the distribution at layer 2. This means it uses the [Spanning Tree Protocol (STP)](https://www.networkacademy.io/ccna/spanning-tree/why-do-we-need-stp) to prevent loops. However, in doing so, STP blocks some of the redundant links. As a result, not all physical links carry traffic at the same time, as shown in the diagram below.
 
-![Three-Tier architecture, STP problem](../images/network-fundamentals/23-leaf-spine-architecture--03.svg)
+![Three-Tier architecture, STP problem](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--03.svg)
 
 *Figure 3. Three-Tier architecture, STP problem.*
 
@@ -77,7 +77,7 @@ In a multichassis three-tier design, **every pair of switches is combined into a
 
 Because every pair of switches and cables appears as one logical system, the spanning tree does not need to block any of the links. **All links stay active and forward traffic**. This resolves the wasted bandwidth issue typically found in a standard three-tier design. It also improves resiliency, because if one distribution switch fails, traffic still flows through the other without requiring spanning tree reconvergence.
 
-![Multichassis architecture](../images/network-fundamentals/23-leaf-spine-architecture--04.svg)
+![Multichassis architecture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--04.svg)
 
 *Figure 4. Multichassis architecture.*
 
@@ -97,7 +97,7 @@ There are two main ways to scale: vertical scaling and horizontal scaling. Both 
 
 Vertical scaling means making a single switch more powerful. For example, you can have a pair of distribution switches that are capable of forwarding 100Gbps. However, at some point, you want your network to handle 500Gbps. To allow that, you must replace them with more powerful ones capable of such performance, as shown in the diagram below.
 
-![What is Vertical Scaling?](../images/network-fundamentals/23-leaf-spine-architecture--05.svg)
+![What is Vertical Scaling?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--05.svg)
 
 *Figure 5. What is Vertical Scaling?*
 
@@ -111,7 +111,7 @@ The leaf–spine design solves the inefficiencies of the three-tier design by in
 - It removes Spanning-Tree (STP) by using IP routing on all links.
 - It uses a horizontal scaling approach (scale-out) instead of vertical (scale-up).
 
-![Leaf-Spine Architecture](../images/network-fundamentals/23-leaf-spine-architecture--06.svg)
+![Leaf-Spine Architecture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--06.svg)
 
 *Figure 6. Leaf-Spine Architecture.*
 
@@ -123,7 +123,7 @@ The Leaf-Spine architecture can scale horizontally, which is one of the most sig
 
 Horizontal scaling involves increasing network capacity**by adding more switches rather than upgrading existing platforms**. The load is spread across multiple devices and links. This makes the network not only scalable but also more reliable, since you now have redundancy.
 
-![What is Horizontal Scaling?](../images/network-fundamentals/23-leaf-spine-architecture--07.svg)
+![What is Horizontal Scaling?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--07.svg)
 
 *Figure 7. What is Horizontal Scaling?*
 
@@ -140,7 +140,7 @@ In modern data center networks, horizontal scaling is usually preferred because 
 - Leaf-Spine collapses core, distribution, and access into two tiers and removes STP using IP routing.
 - **Every leaf switch connects to every spine switch**, ensuring predictable two-hop paths.
 
-![Comparing horizontal and vertical scaling](../images/network-fundamentals/23-leaf-spine-architecture--08.svg)
+![Comparing horizontal and vertical scaling](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/23-leaf-spine-architecture--08.svg)
 
 *Figure 8. Comparing horizontal and vertical scaling.*
 

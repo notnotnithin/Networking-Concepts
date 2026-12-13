@@ -41,13 +41,13 @@ The second part of the BID value is only used when there is a tie, meaning when 
 
 When a switch boots up, it does not know the BID values of all other switches in the topology. **Thus it elects itself as the Root Bridge of the topology.** Once it receives a BPDU with a Root BID value lower than its own, it immediately stops advertising itself as root and starts forwarding the superior Root Bridge value.
 
-![Root-Bridge Election process step 1](../images/spanning-tree/04-how-stp-works--01.svg)
+![Root-Bridge Election process step 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/04-how-stp-works--01.svg)
 
 *Figure 1. Root-Bridge Election process step 1*
 
 Let's look at the example in figure 1. It shows three switches with default configurations that have been connected in a triangle and just powered on. The Spanning-Tree process starts with all switches electing and advertising themselves as Root Bridge of the topology. In the BPDU messages, they put their own BID value and the BID of the root bridge known to them at the moment. Each switch is basically saying "I am the Root".
 
-![Root-Bridge Election process step 2](../images/spanning-tree/04-how-stp-works--02.svg)
+![Root-Bridge Election process step 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/04-how-stp-works--02.svg)
 
 *Figure 2. Root-Bridge Election process step 2*
 
@@ -73,7 +73,7 @@ A key to correctly understand how this works is to understand what Superior BPDU
 
 Let's leave this process here and not dive into more details for now. In the next section, we are going to deep dive into this process and will do many labs and examples.
 
-![Detecting Loops between three switches](../images/spanning-tree/04-how-stp-works--03.svg)
+![Detecting Loops between three switches](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/04-how-stp-works--03.svg)
 
 *Figure 3. Detecting Loops between three switches*
 
@@ -81,7 +81,7 @@ Let's leave this process here and not dive into more details for now. In the nex
 
 Once the topology is converged and each switch has placed its ports in the correct roles, BPDUs are still exchanged in order to track the link availability. If any switch detects a topology change, all switches re-calculate their port roles in order to create another loop-free topology.
 
-![Spanning-Tree Port Roles](../images/spanning-tree/04-how-stp-works--04.svg)
+![Spanning-Tree Port Roles](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/04-how-stp-works--04.svg)
 
 *Figure 4. Spanning-Tree Port Roles*
 

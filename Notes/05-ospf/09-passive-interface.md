@@ -12,7 +12,7 @@ In this lesson, we discuss the topic of the OSPF passive interface. It is a feat
 
 A router often **does not need to form neighbor relationships on every interface**. For example, the router in the diagram below has five local interfaces connected to five different Ethernet segments.
 
-![OSPF Passive Interface](../images/ospf/09-passive-interface--01.svg)
+![OSPF Passive Interface](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/09-passive-interface--01.svg)
 
 *Figure 1. OSPF Passive Interface Scenario 1*
 
@@ -32,7 +32,7 @@ When an interface is configured as an OSPF Passive Interface, it starts behaving
 
 Let's look again at the example shown in Figure 1. Since interfaces Eth0/0 through Eth0/3 connect to host subnets with no router, we can configure them as passive interfaces, as shown in the diagram below.
 
-![Configure Passive-Interface Option 1](../images/ospf/09-passive-interface--02.svg)
+![Configure Passive-Interface Option 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/09-passive-interface--02.svg)
 
 *Figure 2. Configure Passive-Interface Option 1*
 
@@ -97,7 +97,7 @@ Ethernet0/0 is up, line protocol is up
 
 Let's look at another typical example, which shows the second method of configuring interfaces as passive. Figure 3 shows a traditional distribution layer design where two switches (DSW1 and DSW2) aggregate multiple access Vlans and connect to the WAN portion of the network. Each switch has hundreds of sub-interfaces/interface Vlans connecting end hosts.
 
-![Configure Passive-Interface Scenario 2](../images/ospf/09-passive-interface--03.svg)
+![Configure Passive-Interface Scenario 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/09-passive-interface--03.svg)
 
 *Figure 3. Configure Passive-Interface Scenario 2*
 
@@ -159,7 +159,7 @@ Obviously, this is inefficient from a resources point of view. However, it also 
 
 We have already seen the solution to this problem. However, when you want to configure a large number of interfaces as passive, you can use another approach. You can configure the command passive-interface default, which makes ALL interfaces passive. And then, simply disable the passive-interface functionality on the ones that must form an adjacency with remote devices. Figure 4 shows how we apply this logic to the example with the two distribution swithces.
 
-![Configure Passive-Interface Option 2](../images/ospf/09-passive-interface--04.svg)
+![Configure Passive-Interface Option 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/09-passive-interface--04.svg)
 
 *Figure 4. Configure Passive-Interface Option 2*
 

@@ -10,7 +10,7 @@
 
 Power over Ethernet (PoE) is a widely used LAN technology that **provides DC power to endpoints** over existing copper Ethernet cabling used for data connectivity. Power is passed from Power Sourcing Equipment (PSE) over the twisted pairs to Powered Devices (PD) such as IP phones, IP cameras, card readers, selling machines, wireless access points, and other industrial and building appliances.
 
-![An Ethernet switch providing power to end clients](../images/ethernet/14-power-over-ethernet--01.gif)
+![An Ethernet switch providing power to end clients](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/14-power-over-ethernet--01.gif)
 
 *Figure 1. An Ethernet switch providing power to end clients*
 
@@ -24,7 +24,7 @@ Both standards deliver electrical power over two out of four pairs in the UTP ca
 
 Over the years, IP networks have evolved and connected devices required greater power. To meet this demand, Cisco two improved Power over Ethernet technologies - Cisco Universal Power over Ethernet (UPoE) and Cisco Universal Power over Ethernet Plus (UPoE+), which **tripled the power provided per switch interface**.
 
-![Comparison of PoE/PoE and UPOE/UPOE+ cabling](../images/ethernet/14-power-over-ethernet--02.png)
+![Comparison of PoE/PoE and UPOE/UPOE+ cabling](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/14-power-over-ethernet--02.png)
 
 *Figure 2. Comparison of PoE/PoE and UPOE/UPOE+ cabling*
 
@@ -139,7 +139,7 @@ Fa1/5          15.4                    10.0
 
 In today's world, buildings infrastructure is getting more complex every day. Subsystems such as lighting, cooling, security and communication are getting more difficult to manage and operate. Power over Ethernet provides a technical solution that combines these independent infrastructures into a common medium - Ethernet network.
 
-![An airport powered by Power over Ethetnet (PoE)](../images/ethernet/14-power-over-ethernet--03.png)
+![An airport powered by Power over Ethetnet (PoE)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/14-power-over-ethernet--03.png)
 
 *Figure 3. An airport powered by Power over Ethernet (PoE)*
 

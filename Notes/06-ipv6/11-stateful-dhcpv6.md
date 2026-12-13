@@ -32,7 +32,7 @@ Unlike IPv4, in IPv6 routers actively participate in the process of dynamic host
   - **O-flag** - if it is set to 1, this informs hosts that they can obtain a DNS server list and a domain name from a Stateless DHCPv6 server, but not addressing information. Typically it works in conjunction with SLAAC for auto-addressing and both the A-flag and the O-flag are set to 1.
   - **M-flag** - if it is set to 1, this informs hosts that they can obtain a global address as well as DNS and a domain name from a Stateful DHCPv6 server. Typically this means that auto-addressing using SLAAC is not allowed on this segment and both the A-flag and the O-flag are set to 0.
 
-![Stateful DHCPv6 Messages](../images/ipv6/11-stateful-dhcpv6--01.svg)
+![Stateful DHCPv6 Messages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/11-stateful-dhcpv6--01.svg)
 
 *Figure 1. Stateful DHCPv6 Messages*
 
@@ -55,7 +55,7 @@ Note that the DHCPv6 service works in conjunction with the Neighbor Discovery pr
 
 For this example, we are going to use a basic topology shown in figure 2. As a Stateful DHCPv6 server, we will use a regular Cisco router named Router2.
 
-![Stateless DCHPv6 configuration topology](../images/ipv6/11-stateful-dhcpv6--02.svg)
+![Stateless DCHPv6 configuration topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/11-stateful-dhcpv6--02.svg)
 
 *Figure 2. Stateless DCHPv6 configuration topology*
 
@@ -263,7 +263,7 @@ Ethernet adapter Eth0:
 
 As the last verification step, we can look at the messages PC1 and Router2 exchanged.
 
-![Stateful DHCPv6 Wireshark Capture](../images/ipv6/11-stateful-dhcpv6--03.png)
+![Stateful DHCPv6 Wireshark Capture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/11-stateful-dhcpv6--03.png)
 
 *Figure 3. Stateful DHCPv6 Wireshark Capture*
 

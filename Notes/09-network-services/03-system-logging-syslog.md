@@ -12,7 +12,7 @@ The network is a critical infrastructure component for every organization. It mu
 
 Cisco, as a leading vendor, knows that organizations rely on its network equipment. That's why they have equipped all Cisco devices with many monitoring and reporting tools. When an event happens on a device, the device immediately tries to notify the network team with detailed messages. Such messages are commonly called **logs** or **syslogs***.* The logs are typically stored on a dedicated server called **a syslog server**, which sorts and analyzes logs based on their severity level and further notifies the network team via email or another instant messaging tool.
 
-![System Message Logging](../images/network-services/03-system-logging-syslog--01.svg)
+![System Message Logging](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/03-system-logging-syslog--01.svg)
 
 *Figure 1. Network logging process.*
 
@@ -28,7 +28,7 @@ Since the user can be logged in via two methods - locally via console or remotel
 
 If the user is logged in locally via the console (like PC1), **the IOS sends all log messages for all severity levels by default**.
 
-![Logging System messages](../images/network-services/03-system-logging-syslog--02.svg)
+![Logging System messages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/03-system-logging-syslog--02.svg)
 
 *Figure 2. Logging System messages.*
 
@@ -69,7 +69,7 @@ When a device sends logs in real time to the console or terminal session, it doe
 
 Cisco devices can collect and store syslog messages in the device's RAM memory. This functionality is enabled by default on some platforms, while it is disabled on others.
 
-![Storing Syslog messages](../images/network-services/03-system-logging-syslog--03.svg)
+![Storing Syslog messages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/03-system-logging-syslog--03.svg)
 
 *Figure 3. Storing Syslog messages.*
 
@@ -129,7 +129,7 @@ The second option to store the syslog messages is to send them to a centralized 
 
 Devices use UDP on port 514 to send log messages to a centralized server. The server typically provides a GUI interface for administrators to browse and analyze all log messages, as shown in the diagram below.
 
-![Collecting syslog messages](../images/network-services/03-system-logging-syslog--04.svg)
+![Collecting syslog messages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/03-system-logging-syslog--04.svg)
 
 *Figure 4. Collecting syslog messages.*
 
@@ -145,7 +145,7 @@ where the IP/FQDN is the IP address or the DNS name of the syslog server.
 
 When a device generates a log message, it assigns a severity level to indicate the event's importance. The following table shows the syslog severity levels. Notice that **the lower the severity number, the more impactful the event is**.
 
-![Syslog Severity Levels](../images/network-services/03-system-logging-syslog--05.svg)
+![Syslog Severity Levels](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/03-system-logging-syslog--05.svg)
 
 *Table 1. Syslog Severity Levels.*
 

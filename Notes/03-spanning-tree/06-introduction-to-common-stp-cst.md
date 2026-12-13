@@ -17,7 +17,7 @@ Let's quickly recap two statements about Ethernet switching that we discussed in
 
 Because of these two specifics of the Ethernet standard, if two switches are connected in a looped topology, even a single broadcast frame **can be replicated indefinitely and circulate endlessly within the loop**, consuming all available bandwidth and CPU, as shown in the diagram below.
 
-![Why do we need Common STP?](../images/spanning-tree/06-introduction-to-common-stp-cst--01.gif)
+![Why do we need Common STP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--01.gif)
 
 *Figure 1. Why do we need Common STP?*
 
@@ -27,19 +27,19 @@ It is important to remember the fact that **Ethernet networks cannot function in
 
 Keep in mind that Ethernet was invented back in the 1970s-80s (yes, it is that old!). Back then, people didn't need to have redundant networks. They simply needed to have *any network*. Without redundancy, switched networks are loop-free, as shown in the simple diagram below.
 
-![Ethernet networks in the 1970s](../images/spanning-tree/06-introduction-to-common-stp-cst--02.svg)
+![Ethernet networks in the 1970s](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--02.svg)
 
 *Figure 2. Ethernet networks in the 1970s.*
 
 Then, over time, the number of connected devices started to grow. Interconnections between buildings emerged. People started accessing resources over the network. Organizations started relying on the network to be up and running all the time. But there was one big problem: **the network didn't have redundancy**. For example, the switched network shown in the diagram below may work fine most of the time, but it has only a single link between the buildings, which is a big problem.
 
-![Switched network between buildings](../images/spanning-tree/06-introduction-to-common-stp-cst--03.svg)
+![Switched network between buildings](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--03.svg)
 
 *Figure 3. Switched network between buildings.*
 
 If the single link fails, the connection between the two buildings would be completely lost, disrupting communication and access to resources. In this scenario, the organization would want to install a second link between SW1 and SW2 to provide redundancy and fault tolerance. A second link would be a backup, maintaining network connectivity even if one link goes down.
 
-![Network between buildings with redundant links](../images/spanning-tree/06-introduction-to-common-stp-cst--04.svg)
+![Network between buildings with redundant links](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--04.svg)
 
 *Figure 4. Network between buildings with redundant links.*
 
@@ -51,13 +51,13 @@ The original Spanning Tree Protocol (STP) was developed to address the challenge
 
 Let's now quickly see how STP solves the redundancy problem. The following diagram shows the most common looped topologies that occur when we add redundancy to a switched network. Notice something important: Many engineers wrongly assume that a loop can only occur in a triangle or rectangular topology. However, take a look at the diagram below, and you will see that even **two links between a pair of switches** create a looped topology.
 
-![Common Looped Topologies](../images/spanning-tree/06-introduction-to-common-stp-cst--05.svg)
+![Common Looped Topologies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--05.svg)
 
 *Figure 5. Common Looped Topologies.*
 
 More complex looped topologies often stem from the basic ones shown in the diagram above. For instance, you can have four switches connected in a rectangular configuration but with additional redundant links, as shown in the diagram below.
 
-![More complex loop topology.](../images/spanning-tree/06-introduction-to-common-stp-cst--06.svg)
+![More complex loop topology.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--06.svg)
 
 *Figure 6. More complex loop topology.*
 
@@ -65,7 +65,7 @@ However, you can break down the structure into simpler topologies like pairs, tr
 
 Now, let's see how the spanning tree solves this problem. It is pretty simple. It detects redundant links and **temporarily blocks them** to create a loop-free topology. That's it! When the topology is not looped, a broadcast frame cannot loop around indefinitely. For example, the following diagram shows what happens when we enable spanning-tree in the topologies that are illustrated. STP blocks one link, and the topologies are now loop-free.
 
-![STP making loop-free topologies](../images/spanning-tree/06-introduction-to-common-stp-cst--07.svg)
+![STP making loop-free topologies](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--07.svg)
 
 *Figure 7. STP making loop-free topologies.*
 
@@ -73,7 +73,7 @@ For instance, the pair of switches shown on the left now have only one operation
 
 Let's also look at the more complex topology shown in Figure 6. When the spanning-tree protocol is enabled on the switches, it detects that there are multiple redundant links and temporarily disables them so that the switched network is completely loop-free, as shown on the right side of the diagram below.
 
-![STP example](../images/spanning-tree/06-introduction-to-common-stp-cst--08.svg)
+![STP example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/06-introduction-to-common-stp-cst--08.svg)
 
 *Figure 8. STP example.*
 

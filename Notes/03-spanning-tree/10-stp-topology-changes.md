@@ -19,7 +19,7 @@ To understand the purpose of the STP topology change mechanism, let's examine a 
 
 Switches learn MAC addresses from incoming frames and build their MAC address tables. It links MAC addresses to the ports they were learned from. It helps switches forward frames intelligently, without using the flood and learng behaviour. By default, **an entry stays in the table for 300 seconds (5 minutes)**. If a host doesn't send any traffic for 5 minutes, its MAC address is removed from the MAC table.
 
-![STP TCN Initial Topology](../images/spanning-tree/10-stp-topology-changes--01.svg)
+![STP TCN Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/10-stp-topology-changes--01.svg)
 
 *Figure 1. STP TCN Initial Topology.*
 
@@ -27,7 +27,7 @@ In the diagram above, the STP topology is stable. SW4 is the root bridge. The li
 
 When that happens, servers 1 and 2 lose connectivity to one another. Two problems prevent the servers **from communicating right away via the redundant path**, as shown in the diagram below.
 
-![STP reconvergence upon link failure](../images/spanning-tree/10-stp-topology-changes--02.svg)
+![STP reconvergence upon link failure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/10-stp-topology-changes--02.svg)
 
 *Figure 2. STP reconvergence upon link failure.*
 
@@ -48,13 +48,13 @@ When something in the network changes, like a link going up or down, switches se
 
 A topology change occurs when a port becomes either active (up) or inactive (down). When that happens, the switch that detects the change **sends a TCN BPDU out of its root port**, as shown in the diagram below.
 
-![TCN iva the root port](../images/spanning-tree/10-stp-topology-changes--03.svg)
+![TCN iva the root port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/10-stp-topology-changes--03.svg)
 
 *Figure 3. TCN iva the root port.*
 
 The switch continues to send TCN BPDUs at each hello interval until it receives an acknowledgment from the next upstream switch. Each switch along the path sends its own acknowledgment and forwards the TCN out of its root port. Since each switch's root port points in the direction of the root bridge, **the TCN BPDU eventually reaches the root bridge**. The following diagram shows how the TCN reaches the root in a topology with 11 switches.
 
-![STP TCN Process](../images/spanning-tree/10-stp-topology-changes--04.svg)
+![STP TCN Process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/10-stp-topology-changes--04.svg)
 
 *Figure 4. STP TCN Process.*
 
@@ -62,7 +62,7 @@ Notice that this is an exagareted example. Layer 2 topologies with more than thr
 
 When the root bridge receives the topology change notification (TCN), it does not send back another TCN BPDU. Instead, **it sets a special flag** in its regular Configuration BPDU to notify all switches of the change, as shown in the diagram below.
 
-![The root broadcasting topology changes](../images/spanning-tree/10-stp-topology-changes--05.svg)
+![The root broadcasting topology changes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/10-stp-topology-changes--05.svg)
 
 *Figure 5. The root broadcasting topology changes.*
 
@@ -76,7 +76,7 @@ A direct topology change happens when a switch can **immediately detect a proble
 
 We are going to use the following topology with four swtiches to go over the different topology change examples.
 
-![STP TCN example topology](../images/spanning-tree/10-stp-topology-changes--06.gif)
+![STP TCN example topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/10-stp-topology-changes--06.gif)
 
 *Figure 6. STP TCN example topology (animated).*
 

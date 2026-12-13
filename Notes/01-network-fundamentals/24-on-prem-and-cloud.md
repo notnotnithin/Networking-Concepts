@@ -12,7 +12,7 @@ In this final lesson of this section, we will discuss what the public cloud is a
 
 First, let's clear the term on-prem (short for on-premises). It means IT infrastructure, like servers, storage, networking, and software, that is **installed and managed locally** inside an organization’s own building or data center. Think of it like infrastructure that is "at home". Your home router is on-prem. Your personal computer is on-prem, and so on.
 
-![On-prem vs. Off-prem](../images/network-fundamentals/24-on-prem-and-cloud--01.svg)
+![On-prem vs. Off-prem](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--01.svg)
 
 *Figure 1. On-prem vs. Off-prem.*
 
@@ -26,7 +26,7 @@ Bare metal refers to the actual, physical hardware of a computer or server that 
 
 In an enterprise infrastructure, bare-metal refers to physical machines, meaning that all devices and servers are not virtualized. Applications are installed directly on physical servers, which in turn connect to physical access switches. The access layer then connects to physical distribution switches, which in turn connect to the WAN or the core network. In such a setup, there is no virtualization or abstraction.
 
-![On-Prem Infrastructure](../images/network-fundamentals/24-on-prem-and-cloud--02.png)
+![On-Prem Infrastructure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--02.png)
 
 *Figure 2. On-Prem Infrastructure.*
 
@@ -42,13 +42,13 @@ At some point, organizations recognized a significant issue with bare metal serv
 
 For example, let's look at the diagram below. Notice that App_1 is installed on Server_1, App_2 is installed on Server_2, and so on. If you want to relocate Application_1 to another location, you must either move the server or manually redeploy the app to a different physical server. If you want to deploy a brand new application, you cannot use your existing servers. You must buy and install new servers and then deploy the app - this could take months to plan, procure, install, and deploy.
 
-![Bare Metal Infrastructure](../images/network-fundamentals/24-on-prem-and-cloud--03.svg)
+![Bare Metal Infrastructure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--03.svg)
 
 *Figure 3. Bare Metal Infrastructure.*
 
 This challenge triggered the development of virtualization. A virtualization layer, called a hypervisor, was introduced **to separate the operating system from the physical hardware**. Instead of running just one OS on one server, the hypervisor made it possible to run multiple virtual machines (VMs) on the same hardware. Each VM could have its own operating system and applications, all sharing the underlying CPU, memory, and storage, as shown in the diagram below.
 
-![On-prem Virtualization](../images/network-fundamentals/24-on-prem-and-cloud--04.png)
+![On-prem Virtualization](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--04.png)
 
 *Figure 4. On-prem Virtualization.*
 
@@ -56,7 +56,7 @@ This abstraction solved the resource waste problem, allowing companies to use th
 
 For example, let's look at the diagram below. Note that with virtualization, **an application no longer runs directly on physical hardware.** Instead, it runs inside a virtual machine (VM). A VM is completely software-defined. This means the whole system — the operating system, the application, and all its resources — **is just software**.
 
-![What is virtualization?](../images/network-fundamentals/24-on-prem-and-cloud--05.svg)
+![What is virtualization?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--05.svg)
 
 *Figure 5. What is virtualization?*
 
@@ -70,7 +70,7 @@ This meant that instead of running only on servers in a company’s data center,
 
 For example, let's look at the following diagram. The organization migrated App_M from their on-prem virtualized infrastructure **to Amazon AWS**. They can still reach the application via the Internet. However, they are not responsible for the virtualized infrastructure on which the application runs.
 
-![Migrating Workloads to the Public Cloud](../images/network-fundamentals/24-on-prem-and-cloud--06.svg)
+![Migrating Workloads to the Public Cloud](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--06.svg)
 
 *Figure 6. Migrating Workloads to the Public Cloud.*
 
@@ -82,7 +82,7 @@ It is an interesting question for people who still do not have much experience i
 
 The answer to all these questions is the usual - **it depends**. For some applications, it may be more beneficial to be hosted on-prem, while for others, it makes more sense to be migrated to the public cloud. The following diagram shows some perspectives of the most essential features of an application in the context of on-prem and cloud.
 
-![On-premises vs. Public Cloud](../images/network-fundamentals/24-on-prem-and-cloud--07.svg)
+![On-premises vs. Public Cloud](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--07.svg)
 
 *Figure 7. On-premises vs. Public Cloud.*
 
@@ -99,7 +99,7 @@ Migrating an application to the cloud doesn’t always mean the same thing, beca
 - ****PaaS (Platform as a Service)****: In this case, you don’t worry about servers or the operating system. Think Amazon Serverless Computing. The provider gives you **a ready-made environment to deploy your applications**. You focus only on development and scaling, while the provider takes care of updates, runtime, and infrastructure. Your web platform could fit here, since you just want it to run smoothly and scale without caring about the underlying servers.
 - ****SaaS (Software as a Service)****: Here, you don’t manage the application at all — you just use it. Think Microsoft Office 365, Google Workspace, or Salesforce. The provider **handles everything from infrastructure to the application**, and you pay for access. Instead of running your own solution, you could adopt a SaaS product if it meets your needs.
 
-![IaaS vs. PaaS vs. SaaS](../images/network-fundamentals/24-on-prem-and-cloud--08.svg)
+![IaaS vs. PaaS vs. SaaS](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--08.svg)
 
 *Figure 8. IaaS vs. PaaS vs. SaaS.*
 
@@ -109,7 +109,7 @@ So, when someone says “*I’m migrating to the cloud,*” it can mean very dif
 
 Lastly, let's look at the different connectivity options that a company has to connect to the public cloud. Most commonly, the connectivity to the cloud **happens over the Internet**, as shown in the diagram below.
 
-![Connectivity to the cloud (simplified)](../images/network-fundamentals/24-on-prem-and-cloud--09.svg)
+![Connectivity to the cloud (simplified)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/24-on-prem-and-cloud--09.svg)
 
 *Figure 9. Connectivity to the cloud (simplified).*
 

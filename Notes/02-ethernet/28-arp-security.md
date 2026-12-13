@@ -10,7 +10,7 @@
 
 Address Resolution Protocol (ARP) has been designed in times when network security has not been very developed. Therefore **the protocol is clear text with no embedded security**. **It does not validates ARP packets and even accepts ARP Response even if ARP Request has never been sent out.** By default, no mechanism validates whether a rouge host sends malicious ARP messages or intercepts and alters ARP Request/Replies. Several well-known attacks use the same process called **ARP spoofing**. The ultimate goal of the attackers is to get in the data path, as shown in Figure 1, and steal private data.
 
-![ARP Spoofing - Man in the Middle](../images/ethernet/28-arp-security--01.gif)
+![ARP Spoofing - Man in the Middle](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/28-arp-security--01.gif)
 
 *Figure 1. Example of man in the middle attack*
 
@@ -22,7 +22,7 @@ When a rouge host in the local area network sends false ARP messages, it can ass
 - **Session Hijacking:** A hacker tries to use ARP spoofing **to steal a cookie, token, or session ID** so he can gain unauthorized access to private data. Pretty common in public WiFi networks at busy bus stations and airports.
 - **Denial of Service (DoS)**: An attacker tries **to make a host or network resource unavailable** to its intended users. Typically in the case of ARP spoofing, it is done by stealing legitimate data intended to the particular host or flooding the host with a high number of false or malformed ARP messages.
 
-![ARP Spoofing](../images/ethernet/28-arp-security--02.gif)
+![ARP Spoofing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/28-arp-security--02.gif)
 
 *Figure 2. ARP Spoofing Example*
 
@@ -38,7 +38,7 @@ Cisco has introduced a few ARP security features to address the vulnerabilities 
 
 The feature works by associating a **trust state** to each interface on the switch. ARP frames arriving at trusted interfaces bypass the inspection, while those being received on untrusted ports go through a validation check. In a typical DAI configuration, all switch ports connected to end clients would be **untrusted**, while the ports connected to other switches/routers or DHCP servers would be **trusted**.
 
-![Dynamic ARP Inspection Example](../images/ethernet/28-arp-security--03.png)
+![Dynamic ARP Inspection Example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/28-arp-security--03.png)
 
 *Figure 3. Dynamic ARP Inspection Example*
 

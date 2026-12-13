@@ -14,7 +14,7 @@ First, let's start with the fact that we are going to use the terms "*end device
 
 End devices refer to **all computers and gadgets located at the edge of the network**. Common ones include PCs and laptops, servers (web, mail, file, database), mobile devices (smartphones and tablets), VoIP phones, printers, and Internet of Things (IoT) devices such as cameras and sensors.
 
-![End Devices Icons](../images/network-fundamentals/18-end-devices--01.svg)
+![End Devices Icons](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/18-end-devices--01.svg)
 
 *Figure 1. End Devices Icons.*
 
@@ -26,7 +26,7 @@ Now let's focus a bit more on the term "*endpoints*" itself. Why does Cisco choo
 
 Well, they want to emphasize the fact that **end devices are the source and destination of traffic**. Traffic originates and ends at an end device (**hence the term end-point**). In that sense, the network just serves as a transit infrastructure that transports data between endpoints, as shown in the diagram below.
 
-![Endpoint are the source and destination of traffic](../images/network-fundamentals/18-end-devices--02.gif)
+![Endpoint are the source and destination of traffic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/18-end-devices--02.gif)
 
 *Figure 2. Endpoint are the source and destination of traffic.*
 
@@ -40,7 +40,7 @@ Each endpoint connects to the network **by Network Interface Cards (NICs)**. How
 
 However, this is often the case, but not always. Some devices have **more than one network interface (NIC)**. For example, a server can have two NIC cards connected simultaneously to two separate networks, as shown in the diagram below.
 
-![Server with multiple NIC cards](../images/network-fundamentals/18-end-devices--03.svg)
+![Server with multiple NIC cards](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/18-end-devices--03.svg)
 
 *Figure 3. Server with multiple NIC cards.*
 
@@ -52,7 +52,7 @@ Remember - **every endpoint has routing logic**. It doesn't matter if it is a la
 
 But hosts can have more than just a default gateway. A host **can have static routes**. It can have a VPN that pushes routes to it. It can also use multiple interfaces with different routing behaviors, as shown in the diagram below.
 
-![Endpoint routing logic](../images/network-fundamentals/18-end-devices--04.svg)
+![Endpoint routing logic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/18-end-devices--04.svg)
 
 *Figure 4. Endpoint routing logic.*
 
@@ -111,7 +111,7 @@ Another important aspect of endpoints is that they participate in addressing. Ev
 - **At Layer 2**, each NIC interface has a MAC address. The MAC is hardware-based and unique per port.
 - **At Layer 3**, each NIC interface has an IP address. IP addresses can be static or assigned by a DHCP server.
 
-![Endpoint addressing](../images/network-fundamentals/18-end-devices--05.svg)
+![Endpoint addressing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/18-end-devices--05.svg)
 
 *Figure 5. Endpoint addressing.*
 

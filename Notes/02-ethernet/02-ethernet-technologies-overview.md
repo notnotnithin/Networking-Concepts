@@ -16,7 +16,7 @@ Before we dive in, let's first clarify the question: Why do we need Ethernet sta
 
 The Ethernet standards ensure that all devices, regardless of manufacturer, can communicate with each other. Without standards, every company could use its own methods for cabling, signaling, and data formats, so devices wouldn’t interoperate, as shown in the diagram below.
 
-![Why do we need Ethernet standards?](../images/ethernet/02-ethernet-technologies-overview--01.svg)
+![Why do we need Ethernet standards?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/02-ethernet-technologies-overview--01.svg)
 
 *Figure 1. Why do we need Ethernet standards?*
 
@@ -34,7 +34,7 @@ Ethernet has evolved over time to support different speeds, cable types, topolog
 
 The Ethernet family of protocols operates at both layer 2 (data link layer) and layer 1 (physical layer) of the OSI model. They are defined in the IEEE 802.2 and 802.3 standards.
 
-![Ethernet and the OSI model](../images/ethernet/02-ethernet-technologies-overview--02.svg)
+![Ethernet and the OSI model](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/02-ethernet-technologies-overview--02.svg)
 
 *Figure 2. Ethernet and the OSI model.*
 

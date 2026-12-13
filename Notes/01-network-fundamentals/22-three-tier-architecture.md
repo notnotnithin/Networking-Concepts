@@ -30,7 +30,7 @@ Let's start with some fundamental concepts. Let's look at the most basic network
 
 Suppose you are responsible for designing **a network with one or two switches** and one router connected to the Internet. You must connect multiple end devices and provide them with access to the global web. How would you connect the devices?
 
-![Network with two switches](../images/network-fundamentals/22-three-tier-architecture--01.svg)
+![Network with two switches](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/22-three-tier-architecture--01.svg)
 
 *Figure 1. Network with two switches.*
 
@@ -40,7 +40,7 @@ Well, the point is, you can connect them however you want, and the network will 
 
 Let's introduce several more devices. Say you have six switches and a router. How would you connect the network devices together?
 
-![Network with six switches.](../images/network-fundamentals/22-three-tier-architecture--02.svg)
+![Network with six switches.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/22-three-tier-architecture--02.svg)
 
 *Figure 2. Network with six switches.*
 
@@ -52,7 +52,7 @@ However, the scale is so small that you can get away with connecting all devices
 
 If we continue to increase the number of network devices, we start to reach the practical limits of the full-mesh designs. If you have 10 switches, we can calculate with the formula n*((n-1)/2) that you need 10*9/2=45 links to interconnect them, as shown in the diagram below. However, what if you have 150 switches?
 
-![Network with ten switches.](../images/network-fundamentals/22-three-tier-architecture--03.svg)
+![Network with ten switches.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/22-three-tier-architecture--03.svg)
 
 *Figure 3. Network with ten switches.*
 
@@ -66,7 +66,7 @@ When you connect every switch to every other switch in a full mesh, **the number
 
 The solution to this problem is to use a modular (hierarchical) network design. Instead of building a giant mesh, the network is broken into layers (also called tiers or modules). For example, if you want to connect 10 switches in a full mesh, you need 45 links and 9 ports on each switch. However, if you connect them in a layered way, you need 16 links and **only two ports per access switch,** as shown in the diagram below.
 
-![Network Tiers (Layers)](../images/network-fundamentals/22-three-tier-architecture--04.svg)
+![Network Tiers (Layers)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/22-three-tier-architecture--04.svg)
 
 *Figure 4. Network Tiers (Layers).*
 
@@ -78,7 +78,7 @@ In short, modular network design **solves the scalability and manageability prob
 
 The Cisco three-tier architecture is a way of designing networks that makes them easier to manage and expand. It divides the full-mesh network into district layers (also called tiers or modules), as shown in the diagram below.
 
-![Three-Tier Hierarchical Architecture](../images/network-fundamentals/22-three-tier-architecture--05.svg)
+![Three-Tier Hierarchical Architecture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/22-three-tier-architecture--05.svg)
 
 *Figure 5. Three-Tier Hierarchical Architecture.*
 
@@ -102,7 +102,7 @@ The three-tier architecture works great and is battle-proven over the years. How
 
 The two-tier architecture, also called ****a collapsed core******,** is a simpler version of the three-tier design, where the distribution layer and the core layer are combined into one. That means you only have two layers: the **access layer** and the **collapsed core layer**, as shown in the diagram below.
 
-![Two-Tier Hierarchical Architecture](../images/network-fundamentals/22-three-tier-architecture--06.svg)
+![Two-Tier Hierarchical Architecture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/22-three-tier-architecture--06.svg)
 
 *Figure 6. Two-Tier Hierarchical Architecture.*
 

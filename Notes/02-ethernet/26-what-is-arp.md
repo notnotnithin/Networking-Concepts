@@ -12,7 +12,7 @@ Address Resolution Protocol (ARP) is a very fundamental protocol in computer net
 
 Let's look at the example shown in Figure 1.
 
-![What is Address Resolution Protocol (ARP)?](../images/ethernet/26-what-is-arp--01.gif)
+![What is Address Resolution Protocol (ARP)?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/26-what-is-arp--01.gif)
 
 *Figure 1. What is Address Resolution Protocol (ARP)?*
 
@@ -40,7 +40,7 @@ Figure 2 shows an example of both types. You can see that there are four fields 
 - Target Hardware Address (MAC)
 - Target Protocol Address (IP)
 
-![ARP Messages](../images/ethernet/26-what-is-arp--02.png)
+![ARP Messages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/26-what-is-arp--02.png)
 
 *Figure 2. ARP Messages*
 
@@ -48,7 +48,7 @@ Note that in the **ARP Request message**, the destination MAC address is the wel
 
 Note that in the **ARP Reply messages**, both source and destination MAC addresses are unicast ones.
 
-![Typical cases when ARP is used](../images/ethernet/26-what-is-arp--03.png)
+![Typical cases when ARP is used](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/26-what-is-arp--03.png)
 
 *Figure 3. Typical cases when ARP is used*
 

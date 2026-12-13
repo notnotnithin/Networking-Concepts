@@ -14,7 +14,7 @@ At the end of the lesson, you can download the EVE-NG file and try to troublesho
 
 For this ticket, we are going to use the following initial topology, highlighting the issues that we are going to troubleshoot.
 
-![Ticket Initial Topology](../images/ospf/18-troubleshooting-ticket-2--01.svg)
+![Ticket Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/18-troubleshooting-ticket-2--01.svg)
 
 *Figure 1. Ticket Initial Topology.*
 

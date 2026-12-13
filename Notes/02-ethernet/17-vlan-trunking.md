@@ -16,7 +16,7 @@ Soon after VLANs were introduced, people realized they needed to extend them acr
 
 Recall that when a broadcast frame is received on any switch port, the switch forwards it out to all its other ports. Having that in mind, if we connect two default setting switches, as shown in the diagram below, any broadcast frame received by either switch is forwarded to the other one and then out all its ports. Therefore, a broadcast domain **is not limited to one switch only**; it includes all devices that get a copy of any broadcast frame, even if they are connected to other switches.
 
-![A broadcast domain spanned across two switches.](../images/ethernet/17-vlan-trunking--01.gif)
+![A broadcast domain spanned across two switches.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--01.gif)
 
 *Figure 1. A broadcast domain spanned across two switches (animated).*
 
@@ -26,13 +26,13 @@ If we scale this logic to a LAN with many interconnected switches, we could have
 
 If we apply the [VLAN concept](https://www.networkacademy.io/ccna/ethernet/vlan-concept) to multiple switches, we can split the topology into multiple broadcast domains. For example, if we have two VLANs, 10 and 20, that we want to extend across two switches, we can simply interconnect them with one link assigned to VLAN 10 (port 4) and another one assigned to VLAN 20 (port 5), as shown in the diagram below.
 
-![Extending VLANs without a trunk link.](../images/ethernet/17-vlan-trunking--02.gif)
+![Extending VLANs without a trunk link.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--02.gif)
 
 *Figure 2. Extending VLANs without a trunk link.*
 
 Although it is a valid design and it works, it simply does not scale very well. **It requires a physical link between the switches per VLAN**. If the topology has to have 10+ VLANs, it would need 10+ physical cables between the switches, and it would use 10+ switchports (on each switch) for those links. But how many ports can a switch have? What if hundreds of VLANs must be extended across switches?
 
-![Why do we need 802.1Q trunks?](../images/ethernet/17-vlan-trunking--03.svg)
+![Why do we need 802.1Q trunks?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--03.svg)
 
 *Figure 3. Why do we need 802.1Q trunks?*
 
@@ -42,7 +42,7 @@ Obviously, this design is applicable in topologies with only a few VLANs. Nowada
 
 In order to overcome this scaling limitation, we can use another Ethernet technology called VLAN trunking. It creates only **one link** between the switches that **support as many VLANs as needed**. At the same time, it also keeps the VLAN traffic separate, so frames from VLAN 20 won't go to devices in VLAN 10 and vice-versa. An example can be seen in the diagram below.
 
-![Extending multiple VLANs using a trunk link.](../images/ethernet/17-vlan-trunking--04.gif)
+![Extending multiple VLANs using a trunk link.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--04.gif)
 
 *Figure 4. Extending multiple VLANs using a trunk link.*
 
@@ -59,7 +59,7 @@ Over the years, two trunking protocols have been used on Cisco switches: **Inter
 
 The IEEE 802.1q trunking protocol works by **adding an additional 4-byte header** to Ethernet frames that pass through the trunk link. The 802.1q header is shown in the diagram below.
 
-![Figure 4. Ethernet frame tagged with 802.1q header.](../images/ethernet/17-vlan-trunking--05.svg)
+![Figure 4. Ethernet frame tagged with 802.1q header.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--05.svg)
 
 *Figure 5. Ethernet frame tagged with 802.1q header.*
 
@@ -69,7 +69,7 @@ It is important to note that the tag adds 4 additional bytes to the Ethernet hea
 
 VLAN trunking allows switches to forward frames from different VLANs over a single link called a **trunk**. This is done by adding an additional header information called **tag**to the Ethernet frame. The process of adding this small header is called **VLAN tagging**. If you look at the diagram below, PC1 is sending a broadcast frame. When switch SW1 receives the frame, it knows that this is a broadcast, and it has to send it out to all its ports. However, SW1 must tell SW2 that this frame belongs to VLAN10. So before sending the frame over the 802.1Q trunk link, SW1 adds a VLAN header to the original ethernet frame, with VLAN number 10, as shown below.
 
-![Example of VLAN tagging](../images/ethernet/17-vlan-trunking--06.gif)
+![Example of VLAN tagging](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--06.gif)
 
 *Figure 6. Example of VLAN tagging.*
 
@@ -83,7 +83,7 @@ In the given example, ethernet frames sent between the switches over the trunk l
 
 Each switch interface can operate as an **access**or **trunk**port. Because a typical LAN deployment has hundreds or even thousands of switch ports, Cisco has introduced a proprietary protocol called **Dynamic Trunking Protocol (DTP)** that helps switches automatically determine their operational mode. How DTP works? Each port is configured with a mode like access, trunk, dynamic auto, or dynamic desirable. DTP advertises this mode on the remote side and tries to negotiate a trunk link if the configuration of the two sides is compatible.
 
-![Dynamic Trunking Protocol (DTP)](../images/ethernet/17-vlan-trunking--07.gif)
+![Dynamic Trunking Protocol (DTP)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--07.gif)
 
 *Figure 7. Dynamic Trunking Protocol (DTP).*
 
@@ -103,7 +103,7 @@ By default, all Cisco switch ports are in operational state dynamic auto, which 
 
 As you can see, there are quite a few switchport operational modes, so there are several possible combinations for both ends of a link between two switches. Depending on the configuration of both sides, the switches could form a trunk link or not. All combinations are shown in the diagram below.
 
-![Forming a trunk link combinations](../images/ethernet/17-vlan-trunking--08.svg)
+![Forming a trunk link combinations](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--08.svg)
 
 *Figure 8. Forming a trunk link combinations.*
 
@@ -117,7 +117,7 @@ Notice that there are two key points to remember:
 
 As we have already said, the default mode for Cisco switchports is dynamic auto. Therefore, in order to form a trunk, at least one side of the link must be configured **to negotiate it actively**. This means one side must be set to switchport mode dynamic desirable or switchport mode trunk; otherwise, a trunk link won't form.
 
-![Trunk Configuration Topology](../images/ethernet/17-vlan-trunking--09.svg)
+![Trunk Configuration Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/17-vlan-trunking--09.svg)
 
 *Figure 9. Trunk Configuration Topology**.***
 

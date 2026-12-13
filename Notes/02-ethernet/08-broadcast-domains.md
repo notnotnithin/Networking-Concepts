@@ -10,7 +10,7 @@
 
 In Ethernet LANs, **a broadcast is one-to-all** communication, which means that if a node sends a broadcast frame, **everybody receives a copy of it**. At the Ethernet layer, broadcast frames have a destination MAC address of FF-FF-FF-FF-FF-FF. When a switch receives a frame with this MAC, it sends a copy of the frame out all its interfaces, except the one it received the broadcast on. An example of this behavior is shown in Figure 1.
 
-![Example of one broadcast domain](../images/ethernet/08-broadcast-domains--01.gif)
+![Example of one broadcast domain](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/08-broadcast-domains--01.gif)
 
 *Figure 1. Example of one broadcast domain*
 
@@ -20,7 +20,7 @@ In Ethernet LANs, **a broadcast is one-to-all** communication, which means that 
 
 The same network logic applies when the LAN is made of more than one switch. When a node sends a broadcast frame, it is "flooded" to everybody in the broadcast domain.
 
-![Example of a multiswitch broadcast domain](../images/ethernet/08-broadcast-domains--02.gif)
+![Example of a multiswitch broadcast domain](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/08-broadcast-domains--02.gif)
 
 *Figure 2. Example of a multi-switch broadcast domain*
 
@@ -32,7 +32,7 @@ This logic applies to LANs with many switches. If we connect another switch to t
 
 At this point, you may be wondering when this flood of broadcast ends and whether a whole network environment a one broadcast domain. If we want to break down a broadcast domain into smaller domains, we use a router. **Routers don't flood broadcast frames** but instead decapsulate the ethernet frames and act upon the layer 3 information within the IP packets.
 
-![Example of one broadcast domain and a router](../images/ethernet/08-broadcast-domains--03.gif)
+![Example of one broadcast domain and a router](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/08-broadcast-domains--03.gif)
 
 *Figure 3. Example of one broadcast domain and a router*
 

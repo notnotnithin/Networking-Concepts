@@ -12,7 +12,7 @@ Rapid Spanning Tree uses a synchronization process to negotiate port roles and s
 
 We are going to use the following topology to demonstrate the Sync process in action. It has five switches connected, as shown in the initial topology below.
 
-![Initial Topology](../images/spanning-tree/21-understanding-rstp-synchronization--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--01.svg)
 
 *Figure 1. Initial Topology.*
 
@@ -24,7 +24,7 @@ The synchronization process is the mechanism that makes the protocol "*Rapid*." 
 
 - **Step 1**. When SW1 connects to SW2, its port e0/0 becomes up and starts as **Designated: Blocking**. When a port is designated, and in the Blocking or Learning state, it sends BPDUs with the Proposal bit set, as shown in the diagram below.
 
-![Figure 1. RSTP Synchronization Example, Step 1.](../images/spanning-tree/21-understanding-rstp-synchronization--02.svg)
+![Figure 1. RSTP Synchronization Example, Step 1.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--02.svg)
 
 *Figure 2. Synchronization Example, Step 1.*
 
@@ -32,7 +32,7 @@ The synchronization process is the mechanism that makes the protocol "*Rapid*." 
 - **Step 3**. SW2 realizes that SW1 has a superior BPDU and must be the designated switch for the segment. The switch sends back an **agreement**BPDU, confirming it agrees with the proposal and is synchronizing. At this point, both SW1 and SW2 transition the ports to Forwarding.
 - **Step 4**. SW2 sends a proposal message out of each non-edge port currently in the Discarding state. This **extends the Synchronization process outwards** until it covers the entire topology.
 
-![Figure 2. RSTP Synchronization Example, Step 2.](../images/spanning-tree/21-understanding-rstp-synchronization--03.svg)
+![Figure 2. RSTP Synchronization Example, Step 2.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--03.svg)
 
 *Figure 3. Synchronization Example, Step 2.*
 
@@ -40,7 +40,7 @@ The synchronization process is the mechanism that makes the protocol "*Rapid*." 
 - **Step 6.** SW3 realizes that the port to SW2 must become root. It sends an **agreement**back and immediately puts the port forwarding.
 - **Step 7.** The switch then sends **proposal**messages to its other non-edge ports that are still in the discarding state.
 
-![Figure 3. RSTP Synchronization Example, Step 3.](../images/spanning-tree/21-understanding-rstp-synchronization--04.svg)
+![Figure 3. RSTP Synchronization Example, Step 3.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--04.svg)
 
 *Figure 4. Synchronization Example, Step 3.*
 
@@ -48,14 +48,14 @@ The synchronization process is the mechanism that makes the protocol "*Rapid*." 
 - **Step 9**. Both switches realize the role of the port on which they receive the proposal. They send an **agreement**back and put their port on the segment to the forwarding state.
 - **Step 10**. Both switches then send **proposal**messages to their other non-edge ports that are still in the discarding state.
 
-![Figure 4. RSTP Synchronization Example, Step 4.](../images/spanning-tree/21-understanding-rstp-synchronization--05.svg)
+![Figure 4. RSTP Synchronization Example, Step 4.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--05.svg)
 
 *Figure 5. Synchronization Example, Step 4.*
 
 - **Step 11.** SW5 receives a superior BPDU with the **proposal**bit set. This triggers the synchronization process. It isolates itself from the topology by blocking all non-edge ports.
 - **Step 12**. It realizes the role of the port on which it receives the proposal and sends an **agreement**back. It puts its port on the segment to the forwarding state.
 
-![Figure 6. RSTP Synchronization Example, Step 5.](../images/spanning-tree/21-understanding-rstp-synchronization--06.svg)
+![Figure 6. RSTP Synchronization Example, Step 5.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--06.svg)
 
 *Figure 6. Synchronization Example, Step 5.*
 
@@ -170,7 +170,7 @@ Lastly, notice that only designated ports in blocking or learning states send pr
 - The original sender immediately transitions its port to the **Forwarding**state.
 - The process continues on other links, creating **a fast wave of synchronization** going from the root toward the leaves of the spanning tree, as shown in the diagram below.
 
-![Synchronization process goes from root to leaves](../images/spanning-tree/21-understanding-rstp-synchronization--07.svg)
+![Synchronization process goes from root to leaves](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/21-understanding-rstp-synchronization--07.svg)
 
 *Figure 7. Synchronization process goes from root to leaves.*
 

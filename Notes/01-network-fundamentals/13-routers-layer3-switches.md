@@ -8,7 +8,7 @@
 
 In this lesson, we examine the network devices **that operate at Layer 3 of the OSI model**. We start with the introduction of the network router and go all the way to modern layer 3 switches that are capable of performing IP routing at line rate.
 
-![Layer 3 devices](../images/network-fundamentals/13-routers-layer3-switches--01.svg)
+![Layer 3 devices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--01.svg)
 
 *Layer 3 device icons.*
 
@@ -16,7 +16,7 @@ In this lesson, we examine the network devices **that operate at Layer 3 of the 
 
 Let’s go back to the 1980s. People were starting to build small local networks with a few devices. Eventually, they realized **these networks could be connected to each other** to exchange resources. But at the same time, switches can connect devices within the same network, but they can’t connect different IP networks, as shown in the diagram below.
 
-![Two separate IP networks](../images/network-fundamentals/13-routers-layer3-switches--02.svg)
+![Two separate IP networks](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--02.svg)
 
 *Figure 1. Two separate IP networks.*
 
@@ -32,7 +32,7 @@ A router connects multiple switches and their networks to create a larger, inter
 
 For example, we have two networks: 172.16.1.0/24 (A) and 10.1.1.0/24 (B). To link them, we use a router with one interface connected to each network, as shown in the diagram below.
 
-![Router connecting two networks](../images/network-fundamentals/13-routers-layer3-switches--03.svg)
+![Router connecting two networks](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--03.svg)
 
 *Figure 2. Router connecting two networks.*
 
@@ -51,7 +51,7 @@ A router works by using destination IP addresses to decide where to send data be
 
 Let's use the following diagram as an example to explain the two components and see how the router works. First, notice that on the left, the router is connected to the network 10.1.1.0/24 with its 0/0 interface that has IP 10.1.1.1. On the right, it connects to the Internet Service Provider (ISP) with its 0/1 interface and IP 39.1.1.1.
 
-![How does a router work?](../images/network-fundamentals/13-routers-layer3-switches--04.svg)
+![How does a router work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--04.svg)
 
 *Figure 3. How does a router work?*
 
@@ -74,7 +74,7 @@ The router only comes into play after the host has already decided that the pack
 
 Let's see the same example again, but with a focus on PC1. PC1 wants to send data to Google at the IP address 8.8.8.8. It compares the IP 8.8.8.8 with its configured IP and Mask 10.1.1.0 255.255.255.0. Using basic [subnetting](https://www.networkacademy.io/ccna/ip-subnetting)calculation, it determines that Google's IP is outside its local LAN, so **it must send the packet to its configured local gateway router 10.1.1.1**. Hence, when PC1 encasulates the packet into an Ethernet frame, it sets the destination MAC address to R1's MAC address CCC (in yellow).
 
-![Host IP routing](../images/network-fundamentals/13-routers-layer3-switches--05.svg)
+![Host IP routing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--05.svg)
 
 *Figure 4. Host IP routing.*
 
@@ -90,7 +90,7 @@ Routers forward traffic **according to their IP routing tables**. IP routing is 
 
 Let's look at the diagram below as an example. We have three routers, each connected to a different network. You can see the routing table of each of the routers. Notice that each router can reach each network via two different paths. For example, R1 can reach 10.1.1.0/24 via R2 and via R3. However, R1 directly connects to 10.1.1.0/24 via R2 because it is the best path (has the lowest metric).
 
-![Dynamic routing](../images/network-fundamentals/13-routers-layer3-switches--06.svg)
+![Dynamic routing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--06.svg)
 
 *Figure 5. Dynamic routing.*
 
@@ -105,7 +105,7 @@ With the evolution of network designs, people realized that relying only on rout
 
 Imagine that at the access layer we have multiple VLANs/Subnets that must communicate with each other at high speed. In the past, a switch could not route traffic between VLANs, so a router was required. However, sending all inter-VLAN traffic **up to the WAN layer through a router and back down to the access layer** is very inefficient and can create a significant bottleneck.
 
-![Why do we need layer 3 switches?](../images/network-fundamentals/13-routers-layer3-switches--07.svg)
+![Why do we need layer 3 switches?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--07.svg)
 
 *Figure 6. Why do we need layer 3 switches?*
 
@@ -115,7 +115,7 @@ A Layer 3 switch solves this by **performing routing directly in the switching h
 
 A Layer 3 switch is a network device that **combines the functions of a switch and a router in one unit**, as shown in the diagram below.
 
-![What is a Layer 3 Switch?](../images/network-fundamentals/13-routers-layer3-switches--08.svg)
+![What is a Layer 3 Switch?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/13-routers-layer3-switches--08.svg)
 
 *Figure 7. What is a Layer 3 Switch?*
 

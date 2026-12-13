@@ -8,7 +8,7 @@
 
 In networking, fiber optic cables are typically made of a pair of fiber strands: one strand for **transmitting**(Tx) data and the other for **receiving**(Rx) data, as shown in the diagram below. This setup allows full-duplex communication—data can travel in both directions at the same time.
 
-![Fiber Optic cable](../images/ethernet/06-fiber-optic-cabling--05.gif)
+![Fiber Optic cable](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/06-fiber-optic-cabling--05.gif)
 
 *Figure 1. Fiber Optic cable.*
 
@@ -20,7 +20,7 @@ Using two separate fiber strands for Tx and RX ensures high-speed, bidirectional
 
 This creates a one-way communication issue. These problems **can be hard to detect** because the link may still appear "up" on one side, even though communication is broken in one direction. The receiving end has no way of knowing whether the sender is not transmitting anything at the moment or the fiber is broken, and the signal is lost. From the receiving point of view, **both cases are the same**. That's why the ports on both sides stay in an **up/up** state.
 
-![Unidirectional Fiber cut](../images/spanning-tree/25-loop-guard--02.gif)
+![Unidirectional Fiber cut](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--02.gif)
 
 *Figure 2. Unidirectional Fiber cut.*
 
@@ -30,7 +30,7 @@ This situation is particularly problematic in protocols like the Spanning Tree P
 
 Unidirectional links can cause network issues like routing flaps, loops, or failed data transfers. In the case of spanning tree operations, an unidirectional link can cause a broadcast storm. Let's examine such an example using the following topology. Imagine that all links are multimode fiber optics (MMF) cables.
 
-![Every Designated port generate Hello BPDUs](../images/spanning-tree/25-loop-guard--03.svg)
+![Every Designated port generate Hello BPDUs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--03.svg)
 
 *Figure 3. Every Designated port generate Hello BPDUs.*
 
@@ -38,19 +38,19 @@ Recall that every designated port sends "Hello" BPDUs every two seconds by defau
 
 Now consider a case where one of the fiber strands in the link between the access switch and the secondary root fails—creating a unidirectional link. For example, ACC1 can no longer receive BPDUs from DS2, as shown in the diagram below. However, both interfaces remain "up" because only one direction is broken.
 
-![Unidirectional link between DS2 and ACC1](../images/spanning-tree/25-loop-guard--04.gif)
+![Unidirectional link between DS2 and ACC1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--04.gif)
 
 *Figure 4. Unidirectional link between DS2 and ACC1.*
 
 What now happens is that ACC1 **no longer receives BPDUs** from DS2 on its Alternate port. It starts the BPDU timeout timer depending on the spanning tree mode (STP waits for the MaxAge timer to expire, while RSTP waits for three consecutive missed BPDUs). After the BPDU timer expires, ACC1 **assumes there is a topology change** and that it is now the only switch on the segment. It moves its port to a designated role and transitions it into the Forwarding state, as shown in the diagram below.
 
-![Unidirectional link in the topology](../images/spanning-tree/25-loop-guard--05.svg)
+![Unidirectional link in the topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--05.svg)
 
 *Figure 5. Unidirectional link in the topology.*
 
 The end result is a triangular topology with no blocked links. On the link between the secondary root (DS2) and the access switch (ACC1), there are two Designated ports, which should not happen in normal circumstances. This leads to **a broadcast storm** in the counterclockwise direction, as shown in the diagram below.
 
-![Unidirectional link causing a broadcast storm.](../images/spanning-tree/25-loop-guard--06.svg)
+![Unidirectional link causing a broadcast storm.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--06.svg)
 
 *Figure 6. Unidirectional link causing a broadcast storm.*
 
@@ -71,7 +71,7 @@ At that point, the port effectively blocks traffic to prevent a loop from formin
 
 The feature is simple and straightforward. However, some engineers struggle to understand it because they don't understand the STP port roles and states in detail. Let's look at the diagram shown below. Imagine this is an access switch in a three-tier design.
 
-![Switchport STP roles](../images/spanning-tree/25-loop-guard--07.svg)
+![Switchport STP roles](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--07.svg)
 
 *Figure 7. Switchport STP roles.*
 
@@ -82,13 +82,13 @@ Notice the following essential facts:
 
 Now, think about what happens when the root port fails for whatever reason. The Alternate port becomes the new root port, as shown in the diagram below.
 
-![Primary Root fails.](../images/spanning-tree/25-loop-guard--08.svg)
+![Primary Root fails.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--08.svg)
 
 *Figure 8. Primary Root fails.*
 
 So, in normal failure scenarios shown on the left in the diagram below, the Alternate port becomes the new root port because it now ****receives**the best BPDU** on that link. However, if a link is unidirectional, as shown on the right, ACC1 ****stopped**receiving BPDUs** at all, which means there is no other switch on the link, and the port must be designated. This creates a loop because there is a loop topology without a blocked link.
 
-![Direct vs. Unidirectional failure](../images/spanning-tree/25-loop-guard--09.svg)
+![Direct vs. Unidirectional failure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--09.svg)
 
 *Figure 9. Direct vs. Unidirectional failure.*
 
@@ -98,13 +98,13 @@ That is where Loop Guard helps. When enabled on a port, it doesn't allow it to b
 
 The LoopGuard feature is enabled per interface, as shown in the diagram below, and monitors the reception of BPDUs on non-resignated ports.
 
-![How does Loop Guard work?](../images/spanning-tree/25-loop-guard--10.svg)
+![How does Loop Guard work?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--10.svg)
 
 *Figure 10. How does Loop Guard work?*
 
 If a non-designated port stops receiving BPDUs and wants to become a designated port, the feature places it into a loop-inconsistent state, effectively blocking data traffic on that port.
 
-![Loop Guard blocks the port](../images/spanning-tree/25-loop-guard--11.svg)
+![Loop Guard blocks the port](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--11.svg)
 
 *Figure 11. Loop Guard blocks the port.*
 
@@ -159,7 +159,7 @@ KEYNOTE: Loop Guard prevents a port from becoming a Designated Port **ONLY when 
 
 For example, look at the diagram below, which illustrates what happens when the link between the two distribution switches fail.
 
-![LoopGuard port becomes Designated](../images/spanning-tree/25-loop-guard--12.svg)
+![LoopGuard port becomes Designated](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--12.svg)
 
 *Figure 12. LoopGuard port becomes Designated.*
 
@@ -169,7 +169,7 @@ Even though the two uplink ports of the access switch ACC1 are configured with L
 
 LoopGuard is a feature that is not easy to test in lab environments because you cannot block BPDUs with an access list in one direction, for example. However, it is very easy to test in the Cisco Modeling Labs (CML Free) using the link tool, as shown in the screenshot below.
 
-![How to test Loop Guard in CML](../images/spanning-tree/25-loop-guard--13.png)
+![How to test Loop Guard in CML](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/25-loop-guard--13.png)
 
 *Figure 12. How to test Loop Guard in CML.*
 

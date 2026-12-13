@@ -27,7 +27,7 @@ There are two typical devices that are used to perform routing between VLANs (In
 
 Comparing this approach to the other scenario where we can use a physical interface for each VLAN, it is obviously a better, more scalable technique to use a single trunk link between the switch and the router, as shown in the diagram below.
 
-![Figure 1. A router on a stick, physical view.](../images/ethernet/20-router-on-a-stick--01.svg)
+![Figure 1. A router on a stick, physical view.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/20-router-on-a-stick--01.svg)
 
 *Figure 1. A router on a stick, physical view.*
 
@@ -65,7 +65,7 @@ Once we configure subinterfaces for each VLAN, the router simply performs IP rou
 
 The following diagram shows the logical traffic flow of the Router-on-a-Stick setup. It illustrates how devices in VLAN 10 send traffic to the router through a single trunk link Gi0/0 and how the router uses subinterfaces to route the traffic between the VLANs.
 
-![Figure 2. A router on a stick, logical view.](../images/ethernet/20-router-on-a-stick--02.gif)
+![Figure 2. A router on a stick, logical view.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/20-router-on-a-stick--02.gif)
 
 *Figure 2. A router on a stick, logical view.*
 
@@ -81,7 +81,7 @@ Now, let's walk through a configuration example that will demonstrate all the co
 
 The following diagram shows the physical topology that we are going to use in this configuration example. Note that there is **only one physical link between the switch and the router** which will be used for all VLANs. Compare this topology to the one from the previous lesson, where there was a physical link for every VLAN.
 
-![Figure 3. Using router-on-a-stick for InterVLAN routing, physical diagram.](../images/ethernet/20-router-on-a-stick--03.svg)
+![Figure 3. Using router-on-a-stick for InterVLAN routing, physical diagram.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/20-router-on-a-stick--03.svg)
 
 *Figure 3. Using router-on-a-stick for InterVLAN routing, physical diagram.*
 
@@ -181,7 +181,7 @@ Router1(config-subif)# exit
 
 Now that we have a sub-interface created for each VLAN. The router can forward data between the subnets, as shown in the diagram below.
 
-![Figure 4. A router on a stick, logical view.](../images/ethernet/20-router-on-a-stick--04.gif)
+![Figure 4. A router on a stick, logical view.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/20-router-on-a-stick--04.gif)
 
 *Figure 4. A router on a stick, logical view.*
 
@@ -230,7 +230,7 @@ L       192.168.1.1/32 is directly connected, GigabitEthernet0/0/0.10
 
 Lastly, we need to set up something that is often forgotten - end hosts must settheir **default gateway** to the IP address of the router’s subinterface on their VLAN. This allows traffic to be properly routed between VLANs through the router, as shown in the diagram below.
 
-![Hosts Default Gateway](../images/ethernet/20-router-on-a-stick--05.svg)
+![Hosts Default Gateway](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/20-router-on-a-stick--05.svg)
 
 *Figure 5. Hosts Default Gateway.*
 

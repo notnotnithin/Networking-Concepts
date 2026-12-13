@@ -24,7 +24,7 @@ This section doesn’t include a quiz because it’s more about getting your han
 
 The following table compares the tools that we are going to discuss in the following lessons. Notice that CML is highlighted in green because, for me personally, it is currently the best tool for practicing Cisco networking for CCNA/CCNP preparation.
 
-![Figure 1. CML vs other alternatives.](../images/network-fundamentals/25-build-your-ccna-homelab--01.svg)
+![Figure 1. CML vs other alternatives.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/25-build-your-ccna-homelab--01.svg)
 
 *Figure 1. CML vs other alternatives.*
 

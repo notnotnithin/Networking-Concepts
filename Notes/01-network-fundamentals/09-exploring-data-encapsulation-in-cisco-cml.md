@@ -12,7 +12,7 @@ In this lesson, we’ll show you how to set up a basic lab in the free version o
 
 Cisco Modeling Labs (CML) is a software tool that lets you build real networks **in a virtual environment using virtual devices**. This makes it **easier and cheaper to practice networking** without needing physical equipment. CML is a must-have tool for students and network engineers who prepare for certifications like the CCNA and CCNP. There are a few alternative solutions that can also be used, such as EVE-NG, GNS3, and PNETlab. However, I find Cisco CML to be the best option, especially for entry-level students, since it is Cisco-made, offers a free version, and is under active development.
 
-![Cisco CML](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--01.jpg)
+![Cisco CML](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--01.jpg)
 
 *Figure 1. Cisco CML.*
 
@@ -27,7 +27,7 @@ If you are interested in how to set up your CML environment from scratch, you ca
 
 We are going to use a very simple topology that is shown in the diagram below.
 
-![Cisco CML Lab Topology](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--02.svg)
+![Cisco CML Lab Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--02.svg)
 
 *Figure 2. Cisco CML Lab Topology.*
 
@@ -37,7 +37,7 @@ We have a Docker container with **a web browser (Chrome)**, which we will use to
 
 Let's quickly see how to set up the topology in your CML instance. First, you create a new lab named "Data Encapsulation Lab" via the **ADD** button on the CML's homepage. Then, via the **Add Nodes** button, you add a web browser, router, and web server, using the nodes shown in the screenshot below.
 
-![Adding devices to CML](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--03.png)
+![Adding devices to CML](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--03.png)
 
 *Figure 3. Adding devices to CML.*
 
@@ -45,7 +45,7 @@ Let's quickly see how to set up the topology in your CML instance. First, you cr
 
 Next, you must connect the nodes together as shown in the lab topology diagram. To do so, you right-click on each node and select the **Add Link** function. It is pretty easy and self-explanatory. In the end, you should have a topology as shown in the screenshot below.
 
-![Connecting devices](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--04.png)
+![Connecting devices](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--04.png)
 
 *Figure 4. Connecting devices.*
 
@@ -55,31 +55,31 @@ Pay attention to the interface numbers - the container nodes use e0, while the r
 
 Next, we need to configure the nodes before powering them up. First, let's start with the container nodes - the web browser (Chrome) and the web server (Nginix). We go to the CONFIG tab and add the following configuration as shown in the screenshot below. Pay attention to the interface numbers - both nodes use eth0.
 
-![Configuring the nodes](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--05.png)
+![Configuring the nodes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--05.png)
 
 *Figure 5. Configuring the nodes.*
 
 Next, we need to configure the router. We go to the router's Config tab and configure the two interfaces with IP addresses as shown in the screenshot below. Pay attention to the interface numbers.
 
-![Router Configuration](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--06.jpg)
+![Router Configuration](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--06.jpg)
 
 *Figure 6. Router Configuration.*
 
 The following diagram summarizes the configuration of each node into one image, allowing you to identify which configuration is configured on which device easily.
 
-![Nodes Configurations Summary](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--07.svg)
+![Nodes Configurations Summary](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--07.svg)
 
 *Figure 7. Nodes Configurations Summary.*
 
 Now we can power up the lab by going to the LAB tab and then clicking the **Stat Lab** button, as shown in the screenshot below. The three nodes must have a green check icon that shows they are operational.
 
-![Starting the lab](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--08.jpg)
+![Starting the lab](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--08.jpg)
 
 *Figure 8. Starting the lab.*
 
 Once the nodes have started, you can start a packet capture on one of the links and observe the packets that traverse that link. The following screenshot shows how to do it. You right-click on the link you want and select "Packet Capture".
 
-![Starting packet capture](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--09.jpg)
+![Starting packet capture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--09.jpg)
 
 *Figure 9. Starting packet capture.*
 
@@ -90,31 +90,31 @@ Once you start the packet capture, it will open in the bottom section of the bro
 - **Download**button to download the packet capture in pcap format and open it in another application such as [Wireshark](https://www.wireshark.org/).
 - **Settings**button to change the capture's parameters.
 
-![CML Packet Capture](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--10.jpg)
+![CML Packet Capture](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--10.jpg)
 
 *Figure 10. CML Packet Capture.*
 
 By default, the capture **only captures 50 packets** and then automatically stops. You would likely want to change that behaviour from the very beginning. Navigate to **Settings > Max Packets** and adjust the value to a higher number, such as 500 or more packets, and click **Apply**, as shown in the screenshot below.
 
-![CML Packet Capture Settings](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--11.jpg)
+![CML Packet Capture Settings](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--11.jpg)
 
 *Figure 11. CML Packet Capture Settings.*
 
 After setting up and starting the packet capture, open the Web Browser node (Chrome) by right-clicking on the icon and selecting VNC. It will open the Chrome browser at the bottom of the screen. From the browser, you request the root webpage from the Web Server (Nginx) as shown in the screenshot below.
 
-![CML Web Browser](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--12.jpg)
+![CML Web Browser](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--12.jpg)
 
 *Figure 12. CML Web Browser.*
 
 This will make the web browser container first initiate a TCP three-way handshake with the web server (Nginx), as shown in the diagram below.
 
-![Three-way Handshake on CML](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--13.svg)
+![Three-way Handshake on CML](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--13.svg)
 
 *Figure 13. Three-way Handshake on CML.*
 
 You can observe the actual network packets being exchanged between the web browser and the web server on the traffic capture tab, as shown in the screenshot below. Notice that you can filter by protocol type and other packet properties.
 
-![CML Observing Data Encapsulation](../images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--14.jpg)
+![CML Observing Data Encapsulation](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-fundamentals/09-exploring-data-encapsulation-in-cisco-cml--14.jpg)
 
 *Figure 14. CML Observing Data Encapsulation.*
 

@@ -17,13 +17,13 @@ But what is an uplink in the context of STP, and in what scenarios do we use thi
 
 Imagine an access layer switch connected to two separate distribution switches (DS1 and DS2) for redundancy, as shown in the diagram below. DS1 is the root bridge, and DS2 is the secondary root. The access switch has one root port (RP) toward DS1, and one blocked port toward DS2. **These are the two uplinks** of the access switch.
 
-![Initial Topology](../images/spanning-tree/18-stp-uplinkfast--01.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/18-stp-uplinkfast--01.svg)
 
 *Figure 1. Initial Topology.*
 
 Now, let's examine what happens when the access switch's uplink to the root bridge goes down due to a direct failure (cable unplugged or link fails).
 
-![STP uplink failure](../images/spanning-tree/18-stp-uplinkfast--02.svg)
+![STP uplink failure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/18-stp-uplinkfast--02.svg)
 
 *Figure 2. STP uplink failure.*
 
@@ -47,7 +47,7 @@ Notice that once the root port (eth0/0) goes down, the switch immediately select
 
 Thirty seconds is a lot of time in the context of network access. Cisco soon realized something important: when the current root port experiences a direct failure and goes down, **there is no longer any risk of loops** because there is no longer a loop topology, as shown in the diagram below.
 
-![Why do we need UplinkFast?](../images/spanning-tree/18-stp-uplinkfast--03.svg)
+![Why do we need UplinkFast?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/18-stp-uplinkfast--03.svg)
 
 *Figure 3. Why do we need UplinkFast?*
 
@@ -57,7 +57,7 @@ As soon as Cisco realized this, they introduced the spanning tree feature called
 
 The UplinkFast feature is designed for access layer switches—those at the edges of the spanning tree. It allows these switches to quickly switch to a backup uplink if the main (root port) uplink goes down, as shown in the diagram below.
 
-![What is UplinkFast?](../images/spanning-tree/18-stp-uplinkfast--04.svg)
+![What is UplinkFast?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/18-stp-uplinkfast--04.svg)
 
 *Figure 4. What is UplinkFast?*
 

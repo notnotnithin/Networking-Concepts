@@ -12,7 +12,7 @@ This lesson discusses the Native VLAN - one of the most confusing and challengin
 
 Recall that a trunk port sends and receives Ethernet frames **tagged with IEEE 802.1q VLAN tags**. The primary idea behind this is to be able to transport frames from multiple VLANs over a single physical link between switches. This means that both ends of a trunk will always receive tagged frames, as shown in the diagram below.
 
-![Figure 1. Frames forwarding over a trunk line.](../images/ethernet/18-trunk-native-vlan--01.gif)
+![Figure 1. Frames forwarding over a trunk line.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/18-trunk-native-vlan--01.gif)
 
 *Figure 1. Frames forwarding over a trunk line. (animated)*
 
@@ -22,7 +22,7 @@ What if there is a hub in the way or any other layer 1 device? What will happen 
 
 Look at the following diagram. The trunk link between SW1 and SW2 is not a direct cable. It is a shared layer 1 segment. PC3 is connected to the same trunk link via a Hub. When PC3 sends frames on the trunk, the frames are not tagged with 802.1Q headers. End devices do not understand VLANs and do not tag frames. Hence, the frames do not include any VLAN information.
 
-![Why do we need the Native VLAN?](../images/ethernet/18-trunk-native-vlan--02.svg)
+![Why do we need the Native VLAN?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/18-trunk-native-vlan--02.svg)
 
 *Figure 2. Why do we need the Native VLAN?*
 
@@ -38,7 +38,7 @@ The Native VLAN is a VLAN number configured **per trunk port; it is locally sign
 
 For example, if we configure the native VLAN on a trunk to be 20, if a frame without IEEE 802.1q header comes in that port, it will be forwarded to VLAN 20. You can see an example of this in the diagram below. PC3 is somehow connected to the trunk and is sending untagged frames. When they are received on both sides of the link, they are forwarded into the VLAN 20 because it is the Native VLAN configured on the trunk ports.
 
-![Forwarding untagged frames on a trunk link.](../images/ethernet/18-trunk-native-vlan--03.gif)
+![Forwarding untagged frames on a trunk link.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/18-trunk-native-vlan--03.gif)
 
 *Figure 3. Forwarding untagged frames on a trunk link. (animated)*
 
@@ -46,7 +46,7 @@ By default, the native VLAN of all trunk ports on Cisco switches is assigned to 
 
 There is another very important angle to this concept. The switches are not only **putting the received untagged frames into the native VLAN**, but they are also **sending the frames in the Native VLAN untagged**. Look at the example in the diagram below. The frames from VLAN 10 are carried across the trunk with 802.1q headers, but the frames from VLAN20 are carried across untagged because VLAN20 is the Native VLAN of the trunk port.
 
-![Figure 4. Frames are untagged in the Native VLAN but tagged in all others.](../images/ethernet/18-trunk-native-vlan--04.gif)
+![Figure 4. Frames are untagged in the Native VLAN but tagged in all others.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/18-trunk-native-vlan--04.gif)
 
 *Figure 4. Frames are untagged in the Native VLAN but tagged in all others. (animated)*
 
@@ -152,7 +152,7 @@ Native VLAN mismatch can cause some major issues and security implications, such
 
 By default, on Cisco switches, frames from all VLANs are transported over the trunk link. However, there is a way to specify exactly which VLAN numbers are allowed to be carried across. There are many cases in which you would want to specify only certain VLANs and not send frames from all VLANs. If we take Figure 5 as an example, the switch on the left has four VLANs, 10,20,30 and 40, but the switch on the right has VLANs 10, 20, 50, and 60. So you would probably want to send only traffic for 10 and 20 over the trunk link. This can be configured using the **switchport trunk allowed vlan** command.
 
-![A trunk link with allowed VLANs](../images/ethernet/18-trunk-native-vlan--05.svg)
+![A trunk link with allowed VLANs](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/18-trunk-native-vlan--05.svg)
 
 *Figure 5. A trunk link with allowed VLANs.*
 

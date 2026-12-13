@@ -18,7 +18,7 @@ In Wi-Fi networks, clients share the same channel and coexist in the same covera
 
 In the scenario shown in the diagram below, a user connects to his remote banking provider and shares his credentials. Due to the nature of Wi-Fi communication, the signal goes to the access point and also to two untrusted users nearby, who capture the user's confidential password.
 
-![Wireless frames reach unintended recipients](../images/wireless/24-wireless-security-fundamentals--01.svg)
+![Wireless frames reach unintended recipients](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--01.svg)
 
 *Figure 1. Wireless frames reach unintended recipients.*
 
@@ -30,7 +30,7 @@ When you join a Wi-Fi network, you usually focus on logging in, assuming the acc
 
 The only clue you have is the SSID name being broadcast. If it looks familiar, you might connect automatically. Your device may even join without asking if it's set to remember the network. But what if an attacker is faking that SSID?
 
-![Wireless man in the middle attack](../images/wireless/24-wireless-security-fundamentals--02.svg)
+![Wireless man in the middle attack](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--02.svg)
 
 *Figure 2. Wireless man in the middle attack.*
 
@@ -48,7 +48,7 @@ If your network connects to sensitive company resources, **only trusted devices 
 
 To control access, wireless networks authenticate devices before allowing them to connect. Clients must provide credentials to the access point (AP). The following diagram shows a simple authentication process between a user and an AP:
 
-![Figure 3. Wireless Authentication](../images/wireless/24-wireless-security-fundamentals--03.svg)
+![Figure 3. Wireless Authentication](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--03.svg)
 
 *Figure 3. Authentication*
 
@@ -62,7 +62,7 @@ APs broadcast SSIDs, and if the name looks familiar, you might connect automatic
 
 To prevent such attacks, clients should verify APs before connecting. The following diagram show how this works:
 
-![Mutual verification using certificates](../images/wireless/24-wireless-security-fundamentals--04.svg)
+![Mutual verification using certificates](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--04.svg)
 
 *Figure 4. Mutual verification using certificates.*
 
@@ -76,7 +76,7 @@ To keep data private, **wireless networks use encryption**. The data in each fra
 
 Each WLAN supports only one authentication and encryption scheme, so all clients must use the same encryption method. However,**this doesn’t mean every client can see others' data**. The AP securely assigns a unique encryption key to each client.
 
-![Message Privacy](../images/wireless/24-wireless-security-fundamentals--05.svg)
+![Message Privacy](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--05.svg)
 
 *Figure 5. Message Privacy.*
 
@@ -90,7 +90,7 @@ Encryption hides data while it travels over an untrusted network. The recipient 
 
 A Message Integrity Check (MIC) helps prevent tampering. Think of it as a secret stamp added inside the encrypted data frame. The stamp is based on the data itself. When the recipient decrypts the frame, it calculates its own stamp and compares it to the original. The following diagram shows a simplified overview of the process.
 
-![Message Integrity](../images/wireless/24-wireless-security-fundamentals--06.svg)
+![Message Integrity](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--06.svg)
 
 *Figure 6. Message Integrity.*
 
@@ -102,7 +102,7 @@ Most wireless security measures focus on blocking attackers from joining the net
 
 Cisco access points monitor clients' activity and compare it to known attack patterns. APs can detect some threats and alert their controllers and network admins, as shown in the diagram below.
 
-![Wireless Intrusion Protection (IPS)](../images/wireless/24-wireless-security-fundamentals--07.svg)
+![Wireless Intrusion Protection (IPS)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--07.svg)
 
 *Figure 7. Intrusion Protection (IPS).*
 
@@ -114,7 +114,7 @@ Keep in mind that no matter how well you secure your Wi-Fi network, **someone co
 
 The WLC controller has a high-level view of the Wi-Fi network. It can listen for beacon signals from APs. It uses detection algorithms to check if an AP is in the network’s database. If not, it is classified as rogue, as shown in the diagram below. As an administrator, you can manually mark an AP as friendly or rogue.
 
-![Controller-assisted Security](../images/wireless/24-wireless-security-fundamentals--08.svg)
+![Controller-assisted Security](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/24-wireless-security-fundamentals--08.svg)
 
 *Figure 8. Controller-assisted Security.*
 

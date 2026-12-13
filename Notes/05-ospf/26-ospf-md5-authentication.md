@@ -19,7 +19,7 @@ The previous lesson showed how Plain Text Authentication (Type 1) works and how 
 
 The MD5 authentication is more secure than the clear text one that we saw in the last lesson. With MD5, **routers do not send the configured password in clear text** but only send the MD5 hash of it. If a malicious person captures the OSPF packet in transit, it won't be able to see the password, which is a considerable improvement over the clear-text method.
 
-![MD5 Authentication](../images/ospf/26-ospf-md5-authentication--01.svg)
+![MD5 Authentication](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/26-ospf-md5-authentication--01.svg)
 
 *Figure 1. MD5 Authentication.*
 
@@ -27,7 +27,7 @@ The MD5 authentication is more secure than the clear text one that we saw in the
 
 MD5 (Message Digest Algorithm 5) is a widely used cryptographic hash function that produces a 128-bit hash value, often represented as a 32-character hexadecimal number. It was introduced in 1991 as a way to verify data integrity by generating a "fingerprint" of a message or file, as shown in the diagram below.
 
-![What is MD5?](../images/ospf/26-ospf-md5-authentication--02.svg)
+![What is MD5?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/26-ospf-md5-authentication--02.svg)
 
 *Figure 2. What is MD5?*
 
@@ -59,7 +59,7 @@ To configure the same auth type per area, we follow these two steps:
 
 Now, let's walk through a configuration example using the following simple topology.
 
-![Initial Topology](../images/ospf/26-ospf-md5-authentication--03.svg)
+![Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/26-ospf-md5-authentication--03.svg)
 
 *Figure 3. Initial Topology.*
 
@@ -97,7 +97,7 @@ The following screenshot shows an OSPF Hello packet that R1 sends over interface
 - The Key number is part of the header. Both ends must agree on the key ID.
 - The password is no longer a clear text. Instead, the cryptographic hash is sent in the packet.
 
-![Hello Packet with MD5 Authentication](../images/ospf/26-ospf-md5-authentication--04.png)
+![Hello Packet with MD5 Authentication](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ospf/26-ospf-md5-authentication--04.png)
 
 *Figure 4. Hello Packet with MD5 Authentication.*
 

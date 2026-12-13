@@ -52,7 +52,7 @@ Interface: 192.168.1.104 --- 0x10
 
 **Gratuitous ARP is an unsolicited message** used when a host wants to tell all other nodes to update theirs ARP cache with new MAC-to-IP binding. An example of such a use-case would be when the IP address of a client is suddenly changed. Let's look at the example in Figure 1. Initially, PC1 has IP address 10.1.1.1 and has been communicating over the network for some time. Therefore Router 1 has an entry in the ARP table for PC1's IP-to-MAC binding (10.1.1.1 AAAA-AAAA-AAAA).
 
-![Usecase of Gratuitous ARP (GARP)](../images/ethernet/27-arp-features--01.gif)
+![Usecase of Gratuitous ARP (GARP)](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/27-arp-features--01.gif)
 
 *Figure 1. Usecase of Gratuitous ARP (GARP)*
 
@@ -64,7 +64,7 @@ Gratuitous ARP has been introduced to solve this problem. When the IP address of
 
 Proxy ARP is a technique by which **a router answers with its own MAC address to ARP requests for an IP address that is not on the local network.** The router, acting as a proxy, must have a valid route in the routing table for the traffic's destination. A typical scenario when proxy ARP is used is called ***Transparent subnet gatewaying***. This is the case when two separate data-link segments (two different broadcast domains) use the same IP range as shown in Figure 2. In this example, PC1, PC2, and PC3 are in one data-link segment and PC4, PC5, and PC6 are in a different one. Think what will happen when PC1 wants to communicate with PC6, it will send an ARP request such as "Who has 10.1.2.33" but will PC6 ever hear that ARP request in order to reply back? No, it won't because both hosts are in different broadcast domains and the ARP frame from PC1 won't reach PC6. By default, on all Cisco routers, there is a feature called Proxy ARP, which is enabled on all Layer 3 interfaces. It has been introduced to solve this problem by replying to ARP requests for IP addresses that the router has routing towards. In our sample, Router 1 will reply to the ARP request of PC1 with its own MAC address ABCD-1234-FFAB and when the actual traffic comes, it will route to PC6. Ultimately, PC1 and PC6 won't even understand that there is a router in between them, that is why this scenario is called ***Transparent subnet gatewaying**.*
 
-![Example of Proxy ARP](../images/ethernet/27-arp-features--02.png)
+![Example of Proxy ARP](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/27-arp-features--02.png)
 
 *Figure 2. Example of Proxy ARP*
 

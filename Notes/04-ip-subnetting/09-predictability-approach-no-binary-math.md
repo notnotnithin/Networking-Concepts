@@ -27,7 +27,7 @@ The process might seem confusing at first, but it is actually very easy and effi
 
 First, it is essential to understand that the action we perform on each octet of the IP address is **based on the value in the subnet mask**. For example, based on the first octet of the mask (255), we simply copy the IP address's first octet value to where we write down the subnet id. Based on the last two octets of the mask (0), we simply write 0 to the last two octets of the subnet id. Hence, the subnet id is 10.x.0.0/11, and we need to find the value of x. Based on the mask value of 224, we find that the interesting octet is the second one. We calculate the pattern value (256 - 224) = 32. Therefore, the subnet ID's value in the second octet (x) must be a multiple of 32. We write down the multiples of the pattern value (32) and choose the one closest to the IP's second octet value without going over it. In our case, the IP value is 166. The closest pattern value without going over is 160, as illustrated in figure 1 below. Therefore, the subnet ID is 10.160.0.0/11. Notice that **we haven't used any binary math**!
 
-![The predictability process](../images/ip-subnetting/09-predictability-approach-no-binary-math--01.svg)
+![The predictability process](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/09-predictability-approach-no-binary-math--01.svg)
 
 *Figure 1. The predictability process*
 
@@ -35,7 +35,7 @@ Okay, what about the broadcast address? Notice that the next number in the multi
 
 Let's examine another example. From the first three octets of the mask (255), it's clear that we need to simply replicate the first three octets of the IP address's first three octet values to where we write down the subnet id. By evaluating the mask value of 240, we identify that the fourth octet is the one of interest. As a result, the subnet id is 192.168.1.x/28, and our task is to determine the value of x. We calculate the pattern value as (256 - 240) = 16. Thus, the subnet ID's fourth octet value (x) must be a multiple of 16. We list the multiples of the pattern value (16) and select the one closest to the IP's fourth octet value without exceeding it. In this instance, the IP value is 67. The nearest pattern value without surpassing it is 64, as demonstrated in figure 2 below. Thus, the subnet ID is 192.168.1.64/28. Notice that binary math has not been utilized at all.
 
-![Another example with a difficult mask](../images/ip-subnetting/09-predictability-approach-no-binary-math--02.svg)
+![Another example with a difficult mask](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/09-predictability-approach-no-binary-math--02.svg)
 
 *Figure 2. Another example of a difficult mask*
 

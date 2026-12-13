@@ -21,7 +21,7 @@ Back in the old days, when the networks started to grow rapidly, people realized
 - **Unscalable**—Look where the routers are in the three-tier design. If these devices are to perform inter-VLAN routing, we must **extend the VLANs all the way to the top** of the network topology. However, large Layer 2 networks with many switches and VLANs are hard to manage. Additionally, the Spanning Tree Protocol (STP) blocks all redundant ports and slows down the convergence.
 - **Large fault domain—**If there's a loop or broadcast storm in the Layer 2 network, it can **bring down the whole network**. There’s no fault isolation between sections of the network.
 
-![Why do we need Layer 3 switches?](../images/ethernet/21-intervlan-routing--01.svg)
+![Why do we need Layer 3 switches?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/21-intervlan-routing--01.svg)
 
 *Figure 1. Why do we need Layer 3 switches?*
 
@@ -29,7 +29,7 @@ The industry realized that**switches needed to be able to perform switching and 
 
 On the other side of the spectrum, there was also a problem: very small networks with only one switch with multiple VLANs needed a router to do the InterVLAN routing. For example, if we look closer at the topology shown in the diagram below, we have four clients in Vlan 10 and four servers in Vlan 20. Clients and Servers are in separate broadcast domains and different subnets. Therefore, for clients in VLAN 10 to be able to communicate with the Servers in VLAN20, IP routing is required.
 
-![Figure 2. A single switch with multiple VLANs.](../images/ethernet/16-vlan-concept--05.svg)
+![Figure 2. A single switch with multiple VLANs.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/16-vlan-concept--05.svg)
 
 *Figure 2. A single switch with multiple VLANs.*
 
@@ -45,7 +45,7 @@ A Layer 3 switch has an IP routing process that can route packets based on the I
 
 It uses a routing table to find the best path to the destination network. **The routing is done in hardware (using ASICs)**, so it's much faster than traditional routers that use software-based routing. So, a Layer 3 switch can forward packets between different IP subnets using this built-in routing function.
 
-![Inter-VLAN routing by a Layer 3 switch.](../images/ethernet/21-intervlan-routing--03.svg)
+![Inter-VLAN routing by a Layer 3 switch.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/21-intervlan-routing--03.svg)
 
 *Figure 3. Inter-VLAN routing by a Layer 3 switch.*
 
@@ -70,7 +70,7 @@ L3Switch(config-if)# no shutdown
 
 An SVI interface is configured and works the same as a physical router interface, but it is virtual. The main difference is that an SVI doesn’t use a physical port. Instead, it uses the switch’s internal hardware to route traffic between VLANs. It behaves just like a router interface, but it’s **created in software and linked to a VLAN**, as shown in the diagram below.
 
-![L3 switch performing InterVLAN routing](../images/ethernet/21-intervlan-routing--04.gif)
+![L3 switch performing InterVLAN routing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/21-intervlan-routing--04.gif)
 
 *Figure 4. L3 switch performing InterVLAN routing.*
 
@@ -86,7 +86,7 @@ In this example, we will learn to configure a **multilayer switch** (also called
 
 The diagram below shows the physical topology that we are going to use for this demonstration. Note that there is no router present because the switch itself will perform the Inter-VLAN routing.
 
-![L3 switching physical topology](../images/ethernet/21-intervlan-routing--05.svg)
+![L3 switching physical topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/21-intervlan-routing--05.svg)
 
 *Figure 5. L3 switching physical topology.*
 
@@ -218,7 +218,7 @@ The last step to enable inter-VLAN routing is to configure each end host with th
 - The IP address must match the VLAN’s subnet.
 - The default gateway must be the IP address of the SVI for that VLAN.
 
-![Default Gateway to SVI](../images/ethernet/21-intervlan-routing--06.svg)
+![Default Gateway to SVI](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/21-intervlan-routing--06.svg)
 
 *Figure 6. Default Gateway to SVI.*
 

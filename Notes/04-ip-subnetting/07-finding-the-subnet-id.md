@@ -8,7 +8,7 @@
 
 Understanding the Subnet ID concept (also called the Network ID) is essential for network administrators, as it is used almost everywhere within the networking realm. For example, routing tables show the routes based on subnet id and mask. An engineer must understand the subnet CIRD notation and also be able to find the subnet id given an IP address and the prefix length. For example, given the IP 37.3.15.215/27, you must be able to calculate that this IP address is part of the 37.3.15.192/27 subnet and vice versa, as shown in figure 1 below.
 
-![CIDIR notation example](../images/ip-subnetting/07-finding-the-subnet-id--01.svg)
+![CIDIR notation example](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/07-finding-the-subnet-id--01.svg)
 
 *Figure 1. CIDR notation example*
 
@@ -42,7 +42,7 @@ Finding the subnet ID is a three steps process:
 
 Figure 1 shows an example of finding the subnet id of the IP address 25.44.33.145/27.
 
-![Figure 1. Finding the Subnet ID - Example 1](../images/ip-subnetting/07-finding-the-subnet-id--02.svg)
+![Figure 1. Finding the Subnet ID - Example 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/07-finding-the-subnet-id--02.svg)
 
 *Figure 1. Finding the Subnet ID - Example 1*
 
@@ -50,7 +50,7 @@ Figure 1 shows an example of finding the subnet id of the IP address 25.44.33.14
 
 Figure 2 shows another example of finding the subnet id of the IP address 25.44.33.145/27.
 
-![Finding the Subnet ID - Example 2](../images/ip-subnetting/07-finding-the-subnet-id--03.svg)
+![Finding the Subnet ID - Example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/07-finding-the-subnet-id--03.svg)
 
 *Figure 2. Finding the Subnet ID - Example 2*
 

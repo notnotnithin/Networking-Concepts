@@ -19,7 +19,7 @@ The root bridge **is always expected to be reachable through the root** and alte
 
 To understand the Root Guard feature, let's look at the example topology shown below. We have a three-tier switched network with core, distribution, and access switches. The core switch is the root bridge in the topology since it is the most powerful and reliable platform.
 
-![Root Guard Initial Topology](../images/spanning-tree/22-root-guard--01.svg)
+![Root Guard Initial Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/22-root-guard--01.svg)
 
 *Figure 1. Initial Topology.*
 
@@ -27,7 +27,7 @@ The spanning tree was developed back in the 1980s and 1990s when **security was 
 
 Let's see what happens if someone disconnects their end device from the access switch and connects a rogue switch configured with a lower Bridge ID.
 
-![Someone connects a rogue switch to the network.](../images/spanning-tree/22-root-guard--02.svg)
+![Someone connects a rogue switch to the network.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/22-root-guard--02.svg)
 
 *Figure 2. Someone connects a rogue switch to the network.*
 
@@ -35,7 +35,7 @@ The rogue switch has a lower bridge ID and becomes the new root bridge, as shown
 
 Another common use case when such a situation occurs is when a network engineer accidentally connects a new access switch to the network, and the switch is not brand new but has some existing configuration (probably used in the lab or on another network). If the new switch happens to have a lower BID than the rest of the switches, it becomes the root bridge, as shown in the diagram below.
 
-![Accidentally connected access switch with lower BID](../images/spanning-tree/22-root-guard--03.svg)
+![Accidentally connected access switch with lower BID](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/22-root-guard--03.svg)
 
 *Figure 3. Accidentally connected access switch with lower BID.*
 
@@ -47,7 +47,7 @@ Obviously, the layer 2 network needs a mechanism to protect the root bridge and 
 
 Root Guard is designed to prevent an undesirable root bridge from appearing on the network and triggering re-convergence. **It works per port.** If a switch receives a superior BPDU (one with a better bridge ID) on a port with Root Guard enabled, that port is placed into a special root-inconsistent state. While in this state, the port stops sending and receiving regular data but continues to listen for BPDUs.
 
-![What is Root Guard?](../images/spanning-tree/22-root-guard--04.svg)
+![What is Root Guard?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/22-root-guard--04.svg)
 
 *Figure 4. What is Root Guard?*
 
@@ -69,7 +69,7 @@ Switch# show spanning-tree inconsistentports
 
 Now, let's demonstrate how the feature works. Let's enable it on the distribution switch and then connect a new access switch, as shown in the diagram below.
 
-![Configuration Topology.](../images/spanning-tree/22-root-guard--05.svg)
+![Configuration Topology.](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/spanning-tree/22-root-guard--05.svg)
 
 *Figure 5. Configuration Topology.*
 

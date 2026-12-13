@@ -18,7 +18,7 @@ Companies realized that and introduced two concepts that help to improve user's 
 
 Randomize Identifiers feature has been introduced as a part of the privacy extension for SLAAC (Stateless Address Auto-configuration). After Windows Vista, this feature is enabled by default, so wherever a Windows host generates an IPv6 address with SLAAC, it always uses a Random Interface ID.
 
-![How Windows 10 creates a link-local address](../images/ipv6/09-ipv6-on-windows--01.svg)
+![How Windows 10 creates a link-local address](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/09-ipv6-on-windows--01.svg)
 
 *Figure 1. How Windows 10 creates a link-local address*
 
@@ -84,7 +84,7 @@ Note that now the link-local address is generated from the MAC address and is ex
 
 Another important concept, part of the Privacy Extension for SLAAC, is the use of Temporary IPv6 addresses. The idea behind temporary addresses is to have a public randomized IPv6 address that has a relatively short lifetime and can be used for anonymous outgoing connections. At every reboot, or IPv6 stack on/off, or when the Preferred-Lifetime expires this temporary address is re-generated using a Random Interface Identifier. Therefore, different outgoing connections can be initiated from different Temporary IPv6 addresses which minimize the risk of someone tracking the user by associating the global IPv6 address to physical equipment/user.
 
-![Windows 10 usage of Temporary IPv6 addresses](../images/ipv6/09-ipv6-on-windows--02.svg)
+![Windows 10 usage of Temporary IPv6 addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/09-ipv6-on-windows--02.svg)
 
 *Figure 2. Windows 10 usage of Temporary IPv6 addresses*
 
@@ -137,7 +137,7 @@ Random Time                         : 6s
 
 In some cases, you will see **multiple Temporary IPv6 Addresses** at a time (could be hundreds). This happens when the Maximum Preferred Lifetime of an address expires but there is a connection still opened using this particular address. In this case, another Temporary IPv6 address is created but the old one is not deleted until all opened connections are closed. More information on what the different lifetimes means can be seen in figure 3.
 
-![An IPv6 address States and Lifetimes](../images/ipv6/09-ipv6-on-windows--03.svg)
+![An IPv6 address States and Lifetimes](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/09-ipv6-on-windows--03.svg)
 
 *Figure 3. An IPv6 address States and Lifetimes*
 
@@ -155,7 +155,7 @@ There are three methods to configure a Windows 10 hosts with an IPv6 address:
 
 The manual configuration is pretty straightforward. We go to Network Adapters Setting and under Internet Protocol Version 6 Properties we configure everything as shown in Figure 4. This approach is applicable for SOHO networks but it is not a scalable solution for large network environments.
 
-![Configuring IPv6 addressing on Windows 10](../images/ipv6/09-ipv6-on-windows--04.png)
+![Configuring IPv6 addressing on Windows 10](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/09-ipv6-on-windows--04.png)
 
 *Figure 4. Configuring IPv6 addressing on Windows 10*
 
@@ -163,13 +163,13 @@ The manual configuration is pretty straightforward. We go to Network Adapters Se
 
 To enable Windows to automatically decide how to configure its IPv6 settings, we just leave it on default settings "*Obtain an IPv6 address automatically*". When using this approach, the type of dynamic addressing is decided by the Router Advertisements sent by the Default Router on the segment. Depending on the Autoconfig Flags, the host knows whether to use SLAAC plus Stateless DHCPv6 or to use Stateful DHCPv6.
 
-![Configuring Windows 10 to use auto-addressing](../images/ipv6/09-ipv6-on-windows--05.png)
+![Configuring Windows 10 to use auto-addressing](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/09-ipv6-on-windows--05.png)
 
 *Figure 5. Configuring Windows 10 to use auto-addressing*
 
 Keep in mind that, it is up to the network administrators and the company's policy to decide which addressing method t use. From a Windows perspective, it can generate an IPv6 address using SLAAC and obtain another address using DHCPv6 at the same time. This means that the host will have at least to global unicast addresses. Such an example is shown in figure 6.
 
-![Windows 10 Network Connection Details](../images/ipv6/09-ipv6-on-windows--06.png)
+![Windows 10 Network Connection Details](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ipv6/09-ipv6-on-windows--06.png)
 
 *Figure 6. Windows 10 Network Connection Details*
 

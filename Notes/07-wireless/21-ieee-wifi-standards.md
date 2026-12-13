@@ -14,7 +14,7 @@ Let's start with the very basic question: What is a standard? **A standard is a 
 
 In the same way, wireless devices use a common standard to exchange information, even if they are manufactured by different vendors in different parts of the world, as shown in the diagram below.
 
-![Why do we need Wi-Fi standards?](../images/wireless/21-ieee-wifi-standards--01.svg)
+![Why do we need Wi-Fi standards?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/21-ieee-wifi-standards--01.svg)
 
 *Figure 1. Why do we need Wi-Fi standards?*
 
@@ -24,7 +24,7 @@ Standards in networking are very important. They ensure that devices from differ
 
 In one of the previous lessons, we discussed that the RF frequency spectrum is considered a valuable national resource, and the government of each country and region strictly controls its use. Since the frequency spectrum is limited, **it holds economic value**, generating revenue through licensing. It also supports **national security** by enabling military and emergency communications. Each government has a regulatory body that controls the proper allocation to boost technological growth, economic development, and public safety in each country.
 
-![Regulatory bodies and standards](../images/wireless/21-ieee-wifi-standards--02.svg)
+![Regulatory bodies and standards](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/21-ieee-wifi-standards--02.svg)
 
 *Figure 2. Regulatory bodies and standards.*
 
@@ -48,7 +48,7 @@ Globally, the International Telecommunication Union (ITU), a specialized agency 
 
 The regulatory bodies work parallel to another organization called the Institute of Electrical and Electronics Engineers (IEEE). IEEE is known for creating technical standards, such as the IEEE 802.11 standards used in Wi-Fi, as shown in the diagram below.
 
-![802.11 IEEE wireless working group](../images/wireless/21-ieee-wifi-standards--03.svg)
+![802.11 IEEE wireless working group](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/21-ieee-wifi-standards--03.svg)
 
 *Figure 3. 802.11 IEEE wireless working group.*
 
@@ -66,7 +66,7 @@ Sometimes, amendments take a long time to be approved. Manufacturers may release
 
 The 802.11 standards often include the year they were approved, like 802.11-1997 or 802.11a-1999. Every few years, the IEEE revises the 802.11 standard to combine all previous amendments into one document. This keeps everything in one place. Even after amendments are combined, their names remain common references for the features they added. The following table lists all 802.11 standard amendments made so far.
 
-![WiFi Standards](../images/wireless/21-ieee-wifi-standards--04.svg)
+![WiFi Standards](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/wireless/21-ieee-wifi-standards--04.svg)
 
 *Table 1. Wi-Fi Standards.*
 

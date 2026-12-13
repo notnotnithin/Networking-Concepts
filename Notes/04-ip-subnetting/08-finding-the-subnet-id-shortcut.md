@@ -33,7 +33,7 @@ These masks have only 0s and 255s in decimal. Therefore, we can easily calculate
 
 Let's go through the example shown in figure 1 below. We are given the IP address 155.10.245.80 with mask 255.255.255.0. To find the subnet id, we simply copy the first three octets of the IP address (because the first three octets of the mask are 255) and change the last octet value to 0 (because the last octet of the mask is 0).
 
-![Find the Subnet ID using a shortcut- Example 1](../images/ip-subnetting/08-finding-the-subnet-id-shortcut--01.svg)
+![Find the Subnet ID using a shortcut- Example 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/08-finding-the-subnet-id-shortcut--01.svg)
 
 *Figure 1. Find the Subnet ID using a shortcut- Example 1*
 
@@ -41,7 +41,7 @@ You can see we find out that the subnet ID is 155.10.245.0/24 **without using an
 
 Let's go through another example shown in figure 2 below. We are given the IP address 172.17.14.155 with mask 255.255.0.0. To find the subnet id, we simply copy the first two octets of the IP address (because the first two octets of the mask are 255) and change the last two octets to 0 (because the last two octets of the mask is 0).
 
-![Find the Subnet ID using a shortcut- Example 2](../images/ip-subnetting/08-finding-the-subnet-id-shortcut--02.svg)
+![Find the Subnet ID using a shortcut- Example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/08-finding-the-subnet-id-shortcut--02.svg)
 
 *Figure 2. Find the Subnet ID using a shortcut- Example 2*
 
@@ -49,7 +49,7 @@ You can see we find out that the subnet ID is 172.17.0.0/16 without using any bi
 
 Lastly, figure 3 shows an example with mask 255.0.0.0. We are given the IP address 10.55.233.123 with mask 255.0.0.0. To find the subnet id, we simply copy the first octet of the IP address (because the first octet of the mask is 255) and change the last three octets to 0 (because the last three octets of the mask are 0).
 
-![Figure 3. Find the Subnet ID using a shortcut- Example 3](../images/ip-subnetting/08-finding-the-subnet-id-shortcut--03.svg)
+![Figure 3. Find the Subnet ID using a shortcut- Example 3](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/08-finding-the-subnet-id-shortcut--03.svg)
 
 *Figure 3. Find the Subnet ID using a shortcut- Example 3*
 
@@ -66,7 +66,7 @@ Address | 205 in binary is 11001101
 
 From the mask value of 11100000 (224), we find that the first three bits of the address 11001101 (205) are part of the network portion, and the last five a part of the host portion. Therefore to find the subnet id, we change all host bits to 0 and end up with the binary 11000000. When we convert it back to decimal, we discover that the third octet value is 192. All three octets can be discovered using the shortcut rule. Ultimately, we find out that the subnet ID is 155.10.192.0/19. Figure 4 below illustrates the process.
 
-![Advanced Example 1](../images/ip-subnetting/08-finding-the-subnet-id-shortcut--04.svg)
+![Advanced Example 1](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/08-finding-the-subnet-id-shortcut--04.svg)
 
 *Figure 4. An example with a more difficult mask.*
 
@@ -81,7 +81,7 @@ Address | 145 is 10010001
 
 From the mask value of 11111000 (248), we find that the first five bits of the address value 10010001 (145) are part of the network portion, and the last three are part of the host portion. Therefore to find the subnet id, we change all host bits to 0 and end up with the binary 10010000. When we convert it back to decimal, we discover that the third octet value is 144. All other octets can be discovered using the shortcut rule. Ultimately, we find out that the subnet ID is 10.144.0.0/13. Figure 5 below illustrates the process.
 
-![Advanced Example 2](../images/ip-subnetting/08-finding-the-subnet-id-shortcut--05.svg)
+![Advanced Example 2](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ip-subnetting/08-finding-the-subnet-id-shortcut--05.svg)
 
 *Figure 5. Another example with a hard mask.*
 

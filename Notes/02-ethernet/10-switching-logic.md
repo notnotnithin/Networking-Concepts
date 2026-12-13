@@ -12,7 +12,7 @@ This lesson begins our deep dive into LAN switching logic and **how a switch han
 
 A LAN switch forwards Ethernet frames between interfaces. To do this, a switch makes decisions **based on the source and destination MAC addresses** in Ethernet frames, whose structure is shown below.
 
-![Ethernet Header Structure](../images/ethernet/10-switching-logic--01.svg)
+![Ethernet Header Structure](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--01.svg)
 
 *Figure 1. Ethernet Header Structure.*
 
@@ -25,7 +25,7 @@ When a switch receives a frame, it follows a set of rules and ultimately makes a
   - If it’s not in the MAC table (unknown unicast), the switch **floods a copy of the frame out of all ports** except the one it came in on.
   - If it’s a broadcast or multicast, the switch also **floods the frame** unless special multicast handling is configured.
 
-![LAN Switching Logic](../images/ethernet/10-switching-logic--02.svg)
+![LAN Switching Logic](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--02.svg)
 
 *Figure 2. LAN Switching Logic.*
 
@@ -37,7 +37,7 @@ Let's start with the process of receiving frames and learning MAC addresses.
 
 Switches build their MAC address tables by examining the source MAC address of incoming Ethernet frames. When a switch receives a frame, it first checks the source MAC address. If the address is already in the MAC address table, the switch simply **refreshes the aging timer for that entry**. If the MAC address is not in the table, the switch **adds it along with the port it was received on,**as shown in the diagram below.
 
-![Learning MAC addresses](../images/ethernet/10-switching-logic--03.svg)
+![Learning MAC addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--03.svg)
 
 *Figure 3. Learning MAC addresses.*
 
@@ -49,13 +49,13 @@ It is important to mention that the terms *port*, *switchport,*and *switch inter
 
 Next, the switch examines the destination MAC address in the received frame. If it finds a matching entry in its MAC table, it forwards the frame out only through the port associated with that MAC address. If the destination MAC is not in the table, the switch floods the frame out of all ports except the one it came in on. This is called ****unknown unicast flooding**** and is illustrated in the diagram below.
 
-![Forwarding unknown unicast frames](../images/ethernet/10-switching-logic--04.svg)
+![Forwarding unknown unicast frames](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--04.svg)
 
 *Figure 4. Forwarding unknown unicast frames.*
 
 If the destination address is a broadcast or multicast, the switch also floods the frame out of all ports except on the port the frame came in, as shown in the diagram below. This behavior is referred to as **flooding**.
 
-![Forwarding broadcast frames](../images/ethernet/10-switching-logic--05.svg)
+![Forwarding broadcast frames](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--05.svg)
 
 *Figure 5. Forwarding broadcast frames.*
 
@@ -72,7 +72,7 @@ The following diagram summarizes all the steps that we have seen so far into one
   1. If there is an entry in the MAC table for this address, then it sends out the frame out that interface. However, there is no entry in this case.
   2. If there is no match in the MAC table, the switch **floods a copy of the frame out of all ports** (Fa0/2-4) except the one the frame came in (Fa0/1). ****Flood****.
 
-![LAN Switch forwarding frames and learning MAC addresses](../images/ethernet/10-switching-logic--06.gif)
+![LAN Switch forwarding frames and learning MAC addresses](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--06.gif)
 
 *Figure 6. LAN Switch forwarding frames and learning MAC addresses*
 
@@ -88,7 +88,7 @@ When a switch receives a frame for the first time, it learns the source MAC addr
 
 The following diagram summarizes the switching logic when forwarding frames.
 
-![Summary of switch operations](../images/ethernet/10-switching-logic--07.svg)
+![Summary of switch operations](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/ethernet/10-switching-logic--07.svg)
 
 *Figure 7. Summary of switch operations.*
 

@@ -12,7 +12,7 @@ In this lesson, we are going to discuss the Simple Network Management Protocol (
 
 To understand how SNMP came to be and why it is essential, we must go back to the 1970s and 1980s. Back then, most corporate networks were managed and monitored manually using the CLI in a device-by-device manner. There was no centralized network monitoring system (NMS). Troubleshooting and analyzing past problems and incidents was almost impossible because there was no data collection from devices. **The network was in the dark.** Typically, the network team understood that there was an ongoing network problem by the users that were already affected, as shown in the diagram below.
 
-![Networks in the 1980s](../images/network-services/30-simple-network-management-protocol-snmp--01.svg)
+![Networks in the 1980s](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--01.svg)
 
 *Figure 1. Networks in the 1980s.*
 
@@ -20,7 +20,7 @@ However, networks became larger and more business-critical in the late 1980s. Ne
 
 That's when the need for a centralized network monitoring system became apparent. Network teams needed a system that could collect network statistics, track device status, and notify admins of any ongoing issues, as shown in the diagram below. However, no standard protocol could collect data, manage, and monitor network devices at the time (1970s-1980s).
 
-![A network with a NMS](../images/network-services/30-simple-network-management-protocol-snmp--02.svg)
+![A network with a NMS](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--02.svg)
 
 *Figure 2. A network with a NMS.*
 
@@ -39,7 +39,7 @@ Despite being that old, the protocol remains **a core tool for network monitorin
 
 SNMP is an application layer protocol that uses **a request-response** mechanism to monitor and manage devices, as shown in the diagram below.
 
-![What is SNMP?](../images/network-services/30-simple-network-management-protocol-snmp--03.svg)
+![What is SNMP?](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--03.svg)
 
 *Figure 3. What is SNMP?*
 
@@ -51,7 +51,7 @@ Each managed device in the network has an SNMP agent embedded inside the operati
 
 The idea behind SNMP is that all devices connected to the network, such as a computer, router, switch, firewall, printer, access point, etc., **share the same characteristics**. They all have CPU, RAM, DISC, OS, interfaces, buffers, hostname, IP addresses, temperature sensors, etc. Hence, if every device characteristic can be represented as a variable, an application can monitor and manage the device by reading and modifying these variables. So that's what the protocol does; **it represents each device's characteristic as an object** identified by an OID (Object Identifier), as shown in the diagram below.
 
-![SNMP variables](../images/network-services/30-simple-network-management-protocol-snmp--04.svg)
+![SNMP variables](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--04.svg)
 
 *Figure 4. SNMP variables.*
 
@@ -61,7 +61,7 @@ It then organizes the OIDs hierarchically into a structured database called the 
 
 An SNMP-managed network includes three main components, as shown in the diagram below: an SNMP manager, SNMP agents, and a Management Information Base (MIB).
 
-![SNMP Components](../images/network-services/30-simple-network-management-protocol-snmp--05.svg)
+![SNMP Components](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--05.svg)
 
 *Figure 5. SNMP Components.*
 
@@ -81,7 +81,7 @@ Each SNMP agent (technically each managed device) has its own Management Informa
 
 The MIB structure is organized as a tree hierarchy, where each node is identified by a name or number, as shown in the diagram below.
 
-![SNMP MIB](../images/network-services/30-simple-network-management-protocol-snmp--06.svg)
+![SNMP MIB](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--06.svg)
 
 *Figure 6. SNMP MIB.*
 
@@ -119,7 +119,7 @@ More practical examples in the configuration portion of the lesson. Now, let's e
 
 SNMP is a request-response protocol. The network management system (NMS) sends out a request, and the remote device returns a response. However, since the status of an object can change over time (for example, an interface can be up now but down in 5 minutes), the NMS queries the device every couple of minutes to retrieve updated information. This is referred to as the polling interval, as shown in the diagram below.
 
-![SNMP polling](../images/network-services/30-simple-network-management-protocol-snmp--07.svg)
+![SNMP polling](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--07.svg)
 
 *Figure 7. SNMP polling.*
 
@@ -129,7 +129,7 @@ This request-response communication uses three message categories: Get, Set, and
 
 The SNMP manager (called the NMS) uses SNMP Get messages to retrieve the value of a specific managed object identified by its OID (Object Identifier) from an SNMP agent. The following diagram provides a visual example of the process.
 
-![SNMP Get mesages](../images/network-services/30-simple-network-management-protocol-snmp--08.svg)
+![SNMP Get mesages](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--08.svg)
 
 *Figure 8. SNMP Get mesages.*
 
@@ -157,7 +157,7 @@ In summary:
 
 SNMP set messages are used by a network management system (NMS) to modify or configure values on a managed device, such as changing an interface's status or updating device settings. These messages contain the desired Object Identifier (OID) and the new value to apply to the device. The device processes the request and, if successful, updates the configuration or state accordingly, sending a response back to the NMS for confirmation.
 
-![SNMP Set message](../images/network-services/30-simple-network-management-protocol-snmp--09.svg)
+![SNMP Set message](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--09.svg)
 
 *Figure 9. SNMP Set message.*
 
@@ -174,7 +174,7 @@ One of SNMP's limitations is its request-response nature. This implies that a de
 
 An SNMP trap is an unsolicited message sent by an SNMP agent (a device) to an SNMP manager (the NMS) to notify it of specific events or conditions on the managed device. Unlike the typical request-response flow, traps are one-way communications initiated by the agent, as shown in the diagram below.
 
-![SNMP Trap](../images/network-services/30-simple-network-management-protocol-snmp--10.svg)
+![SNMP Trap](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--10.svg)
 
 *Figure 10. SNMP Trap.*
 
@@ -230,7 +230,7 @@ Notice that the NMS-ip is the IP address of the management system, and the commu
 
 In a typical practice lab, you most probably don't have a full-fledged NMS system to play around with and test the SNMP functionalities. However, most Cisco devices can act as SNMP agents **as well as SNMP managers**. To enable this functionality, we use the command highlighted in yellow below.
 
-![SNMP Testing Topology](../images/network-services/30-simple-network-management-protocol-snmp--11.svg)
+![SNMP Testing Topology](https://raw.githubusercontent.com/notnotnithin/Networking-Concepts/main/Notes/images/network-services/30-simple-network-management-protocol-snmp--11.svg)
 
 *Figure 11. SNMP Testing Topology.*
 
